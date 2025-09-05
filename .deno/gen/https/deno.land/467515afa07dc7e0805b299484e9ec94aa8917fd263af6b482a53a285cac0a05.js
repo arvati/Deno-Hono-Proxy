@@ -1,0 +1,13 @@
+export const normalizeIntrinsicElementProps = (props)=>{
+  if (props && 'className' in props) {
+    props['class'] = props['className'];
+    delete props['className'];
+  }
+};
+export const styleObjectForEach = (style, fn)=>{
+  for (const [k, v] of Object.entries(style)){
+    fn(k[0] === '-' ? k // CSS variable
+     : k.replace(/[A-Z]/g, (m)=>`-${m.toLowerCase()}`), v == null ? null : typeof v === 'number' ? v + 'px' : v);
+  }
+};
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4zLjExL2pzeC91dGlscy50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJleHBvcnQgY29uc3Qgbm9ybWFsaXplSW50cmluc2ljRWxlbWVudFByb3BzID0gKHByb3BzOiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPik6IHZvaWQgPT4ge1xuICBpZiAocHJvcHMgJiYgJ2NsYXNzTmFtZScgaW4gcHJvcHMpIHtcbiAgICBwcm9wc1snY2xhc3MnXSA9IHByb3BzWydjbGFzc05hbWUnXVxuICAgIGRlbGV0ZSBwcm9wc1snY2xhc3NOYW1lJ11cbiAgfVxufVxuXG5leHBvcnQgY29uc3Qgc3R5bGVPYmplY3RGb3JFYWNoID0gKFxuICBzdHlsZTogUmVjb3JkPHN0cmluZywgc3RyaW5nPixcbiAgZm46IChrZXk6IHN0cmluZywgdmFsdWU6IHN0cmluZyB8IG51bGwpID0+IHZvaWRcbik6IHZvaWQgPT4ge1xuICBmb3IgKGNvbnN0IFtrLCB2XSBvZiBPYmplY3QuZW50cmllcyhzdHlsZSkpIHtcbiAgICBmbihcbiAgICAgIGtbMF0gPT09ICctJ1xuICAgICAgICA/IGsgLy8gQ1NTIHZhcmlhYmxlXG4gICAgICAgIDogay5yZXBsYWNlKC9bQS1aXS9nLCAobSkgPT4gYC0ke20udG9Mb3dlckNhc2UoKX1gKSwgLy8gc3R5bGUgcHJvcGVydHkuIGNvbnZlcnQgdG8ga2ViYWItY2FzZVxuICAgICAgdiA9PSBudWxsID8gbnVsbCA6IHR5cGVvZiB2ID09PSAnbnVtYmVyJyA/IHYgKyAncHgnIDogKHYgYXMgc3RyaW5nKVxuICAgIClcbiAgfVxufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLE9BQU8sTUFBTSxpQ0FBaUMsQ0FBQztFQUM3QyxJQUFJLFNBQVMsZUFBZSxPQUFPO0lBQ2pDLEtBQUssQ0FBQyxRQUFRLEdBQUcsS0FBSyxDQUFDLFlBQVk7SUFDbkMsT0FBTyxLQUFLLENBQUMsWUFBWTtFQUMzQjtBQUNGLEVBQUM7QUFFRCxPQUFPLE1BQU0scUJBQXFCLENBQ2hDLE9BQ0E7RUFFQSxLQUFLLE1BQU0sQ0FBQyxHQUFHLEVBQUUsSUFBSSxPQUFPLE9BQU8sQ0FBQyxPQUFRO0lBQzFDLEdBQ0UsQ0FBQyxDQUFDLEVBQUUsS0FBSyxNQUNMLEVBQUUsZUFBZTtPQUNqQixFQUFFLE9BQU8sQ0FBQyxVQUFVLENBQUMsSUFBTSxDQUFDLENBQUMsRUFBRSxFQUFFLFdBQVcsR0FBRyxDQUFDLEdBQ3BELEtBQUssT0FBTyxPQUFPLE9BQU8sTUFBTSxXQUFXLElBQUksT0FBUTtFQUUzRDtBQUNGLEVBQUMifQ==

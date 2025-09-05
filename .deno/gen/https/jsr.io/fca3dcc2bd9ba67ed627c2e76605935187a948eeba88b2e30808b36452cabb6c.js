@@ -1,0 +1,16 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { parseRange } from "./parse_range.ts";
+/**
+ * A tries to parse a valid Range string or returns undefined
+ * @param range The range string
+ * @returns A Range object if valid otherwise `undefined`
+ */ export function tryParseRange(range) {
+  try {
+    // Return '*' instead of '' so that truthiness works.
+    // This will throw if it's invalid anyway
+    return parseRange(range);
+  } catch  {
+    return undefined;
+  }
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvdHJ5X3BhcnNlX3JhbmdlLnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIENvcHlyaWdodCAyMDE4LTIwMjQgdGhlIERlbm8gYXV0aG9ycy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4gTUlUIGxpY2Vuc2UuXG5cbmltcG9ydCB7IFJhbmdlIH0gZnJvbSBcIi4vdHlwZXMudHNcIjtcbmltcG9ydCB7IHBhcnNlUmFuZ2UgfSBmcm9tIFwiLi9wYXJzZV9yYW5nZS50c1wiO1xuXG4vKipcbiAqIEEgdHJpZXMgdG8gcGFyc2UgYSB2YWxpZCBSYW5nZSBzdHJpbmcgb3IgcmV0dXJucyB1bmRlZmluZWRcbiAqIEBwYXJhbSByYW5nZSBUaGUgcmFuZ2Ugc3RyaW5nXG4gKiBAcmV0dXJucyBBIFJhbmdlIG9iamVjdCBpZiB2YWxpZCBvdGhlcndpc2UgYHVuZGVmaW5lZGBcbiAqL1xuZXhwb3J0IGZ1bmN0aW9uIHRyeVBhcnNlUmFuZ2UoXG4gIHJhbmdlOiBzdHJpbmcsXG4pOiBSYW5nZSB8IHVuZGVmaW5lZCB7XG4gIHRyeSB7XG4gICAgLy8gUmV0dXJuICcqJyBpbnN0ZWFkIG9mICcnIHNvIHRoYXQgdHJ1dGhpbmVzcyB3b3Jrcy5cbiAgICAvLyBUaGlzIHdpbGwgdGhyb3cgaWYgaXQncyBpbnZhbGlkIGFueXdheVxuICAgIHJldHVybiBwYXJzZVJhbmdlKHJhbmdlKTtcbiAgfSBjYXRjaCB7XG4gICAgcmV0dXJuIHVuZGVmaW5lZDtcbiAgfVxufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLDBFQUEwRTtBQUcxRSxTQUFTLFVBQVUsUUFBUSxtQkFBbUI7QUFFOUM7Ozs7Q0FJQyxHQUNELE9BQU8sU0FBUyxjQUNkLEtBQWE7RUFFYixJQUFJO0lBQ0YscURBQXFEO0lBQ3JELHlDQUF5QztJQUN6QyxPQUFPLFdBQVc7RUFDcEIsRUFBRSxPQUFNO0lBQ04sT0FBTztFQUNUO0FBQ0YifQ==

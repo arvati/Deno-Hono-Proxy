@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "x-amz-replication-status": "COMPLETED",
+    "server": "deno/gcp-us-south1",
+    "x-amz-cf-pop": "IAD61-P1",
+    "content-length": "20665",
+    "etag": "\"a68487376717e7748549f1ad78c86ff8\"",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "x-cache": "Hit from cloudfront",
+    "content-type": "application/typescript; charset=utf-8",
+    "x-content-type-options": "nosniff",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+    "cross-origin-embedder-policy": "same-origin",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=31536000, immutable",
+    "cross-origin-resource-policy": "same-origin",
+    "last-modified": "Thu, 29 Sep 2022 12:06:34 GMT",
+    "vary": "Accept-Encoding, Origin",
+    "age": "22066007",
+    "accept-ranges": "bytes",
+    "via": "http/2 edgeproxy-h",
+    "x-frame-options": "DENY",
+    "x-amz-version-id": "pcEkXpa2WUYXBDT9ifePrHTl4i_veeSq",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-amz-cf-id": "ZcJcqzxFfTxTCUdpXTJLd-4NP945dLQu7IspqaHPECKIfputzKOb5g==",
+    "date": "Thu, 16 Nov 2023 14:19:45 GMT",
+    "cross-origin-opener-policy": "same-origin",
+    "server-timing": "fetchSource;dur=36"
+  },
+  "url": "https://deno.land/x/bcrypt@v0.4.1/src/bcrypt/bcrypt.ts",
+  "now": {
+    "secs_since_epoch": 1722210391,
+    "nanos_since_epoch": 487697903
+  }
+}

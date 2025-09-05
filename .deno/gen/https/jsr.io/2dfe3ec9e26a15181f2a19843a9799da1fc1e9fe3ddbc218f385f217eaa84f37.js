@@ -1,0 +1,9 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { compare } from "./compare.ts";
+/**
+ * Sorts a list of semantic versions in descending order.
+ * @deprecated (will be removed after 0.217.0) Use `versions.sort((a, b) => compare(b, a))` instead.
+ */ export function reverseSort(versions) {
+  return versions.sort((a, b)=>compare(b, a));
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvcmV2ZXJzZV9zb3J0LnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIENvcHlyaWdodCAyMDE4LTIwMjQgdGhlIERlbm8gYXV0aG9ycy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4gTUlUIGxpY2Vuc2UuXG5pbXBvcnQgdHlwZSB7IFNlbVZlciB9IGZyb20gXCIuL3R5cGVzLnRzXCI7XG5pbXBvcnQgeyBjb21wYXJlIH0gZnJvbSBcIi4vY29tcGFyZS50c1wiO1xuXG4vKipcbiAqIFNvcnRzIGEgbGlzdCBvZiBzZW1hbnRpYyB2ZXJzaW9ucyBpbiBkZXNjZW5kaW5nIG9yZGVyLlxuICogQGRlcHJlY2F0ZWQgKHdpbGwgYmUgcmVtb3ZlZCBhZnRlciAwLjIxNy4wKSBVc2UgYHZlcnNpb25zLnNvcnQoKGEsIGIpID0+IGNvbXBhcmUoYiwgYSkpYCBpbnN0ZWFkLlxuICovXG5leHBvcnQgZnVuY3Rpb24gcmV2ZXJzZVNvcnQoXG4gIHZlcnNpb25zOiBTZW1WZXJbXSxcbik6IFNlbVZlcltdIHtcbiAgcmV0dXJuIHZlcnNpb25zLnNvcnQoKGEsIGIpID0+IGNvbXBhcmUoYiwgYSkpO1xufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLDBFQUEwRTtBQUUxRSxTQUFTLE9BQU8sUUFBUSxlQUFlO0FBRXZDOzs7Q0FHQyxHQUNELE9BQU8sU0FBUyxZQUNkLFFBQWtCO0VBRWxCLE9BQU8sU0FBUyxJQUFJLENBQUMsQ0FBQyxHQUFHLElBQU0sUUFBUSxHQUFHO0FBQzVDIn0=

@@ -1,0 +1,21 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { INVALID } from "./constants.ts";
+import { testRange } from "./test_range.ts";
+import { comparatorMax } from "./_comparator_max.ts";
+import { greaterThan } from "./greater_than.ts";
+/**
+ * The maximum valid SemVer for a given range or INVALID
+ * @param range The range to calculate the max for
+ * @returns A valid SemVer or INVALID
+ */ export function rangeMax(range) {
+  let max;
+  for (const comparators of range){
+    for (const comparator of comparators){
+      const candidate = comparatorMax(comparator);
+      if (!testRange(candidate, range)) continue;
+      max = max && greaterThan(max, candidate) ? max : candidate;
+    }
+  }
+  return max ?? INVALID;
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvcmFuZ2VfbWF4LnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIENvcHlyaWdodCAyMDE4LTIwMjQgdGhlIERlbm8gYXV0aG9ycy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4gTUlUIGxpY2Vuc2UuXG5pbXBvcnQgeyBJTlZBTElEIH0gZnJvbSBcIi4vY29uc3RhbnRzLnRzXCI7XG5pbXBvcnQgdHlwZSB7IFJhbmdlLCBTZW1WZXIgfSBmcm9tIFwiLi90eXBlcy50c1wiO1xuaW1wb3J0IHsgdGVzdFJhbmdlIH0gZnJvbSBcIi4vdGVzdF9yYW5nZS50c1wiO1xuaW1wb3J0IHsgY29tcGFyYXRvck1heCB9IGZyb20gXCIuL19jb21wYXJhdG9yX21heC50c1wiO1xuaW1wb3J0IHsgZ3JlYXRlclRoYW4gfSBmcm9tIFwiLi9ncmVhdGVyX3RoYW4udHNcIjtcblxuLyoqXG4gKiBUaGUgbWF4aW11bSB2YWxpZCBTZW1WZXIgZm9yIGEgZ2l2ZW4gcmFuZ2Ugb3IgSU5WQUxJRFxuICogQHBhcmFtIHJhbmdlIFRoZSByYW5nZSB0byBjYWxjdWxhdGUgdGhlIG1heCBmb3JcbiAqIEByZXR1cm5zIEEgdmFsaWQgU2VtVmVyIG9yIElOVkFMSURcbiAqL1xuZXhwb3J0IGZ1bmN0aW9uIHJhbmdlTWF4KHJhbmdlOiBSYW5nZSk6IFNlbVZlciB7XG4gIGxldCBtYXg7XG4gIGZvciAoY29uc3QgY29tcGFyYXRvcnMgb2YgcmFuZ2UpIHtcbiAgICBmb3IgKGNvbnN0IGNvbXBhcmF0b3Igb2YgY29tcGFyYXRvcnMpIHtcbiAgICAgIGNvbnN0IGNhbmRpZGF0ZSA9IGNvbXBhcmF0b3JNYXgoY29tcGFyYXRvcik7XG4gICAgICBpZiAoIXRlc3RSYW5nZShjYW5kaWRhdGUsIHJhbmdlKSkgY29udGludWU7XG4gICAgICBtYXggPSAobWF4ICYmIGdyZWF0ZXJUaGFuKG1heCwgY2FuZGlkYXRlKSkgPyBtYXggOiBjYW5kaWRhdGU7XG4gICAgfVxuICB9XG4gIHJldHVybiBtYXggPz8gSU5WQUxJRDtcbn1cbiJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSwwRUFBMEU7QUFDMUUsU0FBUyxPQUFPLFFBQVEsaUJBQWlCO0FBRXpDLFNBQVMsU0FBUyxRQUFRLGtCQUFrQjtBQUM1QyxTQUFTLGFBQWEsUUFBUSx1QkFBdUI7QUFDckQsU0FBUyxXQUFXLFFBQVEsb0JBQW9CO0FBRWhEOzs7O0NBSUMsR0FDRCxPQUFPLFNBQVMsU0FBUyxLQUFZO0VBQ25DLElBQUk7RUFDSixLQUFLLE1BQU0sZUFBZSxNQUFPO0lBQy9CLEtBQUssTUFBTSxjQUFjLFlBQWE7TUFDcEMsTUFBTSxZQUFZLGNBQWM7TUFDaEMsSUFBSSxDQUFDLFVBQVUsV0FBVyxRQUFRO01BQ2xDLE1BQU0sQUFBQyxPQUFPLFlBQVksS0FBSyxhQUFjLE1BQU07SUFDckQ7RUFDRjtFQUNBLE9BQU8sT0FBTztBQUNoQiJ9

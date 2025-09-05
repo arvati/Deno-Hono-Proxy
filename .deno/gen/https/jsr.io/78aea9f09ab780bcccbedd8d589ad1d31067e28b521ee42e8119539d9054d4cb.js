@@ -1,0 +1,3 @@
+export * as colors from "./../deno.land/std@0.170.0/fmt/colors.ts";
+export * as tty from "./../deno.land/x/tty@0.1.4/mod.ts";
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BkZW5vL2RlcGxveWN0bC8xLjEyLjAvdmVuZG9yL3dhaXQtZGVwcmVjYXRlZC13YXJuaW5ncy1wci1oZWFkL2RlcHMudHMiXSwic291cmNlc0NvbnRlbnQiOlsiZXhwb3J0ICogYXMgY29sb3JzIGZyb20gXCIuLy4uL2Rlbm8ubGFuZC9zdGRAMC4xNzAuMC9mbXQvY29sb3JzLnRzXCI7XG5leHBvcnQgKiBhcyB0dHkgZnJvbSBcIi4vLi4vZGVuby5sYW5kL3gvdHR5QDAuMS40L21vZC50c1wiO1xuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLE9BQU8sS0FBSyxNQUFNLE1BQU0sMkNBQTJDO0FBQ25FLE9BQU8sS0FBSyxHQUFHLE1BQU0sb0NBQW9DIn0=

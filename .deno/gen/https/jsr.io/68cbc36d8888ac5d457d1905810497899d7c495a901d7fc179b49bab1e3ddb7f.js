@@ -1,0 +1,11 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { comparatorFormat } from "./_comparator_format.ts";
+/**
+ * Formats the range into a string
+ * @example >=0.0.0 || <1.0.0
+ * @param range The range to format
+ * @returns A string representation of the range
+ */ export function formatRange(range) {
+  return range.map((c)=>c.map((c)=>comparatorFormat(c)).join(" ")).join("||");
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvZm9ybWF0X3JhbmdlLnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIENvcHlyaWdodCAyMDE4LTIwMjQgdGhlIERlbm8gYXV0aG9ycy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4gTUlUIGxpY2Vuc2UuXG5pbXBvcnQgdHlwZSB7IFJhbmdlIH0gZnJvbSBcIi4vdHlwZXMudHNcIjtcbmltcG9ydCB7IGNvbXBhcmF0b3JGb3JtYXQgfSBmcm9tIFwiLi9fY29tcGFyYXRvcl9mb3JtYXQudHNcIjtcblxuLyoqXG4gKiBGb3JtYXRzIHRoZSByYW5nZSBpbnRvIGEgc3RyaW5nXG4gKiBAZXhhbXBsZSA+PTAuMC4wIHx8IDwxLjAuMFxuICogQHBhcmFtIHJhbmdlIFRoZSByYW5nZSB0byBmb3JtYXRcbiAqIEByZXR1cm5zIEEgc3RyaW5nIHJlcHJlc2VudGF0aW9uIG9mIHRoZSByYW5nZVxuICovXG5leHBvcnQgZnVuY3Rpb24gZm9ybWF0UmFuZ2UocmFuZ2U6IFJhbmdlKTogc3RyaW5nIHtcbiAgcmV0dXJuIHJhbmdlLm1hcCgoYykgPT4gYy5tYXAoKGMpID0+IGNvbXBhcmF0b3JGb3JtYXQoYykpLmpvaW4oXCIgXCIpKVxuICAgIC5qb2luKFwifHxcIik7XG59XG4iXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUEsMEVBQTBFO0FBRTFFLFNBQVMsZ0JBQWdCLFFBQVEsMEJBQTBCO0FBRTNEOzs7OztDQUtDLEdBQ0QsT0FBTyxTQUFTLFlBQVksS0FBWTtFQUN0QyxPQUFPLE1BQU0sR0FBRyxDQUFDLENBQUMsSUFBTSxFQUFFLEdBQUcsQ0FBQyxDQUFDLElBQU0saUJBQWlCLElBQUksSUFBSSxDQUFDLE1BQzVELElBQUksQ0FBQztBQUNWIn0=

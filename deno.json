@@ -1,0 +1,34 @@
+{
+  "imports": {
+    "std/": "https://deno.land/std@0.224.0/",
+    "/": "./",
+    "./": "./",
+    "hono": "https://deno.land/x/hono@v4.3.11/mod.ts",
+    "hono/middleware": "https://deno.land/x/hono@v4.3.11/middleware.ts",
+    "bcrypt": "https://deno.land/x/bcrypt/mod.ts",
+  },
+  "lock": true,
+  "tasks": {
+    "dev": "DENO_KV_ACCESS_TOKEN=$(echo $DENO_KV_ACCESS_TOKEN ) deno run --unstable-cron --unstable-kv --watch --frozen=false --allow-all main.ts",
+    "build": "deno compile  --output main --allow-all main.ts",
+    "serve": "./main",
+    "deploy": "DENO_DEPLOY_TOKEN=$(echo $DENO_DEPLOY_TOKEN) deployctl deploy --prod --project=coda --no-static --env=TOKEN=$(echo $TOKEN) --org=Vanaware",
+    "kv": "DENO_KV_ACCESS_TOKEN=$(echo $DENO_KV_ACCESS_TOKEN ) deno run --unstable-cron --unstable-kv --frozen=false --allow-all kv.ts",
+  },
+  "deploy": {
+    "project": "e5939a58-cee1-45af-b94b-b48878f8b08e",
+    "exclude": [
+      "replit.nix",
+      ".replit",
+      "*.sh",
+      "*.md",
+      ".*/",
+      "**/node_modules"
+    ],
+    "include": [
+      "deno.json",
+      "main.ts"
+    ],
+    "entrypoint": "main.ts"
+  }
+}

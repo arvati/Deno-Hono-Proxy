@@ -1,0 +1,7 @@
+export const normalizeIntrinsicElementProps = (props)=>{
+  if (props && 'className' in props) {
+    props['class'] = props['className'];
+    delete props['className'];
+  }
+};
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4xLjYvanN4L3V0aWxzLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImV4cG9ydCBjb25zdCBub3JtYWxpemVJbnRyaW5zaWNFbGVtZW50UHJvcHMgPSAocHJvcHM6IFJlY29yZDxzdHJpbmcsIHVua25vd24+KTogdm9pZCA9PiB7XG4gIGlmIChwcm9wcyAmJiAnY2xhc3NOYW1lJyBpbiBwcm9wcykge1xuICAgIHByb3BzWydjbGFzcyddID0gcHJvcHNbJ2NsYXNzTmFtZSddXG4gICAgZGVsZXRlIHByb3BzWydjbGFzc05hbWUnXVxuICB9XG59XG4iXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUEsT0FBTyxNQUFNLGlDQUFpQyxDQUFDO0VBQzdDLElBQUksU0FBUyxlQUFlLE9BQU87SUFDakMsS0FBSyxDQUFDLFFBQVEsR0FBRyxLQUFLLENBQUMsWUFBWTtJQUNuQyxPQUFPLEtBQUssQ0FBQyxZQUFZO0VBQzNCO0FBQ0YsRUFBQyJ9

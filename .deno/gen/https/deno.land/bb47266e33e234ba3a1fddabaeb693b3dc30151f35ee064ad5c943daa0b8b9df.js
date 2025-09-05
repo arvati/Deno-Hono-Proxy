@@ -1,0 +1,2 @@
+export { LinearRouter } from './router.ts';
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4zLjExL3JvdXRlci9saW5lYXItcm91dGVyL2luZGV4LnRzIl0sInNvdXJjZXNDb250ZW50IjpbImV4cG9ydCB7IExpbmVhclJvdXRlciB9IGZyb20gJy4vcm91dGVyLnRzJ1xuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLFNBQVMsWUFBWSxRQUFRLGNBQWEifQ==

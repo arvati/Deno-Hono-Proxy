@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "cache-control": "max-age=300",
+    "access-control-allow-origin": "*",
+    "x-xss-protection": "1; mode=block",
+    "expires": "Sat, 27 Jul 2024 17:36:06 GMT",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+    "x-content-type-options": "nosniff",
+    "accept-ranges": "bytes",
+    "date": "Sat, 27 Jul 2024 17:31:06 GMT",
+    "via": "1.1 varnish",
+    "cross-origin-resource-policy": "cross-origin",
+    "x-fastly-request-id": "f3e39e617b6b73d9545c126c56536d5b0c057cf2",
+    "x-cache": "MISS",
+    "source-age": "0",
+    "x-frame-options": "deny",
+    "x-cache-hits": "0",
+    "strict-transport-security": "max-age=31536000",
+    "vary": "Authorization,Accept-Encoding,Origin",
+    "x-github-request-id": "AD77:21C19:256F00:2A2A50:66A52ED8",
+    "content-type": "text/plain; charset=utf-8",
+    "x-timer": "S1722101466.022275,VS0,VE89",
+    "x-served-by": "cache-chi-kigq8000124-CHI",
+    "etag": "W/\"14d6cb27afdb7b9bf236bf8d9e2ca171b03b75d85e4a75b58a8f7a4f8adef00d\""
+  },
+  "url": "https://raw.githubusercontent.com/NMathar/deno-express/master/src/functions/isPathHandler.ts",
+  "now": {
+    "secs_since_epoch": 1722101466,
+    "nanos_since_epoch": 117654728
+  }
+}

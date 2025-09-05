@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "etag": "\"7a49f1723ff9b3005f937d34d5ce7360\"",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=31536000, immutable",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "x-amz-server-side-encryption": "AES256",
+    "content-length": "608",
+    "x-content-type-options": "nosniff",
+    "x-cache": "Miss from cloudfront",
+    "x-amz-replication-status": "COMPLETED",
+    "server-timing": "fetchSource;dur=294",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-amz-version-id": "pnTGDkZh73aAl9_Z5FSWAV6feHfAoEyY",
+    "content-type": "application/typescript; charset=utf-8",
+    "cross-origin-opener-policy": "same-origin",
+    "cross-origin-resource-policy": "same-origin",
+    "server": "deno/gcp-us-south1",
+    "via": "http/2 edgeproxy-h",
+    "date": "Sat, 27 Jul 2024 18:04:20 GMT",
+    "last-modified": "Sun, 16 Apr 2023 23:53:49 GMT",
+    "x-frame-options": "DENY",
+    "accept-ranges": "bytes",
+    "x-amz-cf-id": "jhVp8Bmc2nw84d1Udl-5xvVLSKE1fielLGwxS5ZG8vCNVW79vzgUCA==",
+    "vary": "Accept-Encoding, Origin",
+    "cross-origin-embedder-policy": "same-origin",
+    "x-amz-cf-pop": "DFW57-P6",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox"
+  },
+  "url": "https://deno.land/x/hono@v3.1.6/middleware.ts",
+  "now": {
+    "secs_since_epoch": 1722103459,
+    "nanos_since_epoch": 411269400
+  }
+}

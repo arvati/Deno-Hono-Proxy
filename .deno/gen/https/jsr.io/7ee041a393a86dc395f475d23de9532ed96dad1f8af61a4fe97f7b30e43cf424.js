@@ -1,0 +1,20 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { isSemVer } from "./is_semver.ts";
+import { OPERATORS } from "./_constants.ts";
+import { ALL, NONE } from "./constants.ts";
+/**
+ * Does a deep check on the value to see if it is a valid Comparator object.
+ *
+ * Objects with extra fields are still considered valid if they have at
+ * least the correct fields.
+ *
+ * Adds a type assertion if true.
+ * @param value The value to check if its a Comparator
+ * @returns True if the object is a Comparator otherwise false
+ */ export function isComparator(value) {
+  if (value === null || value === undefined || Array.isArray(value) || typeof value !== "object") return false;
+  if (value === NONE || value === ALL) return true;
+  const { operator, semver } = value;
+  return (operator === undefined || OPERATORS.includes(operator)) && isSemVer(semver);
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvX2lzX2NvbXBhcmF0b3IudHMiXSwic291cmNlc0NvbnRlbnQiOlsiLy8gQ29weXJpZ2h0IDIwMTgtMjAyNCB0aGUgRGVubyBhdXRob3JzLiBBbGwgcmlnaHRzIHJlc2VydmVkLiBNSVQgbGljZW5zZS5cbmltcG9ydCB7IGlzU2VtVmVyIH0gZnJvbSBcIi4vaXNfc2VtdmVyLnRzXCI7XG5pbXBvcnQgeyBPUEVSQVRPUlMgfSBmcm9tIFwiLi9fY29uc3RhbnRzLnRzXCI7XG5pbXBvcnQgdHlwZSB7IENvbXBhcmF0b3IgfSBmcm9tIFwiLi90eXBlcy50c1wiO1xuaW1wb3J0IHsgQUxMLCBOT05FIH0gZnJvbSBcIi4vY29uc3RhbnRzLnRzXCI7XG5cbi8qKlxuICogRG9lcyBhIGRlZXAgY2hlY2sgb24gdGhlIHZhbHVlIHRvIHNlZSBpZiBpdCBpcyBhIHZhbGlkIENvbXBhcmF0b3Igb2JqZWN0LlxuICpcbiAqIE9iamVjdHMgd2l0aCBleHRyYSBmaWVsZHMgYXJlIHN0aWxsIGNvbnNpZGVyZWQgdmFsaWQgaWYgdGhleSBoYXZlIGF0XG4gKiBsZWFzdCB0aGUgY29ycmVjdCBmaWVsZHMuXG4gKlxuICogQWRkcyBhIHR5cGUgYXNzZXJ0aW9uIGlmIHRydWUuXG4gKiBAcGFyYW0gdmFsdWUgVGhlIHZhbHVlIHRvIGNoZWNrIGlmIGl0cyBhIENvbXBhcmF0b3JcbiAqIEByZXR1cm5zIFRydWUgaWYgdGhlIG9iamVjdCBpcyBhIENvbXBhcmF0b3Igb3RoZXJ3aXNlIGZhbHNlXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiBpc0NvbXBhcmF0b3IodmFsdWU6IHVua25vd24pOiB2YWx1ZSBpcyBDb21wYXJhdG9yIHtcbiAgaWYgKFxuICAgIHZhbHVlID09PSBudWxsIHx8IHZhbHVlID09PSB1bmRlZmluZWQgfHwgQXJyYXkuaXNBcnJheSh2YWx1ZSkgfHxcbiAgICB0eXBlb2YgdmFsdWUgIT09IFwib2JqZWN0XCJcbiAgKSByZXR1cm4gZmFsc2U7XG4gIGlmICh2YWx1ZSA9PT0gTk9ORSB8fCB2YWx1ZSA9PT0gQUxMKSByZXR1cm4gdHJ1ZTtcbiAgY29uc3QgeyBvcGVyYXRvciwgc2VtdmVyIH0gPSB2YWx1ZSBhcyBDb21wYXJhdG9yO1xuICByZXR1cm4gKFxuICAgIChvcGVyYXRvciA9PT0gdW5kZWZpbmVkIHx8XG4gICAgICBPUEVSQVRPUlMuaW5jbHVkZXMob3BlcmF0b3IpKSAmJlxuICAgIGlzU2VtVmVyKHNlbXZlcilcbiAgKTtcbn1cbiJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSwwRUFBMEU7QUFDMUUsU0FBUyxRQUFRLFFBQVEsaUJBQWlCO0FBQzFDLFNBQVMsU0FBUyxRQUFRLGtCQUFrQjtBQUU1QyxTQUFTLEdBQUcsRUFBRSxJQUFJLFFBQVEsaUJBQWlCO0FBRTNDOzs7Ozs7Ozs7Q0FTQyxHQUNELE9BQU8sU0FBUyxhQUFhLEtBQWM7RUFDekMsSUFDRSxVQUFVLFFBQVEsVUFBVSxhQUFhLE1BQU0sT0FBTyxDQUFDLFVBQ3ZELE9BQU8sVUFBVSxVQUNqQixPQUFPO0VBQ1QsSUFBSSxVQUFVLFFBQVEsVUFBVSxLQUFLLE9BQU87RUFDNUMsTUFBTSxFQUFFLFFBQVEsRUFBRSxNQUFNLEVBQUUsR0FBRztFQUM3QixPQUNFLENBQUMsYUFBYSxhQUNaLFVBQVUsUUFBUSxDQUFDLFNBQVMsS0FDOUIsU0FBUztBQUViIn0=

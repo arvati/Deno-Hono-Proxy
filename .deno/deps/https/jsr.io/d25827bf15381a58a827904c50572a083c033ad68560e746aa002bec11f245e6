@@ -1,0 +1,1690 @@
+{
+  "manifest": {
+    "/writer_from_stream_writer.ts": {
+      "size": 1081,
+      "checksum": "sha256-1db2c1cb27c3775c3dff5640d6b0260be65a4d6ca51a1caa4bdc1ac872e52506"
+    },
+    "/writable_stream_from_writer.ts": {
+      "size": 1008,
+      "checksum": "sha256-aae44948285ed9833c8e99bfb515f6b797d58766af6f8e92c703c1b81eadc836"
+    },
+    "/early_zip_readable_streams_test.ts": {
+      "size": 990,
+      "checksum": "sha256-51a66b56d1b83a87de592333a616fd76ebb5ff100f6b0c5f00634135d7e4bb5a"
+    },
+    "/_common.ts": {
+      "size": 697,
+      "checksum": "sha256-4f9f2958d853b9a456be033631dabb7519daa68ee4d02caf53e2ecbffaf5805f"
+    },
+    "/to_blob_test.ts": {
+      "size": 610,
+      "checksum": "sha256-7d6b8dc75ce25bbc6469e01a6393d178bfc5881f96c294e7e29973155c86f756"
+    },
+    "/to_transform_stream.ts": {
+      "size": 2372,
+      "checksum": "sha256-84dcac14850118b614036324c052db83e49244c6ce3b03566ef08bc69ff4eccc"
+    },
+    "/delimiter_stream.ts": {
+      "size": 10799,
+      "checksum": "sha256-13e96c6632fe142fee7b46d1c91292978dcfa4dcfd06d9c3ab5941cc3c9dfda6"
+    },
+    "/writer_from_stream_writer_test.ts": {
+      "size": 846,
+      "checksum": "sha256-dc573b99548fd6e861d3974f9e00628959301c3c7edb39b256e5c985ec4d711c"
+    },
+    "/to_blob.ts": {
+      "size": 612,
+      "checksum": "sha256-b76dd0a25822cb775260c5e8f0567242a89344085d188a00cca51e0852e944a0"
+    },
+    "/to_transform_stream_test.ts": {
+      "size": 6027,
+      "checksum": "sha256-73252b3ad0e72cebe583f7293e056f8ee9e5118945e86eabd20b1adefbecb72b"
+    },
+    "/delimiter_stream_test.ts": {
+      "size": 5556,
+      "checksum": "sha256-91a4d4adcf0f5a015938a654dba1edc258d16145e0a78ad23b8de8e0216bf647"
+    },
+    "/readable_stream_from_reader.ts": {
+      "size": 1896,
+      "checksum": "sha256-bf3a37e7ec4719f49eee4dd6ce91e33d01059d5daa35bbbe4d8726c69ccfd5ee"
+    },
+    "/text_line_stream_test.ts": {
+      "size": 2910,
+      "checksum": "sha256-a6c87ec2a3aebd5b32d99bf53f8c73dabcd6dee47207794ac475fe4efe434d17"
+    },
+    "/to_json_test.ts": {
+      "size": 587,
+      "checksum": "sha256-a8105db85be5b7dbde46aed5a21401332eb9d40451a9bdd7098670a9e7e97d33"
+    },
+    "/iterate_reader.ts": {
+      "size": 2524,
+      "checksum": "sha256-16c52f8a7fca01deb875bb0573dce37adf1bf32d4b054df0efacb441ceaaf62b"
+    },
+    "/reader_from_stream_reader_test.ts": {
+      "size": 2839,
+      "checksum": "sha256-9b2cf7171fb239b6f6f5cc407ca5077cf24609afa2b7ff0189346e720c87bf98"
+    },
+    "/to_json.ts": {
+      "size": 660,
+      "checksum": "sha256-26efd1952ec9fc0802b18c9dcad54ef0db50c3e3ea1552f971ea0b257cacdb39"
+    },
+    "/deno.json": {
+      "size": 1274,
+      "checksum": "sha256-7a7d9c567ac7011bdf37f6b16b025513a69a5f4412031b556d76a9270f84e545"
+    },
+    "/iterate_reader_test.ts": {
+      "size": 2947,
+      "checksum": "sha256-1a29b32f37603fa63d5907cebc702a7efd592abadef6ef77572b50b3ed16498b"
+    },
+    "/to_array_buffer.ts": {
+      "size": 991,
+      "checksum": "sha256-bdda193ad7c5acc174fa4a077598160ea995f584114e6ab37819fcb96b2bca6c"
+    },
+    "/limited_transform_stream_test.ts": {
+      "size": 835,
+      "checksum": "sha256-3a87ed555f29e150a10e5304aba60935cef142b10ce6c6c31fab0937bd79d270"
+    },
+    "/reader_from_stream_reader.ts": {
+      "size": 1053,
+      "checksum": "sha256-17bfde1c3c915497d782e2576944c70809d184048597167df647b22d56a50bc3"
+    },
+    "/merge_readable_streams_test.ts": {
+      "size": 1324,
+      "checksum": "sha256-6d651167ec17bf0d9640cb7190219dbda89b4de6a9bcb88581a606c2c92a9258"
+    },
+    "/buffer.ts": {
+      "size": 5835,
+      "checksum": "sha256-59b8198cd023081f7cabceee0fa3cd4f37193f2e3b09c059abe5f147724c2b60"
+    },
+    "/reader_from_iterable_test.ts": {
+      "size": 766,
+      "checksum": "sha256-2efa29faa04f000c6beef5b768cad4b1754348ee36b29a56c8fb9753fe9b76b0"
+    },
+    "/readable_stream_from_reader_test.ts": {
+      "size": 3178,
+      "checksum": "sha256-7ab8e269aeb2d67d666563641e79c0073e0e33af4dc8394af7b1c654a8e06b06"
+    },
+    "/early_zip_readable_streams.ts": {
+      "size": 1433,
+      "checksum": "sha256-58bf38f2b190253bb11a82faa2de137437e7a5cb6e130e87b9b4917e6dc6f25a"
+    },
+    "/_test_common.ts": {
+      "size": 1125,
+      "checksum": "sha256-84bf013c55cc5fcc8e3b35f5b1c145646f66be8b2ee65c1cc051a5bfa27001a3"
+    },
+    "/writable_stream_from_writer_test.ts": {
+      "size": 3355,
+      "checksum": "sha256-7ab48914236fdf6c7c76579076318b7af8d8ae196961005d5350831df930395c"
+    },
+    "/byte_slice_stream_test.ts": {
+      "size": 1460,
+      "checksum": "sha256-a23ecb9cf3c96fe01727539707c6c672702b95842b732bf15bf47782db790e17"
+    },
+    "/to_text.ts": {
+      "size": 852,
+      "checksum": "sha256-3cb84a100de1edd9e308a9383785d4033ea44933b858e67418b2cf89cb4e288e"
+    },
+    "/text_delimiter_stream.ts": {
+      "size": 2444,
+      "checksum": "sha256-fecfa37b83b9d57296ec6c83637f15c82b76d0e52cd9b46352cc9862ca454f01"
+    },
+    "/text_line_stream.ts": {
+      "size": 2006,
+      "checksum": "sha256-38a33d22a14a3841602123aec53c2c29c30554f75686c8ab4e54a07879716007"
+    },
+    "/mod.ts": {
+      "size": 1134,
+      "checksum": "sha256-d56624832b9649b680c74ab9c77e746e8be81ae1a24756cc04623e25a0d43ce9"
+    },
+    "/zip_readable_streams.ts": {
+      "size": 1491,
+      "checksum": "sha256-5050c5f2cda62d3e5ec3e3c824e21a9bac92ce4eef45390da6e780f7228c7020"
+    },
+    "/to_array_buffer_test.ts": {
+      "size": 513,
+      "checksum": "sha256-59febc6d51d91ef7df3c4b9e603c879248cf57b58aa80cebfb3fbb3a661edd24"
+    },
+    "/to_text_test.ts": {
+      "size": 547,
+      "checksum": "sha256-a7cfa3eafc18ef7e803654964fbdb888ac4c5e995a5ef8f113b31f4190da8020"
+    },
+    "/limited_transform_stream.ts": {
+      "size": 1110,
+      "checksum": "sha256-102afa4e1ba09bceaa4e28f8f7c4681319d41631169793a6f48478c7d53917d7"
+    },
+    "/limited_bytes_transform_stream_test.ts": {
+      "size": 1124,
+      "checksum": "sha256-96ddf1e9e1e09bdffc4635b1b171d075121ece450844436756c26cc1d380c050"
+    },
+    "/buffer_test.ts": {
+      "size": 1332,
+      "checksum": "sha256-8c3488ac660289fd76baebfb93d175b5cc222b9b18de79ef6f311ed18638cce4"
+    },
+    "/zip_readable_streams_test.ts": {
+      "size": 779,
+      "checksum": "sha256-fd07d7fc91662d44d161935770dd397b21e4d0c2f5532038a1af889b839188d3"
+    },
+    "/text_delimiter_stream_test.ts": {
+      "size": 2292,
+      "checksum": "sha256-0aed7c8f576c0e803a9d7cda4faa003246c9b78168560c352d201362bd4ea150"
+    },
+    "/limited_bytes_transform_stream.ts": {
+      "size": 1294,
+      "checksum": "sha256-96b5f876eded4702955dceb5ad069e164693ad8f69e4b7b9510c97378985f72a"
+    },
+    "/reader_from_iterable.ts": {
+      "size": 1990,
+      "checksum": "sha256-2394215577f3d68fe4214d7d68fe9fd2e2cdc2360b3ebc1caf86bb7619fe04ba"
+    },
+    "/byte_slice_stream.ts": {
+      "size": 1445,
+      "checksum": "sha256-d7dc701a71ad5e0e2a01cf10fc2eb5d185b68fc431cb2975b769c7c392102a1f"
+    },
+    "/merge_readable_streams.ts": {
+      "size": 1552,
+      "checksum": "sha256-fb87b64c19c790edf0e6dae4af616d5bf7ee7aae3df23c84d506fb4c9cbb49d9"
+    }
+  },
+  "moduleGraph1": {
+    "/to_json.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              38
+            ]
+          ],
+          "specifier": "./to_text.ts",
+          "specifierRange": [
+            [
+              3,
+              23
+            ],
+            [
+              3,
+              37
+            ]
+          ]
+        }
+      ]
+    },
+    "/reader_from_stream_reader.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              116
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/reader_from_stream_reader",
+          "specifierRange": [
+            [
+              3,
+              66
+            ],
+            [
+              3,
+              115
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              58
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/types",
+          "specifierRange": [
+            [
+              4,
+              28
+            ],
+            [
+              4,
+              57
+            ]
+          ]
+        }
+      ]
+    },
+    "/limited_bytes_transform_stream.ts": {},
+    "/iterate_reader.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              6,
+              46
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/iterate_reader",
+          "specifierRange": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              70
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/types",
+          "specifierRange": [
+            [
+              7,
+              40
+            ],
+            [
+              7,
+              69
+            ]
+          ]
+        }
+      ]
+    },
+    "/to_transform_stream.ts": {},
+    "/text_delimiter_stream.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              41
+            ]
+          ],
+          "specifier": "./_common.ts",
+          "specifierRange": [
+            [
+              3,
+              26
+            ],
+            [
+              3,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              5,
+              0
+            ],
+            [
+              8,
+              31
+            ]
+          ],
+          "specifier": "./delimiter_stream.ts",
+          "specifierRange": [
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              30
+            ]
+          ]
+        }
+      ]
+    },
+    "/delimiter_stream.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              57
+            ]
+          ],
+          "specifier": "jsr:/@std/bytes@^0.217.0/concat",
+          "specifierRange": [
+            [
+              3,
+              23
+            ],
+            [
+              3,
+              56
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              41
+            ]
+          ],
+          "specifier": "./_common.ts",
+          "specifierRange": [
+            [
+              4,
+              26
+            ],
+            [
+              4,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    "/to_array_buffer.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              57
+            ]
+          ],
+          "specifier": "jsr:/@std/bytes@^0.217.0/concat",
+          "specifierRange": [
+            [
+              3,
+              23
+            ],
+            [
+              3,
+              56
+            ]
+          ]
+        }
+      ]
+    },
+    "/mod.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "export",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": "*\n * Utilities for working with the\n * {@link https://developer.mozilla.org/en-US/docs/Web/API/Streams_API | Streams API}.\n *\n * Includes buffering and conversion.\n *\n * @module\n ",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  8,
+                  3
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              28
+            ]
+          ],
+          "specifier": "./buffer.ts",
+          "specifierRange": [
+            [
+              10,
+              14
+            ],
+            [
+              10,
+              27
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              39
+            ]
+          ],
+          "specifier": "./byte_slice_stream.ts",
+          "specifierRange": [
+            [
+              11,
+              14
+            ],
+            [
+              11,
+              38
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              38
+            ]
+          ],
+          "specifier": "./delimiter_stream.ts",
+          "specifierRange": [
+            [
+              12,
+              14
+            ],
+            [
+              12,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              48
+            ]
+          ],
+          "specifier": "./early_zip_readable_streams.ts",
+          "specifierRange": [
+            [
+              13,
+              14
+            ],
+            [
+              13,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              14,
+              0
+            ],
+            [
+              14,
+              36
+            ]
+          ],
+          "specifier": "./iterate_reader.ts",
+          "specifierRange": [
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              52
+            ]
+          ],
+          "specifier": "./limited_bytes_transform_stream.ts",
+          "specifierRange": [
+            [
+              15,
+              14
+            ],
+            [
+              15,
+              51
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              46
+            ]
+          ],
+          "specifier": "./limited_transform_stream.ts",
+          "specifierRange": [
+            [
+              16,
+              14
+            ],
+            [
+              16,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              17,
+              0
+            ],
+            [
+              17,
+              44
+            ]
+          ],
+          "specifier": "./merge_readable_streams.ts",
+          "specifierRange": [
+            [
+              17,
+              14
+            ],
+            [
+              17,
+              43
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              18,
+              0
+            ],
+            [
+              18,
+              49
+            ]
+          ],
+          "specifier": "./readable_stream_from_reader.ts",
+          "specifierRange": [
+            [
+              18,
+              14
+            ],
+            [
+              18,
+              48
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              19,
+              0
+            ],
+            [
+              19,
+              42
+            ]
+          ],
+          "specifier": "./reader_from_iterable.ts",
+          "specifierRange": [
+            [
+              19,
+              14
+            ],
+            [
+              19,
+              41
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              47
+            ]
+          ],
+          "specifier": "./reader_from_stream_reader.ts",
+          "specifierRange": [
+            [
+              20,
+              14
+            ],
+            [
+              20,
+              46
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              21,
+              0
+            ],
+            [
+              21,
+              43
+            ]
+          ],
+          "specifier": "./text_delimiter_stream.ts",
+          "specifierRange": [
+            [
+              21,
+              14
+            ],
+            [
+              21,
+              42
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              22,
+              0
+            ],
+            [
+              22,
+              38
+            ]
+          ],
+          "specifier": "./text_line_stream.ts",
+          "specifierRange": [
+            [
+              22,
+              14
+            ],
+            [
+              22,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              23,
+              0
+            ],
+            [
+              23,
+              37
+            ]
+          ],
+          "specifier": "./to_array_buffer.ts",
+          "specifierRange": [
+            [
+              23,
+              14
+            ],
+            [
+              23,
+              36
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              24,
+              0
+            ],
+            [
+              24,
+              29
+            ]
+          ],
+          "specifier": "./to_blob.ts",
+          "specifierRange": [
+            [
+              24,
+              14
+            ],
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              25,
+              0
+            ],
+            [
+              25,
+              29
+            ]
+          ],
+          "specifier": "./to_json.ts",
+          "specifierRange": [
+            [
+              25,
+              14
+            ],
+            [
+              25,
+              28
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              26,
+              0
+            ],
+            [
+              26,
+              29
+            ]
+          ],
+          "specifier": "./to_text.ts",
+          "specifierRange": [
+            [
+              26,
+              14
+            ],
+            [
+              26,
+              28
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              27,
+              0
+            ],
+            [
+              27,
+              41
+            ]
+          ],
+          "specifier": "./to_transform_stream.ts",
+          "specifierRange": [
+            [
+              27,
+              14
+            ],
+            [
+              27,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              28,
+              0
+            ],
+            [
+              28,
+              49
+            ]
+          ],
+          "specifier": "./writable_stream_from_writer.ts",
+          "specifierRange": [
+            [
+              28,
+              14
+            ],
+            [
+              28,
+              48
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              29,
+              0
+            ],
+            [
+              29,
+              47
+            ]
+          ],
+          "specifier": "./writer_from_stream_writer.ts",
+          "specifierRange": [
+            [
+              29,
+              14
+            ],
+            [
+              29,
+              46
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              30,
+              0
+            ],
+            [
+              30,
+              42
+            ]
+          ],
+          "specifier": "./zip_readable_streams.ts",
+          "specifierRange": [
+            [
+              30,
+              14
+            ],
+            [
+              30,
+              41
+            ]
+          ]
+        }
+      ]
+    },
+    "/writer_from_stream_writer.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              58
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/types",
+          "specifierRange": [
+            [
+              3,
+              28
+            ],
+            [
+              3,
+              57
+            ]
+          ]
+        }
+      ]
+    },
+    "/zip_readable_streams.ts": {},
+    "/early_zip_readable_streams.ts": {},
+    "/buffer.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              58
+            ]
+          ],
+          "specifier": "jsr:/@std/assert@^0.217.0/assert",
+          "specifierRange": [
+            [
+              3,
+              23
+            ],
+            [
+              3,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              53
+            ]
+          ],
+          "specifier": "jsr:/@std/bytes@^0.217.0/copy",
+          "specifierRange": [
+            [
+              4,
+              21
+            ],
+            [
+              4,
+              52
+            ]
+          ]
+        }
+      ]
+    },
+    "/to_text.ts": {},
+    "/text_line_stream.ts": {},
+    "/byte_slice_stream.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              58
+            ]
+          ],
+          "specifier": "jsr:/@std/assert@^0.217.0/assert",
+          "specifierRange": [
+            [
+              3,
+              23
+            ],
+            [
+              3,
+              57
+            ]
+          ]
+        }
+      ]
+    },
+    "/_common.ts": {},
+    "/to_blob.ts": {},
+    "/merge_readable_streams.ts": {},
+    "/readable_stream_from_reader.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              76
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/to_readable_stream",
+          "specifierRange": [
+            [
+              3,
+              33
+            ],
+            [
+              3,
+              75
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              66
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/types",
+          "specifierRange": [
+            [
+              4,
+              36
+            ],
+            [
+              4,
+              65
+            ]
+          ]
+        }
+      ]
+    },
+    "/limited_transform_stream.ts": {},
+    "/reader_from_iterable.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              54
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/buffer",
+          "specifierRange": [
+            [
+              3,
+              23
+            ],
+            [
+              3,
+              53
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              59
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/write_all",
+          "specifierRange": [
+            [
+              4,
+              25
+            ],
+            [
+              4,
+              58
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              53
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/types",
+          "specifierRange": [
+            [
+              5,
+              23
+            ],
+            [
+              5,
+              52
+            ]
+          ]
+        }
+      ]
+    },
+    "/writable_stream_from_writer.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              58
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/types",
+          "specifierRange": [
+            [
+              3,
+              28
+            ],
+            [
+              3,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              76
+            ]
+          ],
+          "specifier": "jsr:/@std/io@^0.217.0/to_writable_stream",
+          "specifierRange": [
+            [
+              4,
+              33
+            ],
+            [
+              4,
+              75
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exports": {
+    ".": "./mod.ts",
+    "./buffer": "./buffer.ts",
+    "./byte_slice_stream": "./byte_slice_stream.ts",
+    "./delimiter_stream": "./delimiter_stream.ts",
+    "./early_zip_readable_streams": "./early_zip_readable_streams.ts",
+    "./iterate_reader": "./iterate_reader.ts",
+    "./limited_bytes_transform_stream": "./limited_bytes_transform_stream.ts",
+    "./limited_transform_stream": "./limited_transform_stream.ts",
+    "./merge_readable_streams": "./merge_readable_streams.ts",
+    "./readable_stream_from_reader": "./readable_stream_from_reader.ts",
+    "./reader_from_iterable": "./reader_from_iterable.ts",
+    "./reader_from_stream_reader": "./reader_from_stream_reader.ts",
+    "./text_delimiter_stream": "./text_delimiter_stream.ts",
+    "./text_line_stream": "./text_line_stream.ts",
+    "./to_array_buffer": "./to_array_buffer.ts",
+    "./to_blob": "./to_blob.ts",
+    "./to_json": "./to_json.ts",
+    "./to_text": "./to_text.ts",
+    "./to_transform_stream": "./to_transform_stream.ts",
+    "./writable_stream_from_writer": "./writable_stream_from_writer.ts",
+    "./writer_from_stream_writer": "./writer_from_stream_writer.ts",
+    "./zip_readable_streams": "./zip_readable_streams.ts"
+  }
+}

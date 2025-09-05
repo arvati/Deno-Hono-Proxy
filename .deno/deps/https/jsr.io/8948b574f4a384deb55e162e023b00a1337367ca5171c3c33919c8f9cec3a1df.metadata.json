@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "expires": "Sun, 27 Jul 2025 18:23:55 GMT",
+    "x-jsr-cache-status": "miss",
+    "content-security-policy": "default-src 'none'; script-src 'none'; style-src 'none'; img-src 'none'; font-src 'none'; connect-src 'none'; frame-src 'none'; object-src 'none'; frame-ancestors 'none'; sandbox; form-action 'none';",
+    "via": "1.1 google",
+    "etag": "\"e6b4dc56c843215f06ad16cf2eb32afe\"",
+    "access-control-allow-origin": "*",
+    "cache-control": "public, max-age=31536000, immutable",
+    "x-guploader-uploadid": "AHxI1nNxETB2yWwNZUJn8Hd4v2cqg3LQAv3uF2Oe6LyitTGeb_ATI2yuKfCA7ivQ7tW6v8oDio1IyvjiKQ",
+    "server": "UploadServer",
+    "content-type": "text/typescript",
+    "accept-ranges": "bytes",
+    "x-content-type-options": "nosniff",
+    "x-jsr-cache-id": "CBF-8172d91d",
+    "cross-origin-resource-policy": "cross-origin",
+    "x-goog-stored-content-length": "2736",
+    "x-goog-storage-class": "STANDARD",
+    "access-control-expose-headers": "*",
+    "last-modified": "Thu, 14 Mar 2024 18:55:35 GMT",
+    "x-goog-stored-content-encoding": "identity",
+    "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+    "x-goog-generation": "1710442535132538",
+    "x-robots-tag": "noindex",
+    "x-goog-hash": "crc32c=wf+FFw==,md5=5rTcVshDIV8GrRbPLrMq/g==",
+    "date": "Sat, 27 Jul 2024 18:23:55 GMT",
+    "x-goog-metageneration": "1",
+    "content-length": "2736"
+  },
+  "url": "https://jsr.io/@deno/deployctl/1.12.0/vendor/deno.land/x/tty@0.1.4/tty_sync.ts",
+  "now": {
+    "secs_since_epoch": 1722104635,
+    "nanos_since_epoch": 643600616
+  }
+}

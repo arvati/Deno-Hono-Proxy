@@ -1,0 +1,10 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { compare } from "./compare.ts";
+/**
+ * Returns `true` if both semantic versions are logically equivalent, even if they're not the exact same version object.
+ *
+ * This is equal to `compare(s0, s1) === 0`.
+ */ export function equals(s0, s1) {
+  return compare(s0, s1) === 0;
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvZXF1YWxzLnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIENvcHlyaWdodCAyMDE4LTIwMjQgdGhlIERlbm8gYXV0aG9ycy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4gTUlUIGxpY2Vuc2UuXG5pbXBvcnQgeyBjb21wYXJlIH0gZnJvbSBcIi4vY29tcGFyZS50c1wiO1xuaW1wb3J0IHR5cGUgeyBTZW1WZXIgfSBmcm9tIFwiLi90eXBlcy50c1wiO1xuXG4vKipcbiAqIFJldHVybnMgYHRydWVgIGlmIGJvdGggc2VtYW50aWMgdmVyc2lvbnMgYXJlIGxvZ2ljYWxseSBlcXVpdmFsZW50LCBldmVuIGlmIHRoZXkncmUgbm90IHRoZSBleGFjdCBzYW1lIHZlcnNpb24gb2JqZWN0LlxuICpcbiAqIFRoaXMgaXMgZXF1YWwgdG8gYGNvbXBhcmUoczAsIHMxKSA9PT0gMGAuXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiBlcXVhbHMoczA6IFNlbVZlciwgczE6IFNlbVZlcik6IGJvb2xlYW4ge1xuICByZXR1cm4gY29tcGFyZShzMCwgczEpID09PSAwO1xufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLDBFQUEwRTtBQUMxRSxTQUFTLE9BQU8sUUFBUSxlQUFlO0FBR3ZDOzs7O0NBSUMsR0FDRCxPQUFPLFNBQVMsT0FBTyxFQUFVLEVBQUUsRUFBVTtFQUMzQyxPQUFPLFFBQVEsSUFBSSxRQUFRO0FBQzdCIn0=

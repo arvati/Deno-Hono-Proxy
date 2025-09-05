@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "accept-ranges": "bytes",
+    "x-cache": "Miss from cloudfront",
+    "cache-control": "public, max-age=31536000, immutable",
+    "cross-origin-embedder-policy": "same-origin",
+    "cross-origin-opener-policy": "same-origin",
+    "x-content-type-options": "nosniff",
+    "last-modified": "Sun, 12 May 2024 22:56:24 GMT",
+    "x-frame-options": "DENY",
+    "etag": "\"9461739ebf3374a903fd931cedafddc1\"",
+    "content-type": "application/typescript; charset=utf-8",
+    "content-length": "1170",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "server-timing": "fetchSource;dur=158",
+    "date": "Sat, 27 Jul 2024 18:05:49 GMT",
+    "server": "deno/gcp-us-south1",
+    "x-amz-cf-id": "6Y5OyIP-j1nFhdMolRFAWeg4TAESLbua3A4csU_0dZsQtkHCKEKiAg==",
+    "cross-origin-resource-policy": "same-origin",
+    "via": "http/2 edgeproxy-h",
+    "x-amz-replication-status": "COMPLETED",
+    "access-control-allow-origin": "*",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+    "vary": "Accept-Encoding, Origin",
+    "x-amz-cf-pop": "DFW57-P6",
+    "x-amz-server-side-encryption": "AES256",
+    "x-amz-version-id": "GGwgb7rHhKm7q7B1KNvWLmzb9mkGYd3o"
+  },
+  "url": "https://deno.land/x/hono@v4.3.6/utils/buffer.ts",
+  "now": {
+    "secs_since_epoch": 1722103548,
+    "nanos_since_epoch": 421326342
+  }
+}

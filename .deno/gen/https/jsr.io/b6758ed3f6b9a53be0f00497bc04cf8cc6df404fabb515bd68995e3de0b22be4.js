@@ -1,0 +1,18 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { testRange } from "./test_range.ts";
+import { greaterThan } from "./greater_than.ts";
+/**
+ * Returns the highest version in the list that satisfies the range, or `undefined`
+ * if none of them do.
+ * @param versions The versions to check.
+ * @param range The range of possible versions to compare to.
+ * @returns The highest version in versions that satisfies the range.
+ */ export function maxSatisfying(versions, range) {
+  let max;
+  for (const version of versions){
+    if (!testRange(version, range)) continue;
+    max = max && greaterThan(max, version) ? max : version;
+  }
+  return max;
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvbWF4X3NhdGlzZnlpbmcudHMiXSwic291cmNlc0NvbnRlbnQiOlsiLy8gQ29weXJpZ2h0IDIwMTgtMjAyNCB0aGUgRGVubyBhdXRob3JzLiBBbGwgcmlnaHRzIHJlc2VydmVkLiBNSVQgbGljZW5zZS5cbmltcG9ydCB0eXBlIHsgUmFuZ2UsIFNlbVZlciB9IGZyb20gXCIuL3R5cGVzLnRzXCI7XG5pbXBvcnQgeyB0ZXN0UmFuZ2UgfSBmcm9tIFwiLi90ZXN0X3JhbmdlLnRzXCI7XG5pbXBvcnQgeyBncmVhdGVyVGhhbiB9IGZyb20gXCIuL2dyZWF0ZXJfdGhhbi50c1wiO1xuXG4vKipcbiAqIFJldHVybnMgdGhlIGhpZ2hlc3QgdmVyc2lvbiBpbiB0aGUgbGlzdCB0aGF0IHNhdGlzZmllcyB0aGUgcmFuZ2UsIG9yIGB1bmRlZmluZWRgXG4gKiBpZiBub25lIG9mIHRoZW0gZG8uXG4gKiBAcGFyYW0gdmVyc2lvbnMgVGhlIHZlcnNpb25zIHRvIGNoZWNrLlxuICogQHBhcmFtIHJhbmdlIFRoZSByYW5nZSBvZiBwb3NzaWJsZSB2ZXJzaW9ucyB0byBjb21wYXJlIHRvLlxuICogQHJldHVybnMgVGhlIGhpZ2hlc3QgdmVyc2lvbiBpbiB2ZXJzaW9ucyB0aGF0IHNhdGlzZmllcyB0aGUgcmFuZ2UuXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiBtYXhTYXRpc2Z5aW5nKFxuICB2ZXJzaW9uczogU2VtVmVyW10sXG4gIHJhbmdlOiBSYW5nZSxcbik6IFNlbVZlciB8IHVuZGVmaW5lZCB7XG4gIGxldCBtYXg7XG4gIGZvciAoY29uc3QgdmVyc2lvbiBvZiB2ZXJzaW9ucykge1xuICAgIGlmICghdGVzdFJhbmdlKHZlcnNpb24sIHJhbmdlKSkgY29udGludWU7XG4gICAgbWF4ID0gbWF4ICYmIGdyZWF0ZXJUaGFuKG1heCwgdmVyc2lvbikgPyBtYXggOiB2ZXJzaW9uO1xuICB9XG4gIHJldHVybiBtYXg7XG59XG4iXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUEsMEVBQTBFO0FBRTFFLFNBQVMsU0FBUyxRQUFRLGtCQUFrQjtBQUM1QyxTQUFTLFdBQVcsUUFBUSxvQkFBb0I7QUFFaEQ7Ozs7OztDQU1DLEdBQ0QsT0FBTyxTQUFTLGNBQ2QsUUFBa0IsRUFDbEIsS0FBWTtFQUVaLElBQUk7RUFDSixLQUFLLE1BQU0sV0FBVyxTQUFVO0lBQzlCLElBQUksQ0FBQyxVQUFVLFNBQVMsUUFBUTtJQUNoQyxNQUFNLE9BQU8sWUFBWSxLQUFLLFdBQVcsTUFBTTtFQUNqRDtFQUNBLE9BQU87QUFDVCJ9

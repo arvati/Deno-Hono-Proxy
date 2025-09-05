@@ -1,0 +1,3 @@
+export { jsxDEV as jsx, Fragment } from './jsx-dev-runtime.ts';
+export { jsxDEV as jsxs } from './jsx-dev-runtime.ts';
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4xLjYvanN4L2RvbS9qc3gtcnVudGltZS50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJleHBvcnQgeyBqc3hERVYgYXMganN4LCBGcmFnbWVudCB9IGZyb20gJy4vanN4LWRldi1ydW50aW1lLnRzJ1xuZXhwb3J0IHsganN4REVWIGFzIGpzeHMgfSBmcm9tICcuL2pzeC1kZXYtcnVudGltZS50cydcbiJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSxTQUFTLFVBQVUsR0FBRyxFQUFFLFFBQVEsUUFBUSx1QkFBc0I7QUFDOUQsU0FBUyxVQUFVLElBQUksUUFBUSx1QkFBc0IifQ==

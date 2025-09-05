@@ -1,0 +1,15 @@
+import { semverGreaterThanOrEquals, semverParse } from "./../../deps.ts";
+export { parseEntrypoint } from "./entrypoint.ts";
+export { API, APIError } from "./api.ts";
+export { walk } from "./walk.ts";
+export { fromFileUrl, resolve } from "./../../deps.ts";
+// deno-lint-ignore no-explicit-any
+export function isTerminal(stream) {
+  if (semverGreaterThanOrEquals(semverParse(Deno.version.deno), semverParse("1.40.0"))) {
+    return stream.isTerminal();
+  } else {
+    // deno-lint-ignore no-deprecated-deno-api
+    return Deno.isatty(stream.rid);
+  }
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BkZW5vL2RlcGxveWN0bC8xLjEyLjAvc3JjL3V0aWxzL21vZC50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBzZW12ZXJHcmVhdGVyVGhhbk9yRXF1YWxzLCBzZW12ZXJQYXJzZSB9IGZyb20gXCIuLy4uLy4uL2RlcHMudHNcIjtcblxuZXhwb3J0IHsgcGFyc2VFbnRyeXBvaW50IH0gZnJvbSBcIi4vZW50cnlwb2ludC50c1wiO1xuZXhwb3J0IHsgQVBJLCBBUElFcnJvciB9IGZyb20gXCIuL2FwaS50c1wiO1xuZXhwb3J0IHsgd2FsayB9IGZyb20gXCIuL3dhbGsudHNcIjtcbmV4cG9ydCB7IGZyb21GaWxlVXJsLCByZXNvbHZlIH0gZnJvbSBcIi4vLi4vLi4vZGVwcy50c1wiO1xuXG4vLyBkZW5vLWxpbnQtaWdub3JlIG5vLWV4cGxpY2l0LWFueVxuZXhwb3J0IGZ1bmN0aW9uIGlzVGVybWluYWwoc3RyZWFtOiBhbnkpIHtcbiAgaWYgKFxuICAgIHNlbXZlckdyZWF0ZXJUaGFuT3JFcXVhbHMoXG4gICAgICBzZW12ZXJQYXJzZShEZW5vLnZlcnNpb24uZGVubyksXG4gICAgICBzZW12ZXJQYXJzZShcIjEuNDAuMFwiKSxcbiAgICApXG4gICkge1xuICAgIHJldHVybiBzdHJlYW0uaXNUZXJtaW5hbCgpO1xuICB9IGVsc2Uge1xuICAgIC8vIGRlbm8tbGludC1pZ25vcmUgbm8tZGVwcmVjYXRlZC1kZW5vLWFwaVxuICAgIHJldHVybiBEZW5vLmlzYXR0eShzdHJlYW0ucmlkKTtcbiAgfVxufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLFNBQVMseUJBQXlCLEVBQUUsV0FBVyxRQUFRLGtCQUFrQjtBQUV6RSxTQUFTLGVBQWUsUUFBUSxrQkFBa0I7QUFDbEQsU0FBUyxHQUFHLEVBQUUsUUFBUSxRQUFRLFdBQVc7QUFDekMsU0FBUyxJQUFJLFFBQVEsWUFBWTtBQUNqQyxTQUFTLFdBQVcsRUFBRSxPQUFPLFFBQVEsa0JBQWtCO0FBRXZELG1DQUFtQztBQUNuQyxPQUFPLFNBQVMsV0FBVyxNQUFXO0VBQ3BDLElBQ0UsMEJBQ0UsWUFBWSxLQUFLLE9BQU8sQ0FBQyxJQUFJLEdBQzdCLFlBQVksWUFFZDtJQUNBLE9BQU8sT0FBTyxVQUFVO0VBQzFCLE9BQU87SUFDTCwwQ0FBMEM7SUFDMUMsT0FBTyxLQUFLLE1BQU0sQ0FBQyxPQUFPLEdBQUc7RUFDL0I7QUFDRiJ9

@@ -1,0 +1,37 @@
+onBoot = "/usr/bin/env bash ${HOME}/${REPL_SLUG}/init.sh"
+compile = "/usr/bin/env bash ${HOME}/${REPL_SLUG}/init.sh"
+run = "deno task dev"
+hidden = [".deno"]
+
+[nix]
+channel = "unstable"
+
+[env]
+PATH = "${PATH}:${HOME}/.deno/bin:${HOME}/${REPL_SLUG}/.deno/bin"
+DENO_INSTALL = "${HOME}/.deno"
+DENO_DIR = "${HOME}/${REPL_SLUG}/.deno"
+DENO_INSTALL_ROOT = "${HOME}/${REPL_SLUG}/.deno"
+DENO_NO_UPDATE_CHECK = "1"
+DENO_NO_PACKAGE_JSON = "1"
+DENO_NO_PROMPT = "1"
+
+[languages.deno]
+pattern = "**/*.{ts,js}"
+[languages.deno.languageServer]
+start = ["deno", "lsp"]
+[languages.deno.languageServer.initializationOptions]
+enable = true
+lint = true
+
+[deployment]
+build = ["sh", "-c", "/usr/bin/env bash ${HOME}/${REPL_SLUG}/init.sh"]
+run = ["sh", "-c", "chmod +x main ; deno task dev"]
+deploymentTarget = "cloudrun"
+ignorePorts = false
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[agent]
+expertMode = true

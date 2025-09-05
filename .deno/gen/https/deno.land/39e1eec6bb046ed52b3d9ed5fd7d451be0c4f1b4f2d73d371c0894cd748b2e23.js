@@ -1,0 +1,32 @@
+export const decodeBase64Url = (str)=>{
+  return decodeBase64(str.replace(/_|-/g, (m)=>({
+      _: '/',
+      '-': '+'
+    })[m] ?? m));
+};
+export const encodeBase64Url = (buf)=>encodeBase64(buf).replace(/\/|\+/g, (m)=>({
+      '/': '_',
+      '+': '-'
+    })[m] ?? m);
+// This approach is written in MDN.
+// btoa does not support utf-8 characters. So we need a little bit hack.
+export const encodeBase64 = (buf)=>{
+  let binary = '';
+  const bytes = new Uint8Array(buf);
+  for(let i = 0, len = bytes.length; i < len; i++){
+    binary += String.fromCharCode(bytes[i]);
+  }
+  return btoa(binary);
+};
+// atob does not support utf-8 characters. So we need a little bit hack.
+export const decodeBase64 = (str)=>{
+  const binary = atob(str);
+  const bytes = new Uint8Array(new ArrayBuffer(binary.length));
+  const half = binary.length / 2;
+  for(let i = 0, j = binary.length - 1; i <= half; i++, j--){
+    bytes[i] = binary.charCodeAt(i);
+    bytes[j] = binary.charCodeAt(j);
+  }
+  return bytes;
+};
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4zLjExL3V0aWxzL2VuY29kZS50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJleHBvcnQgY29uc3QgZGVjb2RlQmFzZTY0VXJsID0gKHN0cjogc3RyaW5nKTogVWludDhBcnJheSA9PiB7XG4gIHJldHVybiBkZWNvZGVCYXNlNjQoc3RyLnJlcGxhY2UoL198LS9nLCAobSkgPT4gKHsgXzogJy8nLCAnLSc6ICcrJyB9W21dID8/IG0pKSlcbn1cblxuZXhwb3J0IGNvbnN0IGVuY29kZUJhc2U2NFVybCA9IChidWY6IEFycmF5QnVmZmVyTGlrZSk6IHN0cmluZyA9PlxuICBlbmNvZGVCYXNlNjQoYnVmKS5yZXBsYWNlKC9cXC98XFwrL2csIChtKSA9PiAoeyAnLyc6ICdfJywgJysnOiAnLScgfVttXSA/PyBtKSlcblxuLy8gVGhpcyBhcHByb2FjaCBpcyB3cml0dGVuIGluIE1ETi5cbi8vIGJ0b2EgZG9lcyBub3Qgc3VwcG9ydCB1dGYtOCBjaGFyYWN0ZXJzLiBTbyB3ZSBuZWVkIGEgbGl0dGxlIGJpdCBoYWNrLlxuZXhwb3J0IGNvbnN0IGVuY29kZUJhc2U2NCA9IChidWY6IEFycmF5QnVmZmVyTGlrZSk6IHN0cmluZyA9PiB7XG4gIGxldCBiaW5hcnkgPSAnJ1xuICBjb25zdCBieXRlcyA9IG5ldyBVaW50OEFycmF5KGJ1ZilcbiAgZm9yIChsZXQgaSA9IDAsIGxlbiA9IGJ5dGVzLmxlbmd0aDsgaSA8IGxlbjsgaSsrKSB7XG4gICAgYmluYXJ5ICs9IFN0cmluZy5mcm9tQ2hhckNvZGUoYnl0ZXNbaV0pXG4gIH1cbiAgcmV0dXJuIGJ0b2EoYmluYXJ5KVxufVxuXG4vLyBhdG9iIGRvZXMgbm90IHN1cHBvcnQgdXRmLTggY2hhcmFjdGVycy4gU28gd2UgbmVlZCBhIGxpdHRsZSBiaXQgaGFjay5cbmV4cG9ydCBjb25zdCBkZWNvZGVCYXNlNjQgPSAoc3RyOiBzdHJpbmcpOiBVaW50OEFycmF5ID0+IHtcbiAgY29uc3QgYmluYXJ5ID0gYXRvYihzdHIpXG4gIGNvbnN0IGJ5dGVzID0gbmV3IFVpbnQ4QXJyYXkobmV3IEFycmF5QnVmZmVyKGJpbmFyeS5sZW5ndGgpKVxuICBjb25zdCBoYWxmID0gYmluYXJ5Lmxlbmd0aCAvIDJcbiAgZm9yIChsZXQgaSA9IDAsIGogPSBiaW5hcnkubGVuZ3RoIC0gMTsgaSA8PSBoYWxmOyBpKyssIGotLSkge1xuICAgIGJ5dGVzW2ldID0gYmluYXJ5LmNoYXJDb2RlQXQoaSlcbiAgICBieXRlc1tqXSA9IGJpbmFyeS5jaGFyQ29kZUF0KGopXG4gIH1cbiAgcmV0dXJuIGJ5dGVzXG59XG4iXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUEsT0FBTyxNQUFNLGtCQUFrQixDQUFDO0VBQzlCLE9BQU8sYUFBYSxJQUFJLE9BQU8sQ0FBQyxRQUFRLENBQUMsSUFBTyxDQUFBO01BQUUsR0FBRztNQUFLLEtBQUs7SUFBSSxDQUFBLENBQUMsQ0FBQyxFQUFFLElBQUk7QUFDN0UsRUFBQztBQUVELE9BQU8sTUFBTSxrQkFBa0IsQ0FBQyxNQUM5QixhQUFhLEtBQUssT0FBTyxDQUFDLFVBQVUsQ0FBQyxJQUFPLENBQUE7TUFBRSxLQUFLO01BQUssS0FBSztJQUFJLENBQUEsQ0FBQyxDQUFDLEVBQUUsSUFBSSxHQUFHO0FBRTlFLG1DQUFtQztBQUNuQyx3RUFBd0U7QUFDeEUsT0FBTyxNQUFNLGVBQWUsQ0FBQztFQUMzQixJQUFJLFNBQVM7RUFDYixNQUFNLFFBQVEsSUFBSSxXQUFXO0VBQzdCLElBQUssSUFBSSxJQUFJLEdBQUcsTUFBTSxNQUFNLE1BQU0sRUFBRSxJQUFJLEtBQUssSUFBSztJQUNoRCxVQUFVLE9BQU8sWUFBWSxDQUFDLEtBQUssQ0FBQyxFQUFFO0VBQ3hDO0VBQ0EsT0FBTyxLQUFLO0FBQ2QsRUFBQztBQUVELHdFQUF3RTtBQUN4RSxPQUFPLE1BQU0sZUFBZSxDQUFDO0VBQzNCLE1BQU0sU0FBUyxLQUFLO0VBQ3BCLE1BQU0sUUFBUSxJQUFJLFdBQVcsSUFBSSxZQUFZLE9BQU8sTUFBTTtFQUMxRCxNQUFNLE9BQU8sT0FBTyxNQUFNLEdBQUc7RUFDN0IsSUFBSyxJQUFJLElBQUksR0FBRyxJQUFJLE9BQU8sTUFBTSxHQUFHLEdBQUcsS0FBSyxNQUFNLEtBQUssSUFBSztJQUMxRCxLQUFLLENBQUMsRUFBRSxHQUFHLE9BQU8sVUFBVSxDQUFDO0lBQzdCLEtBQUssQ0FBQyxFQUFFLEdBQUcsT0FBTyxVQUFVLENBQUM7RUFDL0I7RUFDQSxPQUFPO0FBQ1QsRUFBQyJ9

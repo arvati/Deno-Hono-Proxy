@@ -1,0 +1,19 @@
+export const toArray = (children)=>Array.isArray(children) ? children : [
+    children
+  ];
+export const Children = {
+  map: (children, fn)=>toArray(children).map(fn),
+  forEach: (children, fn)=>{
+    toArray(children).forEach(fn);
+  },
+  count: (children)=>toArray(children).length,
+  only: (_children)=>{
+    const children = toArray(_children);
+    if (children.length !== 1) {
+      throw new Error('Children.only() expects only one child');
+    }
+    return children[0];
+  },
+  toArray
+};
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4zLjExL2pzeC9jaGlsZHJlbi50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgdHlwZSB7IENoaWxkIH0gZnJvbSAnLi9iYXNlLnRzJ1xuXG5leHBvcnQgY29uc3QgdG9BcnJheSA9IChjaGlsZHJlbjogQ2hpbGQpOiBDaGlsZFtdID0+XG4gIEFycmF5LmlzQXJyYXkoY2hpbGRyZW4pID8gY2hpbGRyZW4gOiBbY2hpbGRyZW5dXG5leHBvcnQgY29uc3QgQ2hpbGRyZW4gPSB7XG4gIG1hcDogKGNoaWxkcmVuOiBDaGlsZFtdLCBmbjogKGNoaWxkOiBDaGlsZCwgaW5kZXg6IG51bWJlcikgPT4gQ2hpbGQpOiBDaGlsZFtdID0+XG4gICAgdG9BcnJheShjaGlsZHJlbikubWFwKGZuKSxcbiAgZm9yRWFjaDogKGNoaWxkcmVuOiBDaGlsZFtdLCBmbjogKGNoaWxkOiBDaGlsZCwgaW5kZXg6IG51bWJlcikgPT4gdm9pZCk6IHZvaWQgPT4ge1xuICAgIHRvQXJyYXkoY2hpbGRyZW4pLmZvckVhY2goZm4pXG4gIH0sXG4gIGNvdW50OiAoY2hpbGRyZW46IENoaWxkW10pOiBudW1iZXIgPT4gdG9BcnJheShjaGlsZHJlbikubGVuZ3RoLFxuICBvbmx5OiAoX2NoaWxkcmVuOiBDaGlsZFtdKTogQ2hpbGQgPT4ge1xuICAgIGNvbnN0IGNoaWxkcmVuID0gdG9BcnJheShfY2hpbGRyZW4pXG4gICAgaWYgKGNoaWxkcmVuLmxlbmd0aCAhPT0gMSkge1xuICAgICAgdGhyb3cgbmV3IEVycm9yKCdDaGlsZHJlbi5vbmx5KCkgZXhwZWN0cyBvbmx5IG9uZSBjaGlsZCcpXG4gICAgfVxuICAgIHJldHVybiBjaGlsZHJlblswXVxuICB9LFxuICB0b0FycmF5LFxufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUVBLE9BQU8sTUFBTSxVQUFVLENBQUMsV0FDdEIsTUFBTSxPQUFPLENBQUMsWUFBWSxXQUFXO0lBQUM7R0FBUyxDQUFBO0FBQ2pELE9BQU8sTUFBTSxXQUFXO0VBQ3RCLEtBQUssQ0FBQyxVQUFtQixLQUN2QixRQUFRLFVBQVUsR0FBRyxDQUFDO0VBQ3hCLFNBQVMsQ0FBQyxVQUFtQjtJQUMzQixRQUFRLFVBQVUsT0FBTyxDQUFDO0VBQzVCO0VBQ0EsT0FBTyxDQUFDLFdBQThCLFFBQVEsVUFBVSxNQUFNO0VBQzlELE1BQU0sQ0FBQztJQUNMLE1BQU0sV0FBVyxRQUFRO0lBQ3pCLElBQUksU0FBUyxNQUFNLEtBQUssR0FBRztNQUN6QixNQUFNLElBQUksTUFBTTtJQUNsQjtJQUNBLE9BQU8sUUFBUSxDQUFDLEVBQUU7RUFDcEI7RUFDQTtBQUNGLEVBQUMifQ==

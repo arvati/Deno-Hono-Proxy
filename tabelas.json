@@ -1,0 +1,34 @@
+[
+  {
+    "name": "itens",
+    "doc": "txl38aZgVb",
+    "table": "grid-Bq7zS3FFC-",
+    "useColumnNames": "false",
+    "sortBy": "natural",
+    "valueFormat": "simple",
+    "limit": "1000000",
+    "visibleOnly": "false",
+    "rename": {
+      "c-Sf8rbzDsdF": "Código",
+      "c-V21eOSqImu": "Descrição Comum",
+      "c-mEPJktrvMw": "Estoque Mínimo",
+      "c-1GoC6w6att": "Unidade",
+      "c-zewih4Tv5k": "Categoria",
+      "c-4oM_95eSJ7": "Detalhe",
+      "c-Yt8ortbpVK": "Item",
+      "c-684PVQExAi": "Estoque Atual",
+      "c-YyPdBN-M2p": "Aster",
+      "c-I-eRoOI8ip": "Descrição Aster",
+      "c-5mBKtoVe0h": "Movimentação Estoque",
+      "c-DNj0U_EkDy": "Add Equipamento",
+      "c-jjVrsTSdl1": "Entrada",
+      "c-98nLaR6onT": "Saída",
+      "c-z4c4QsefjS": "Equipamento",
+      "c-8bNIBSay8g": "Quantidade Patrimônio",
+      "c-f9MpjVBB-U": "Quantidade Locada",
+      "c-ZGPu_OqpS3": "Atenção",
+      "c-V1m6W-unV2": "Quantidades Solicitadas",
+      "c-8bLalx-YrS": "Quant Compras"
+    }
+  }
+]

@@ -1,0 +1,2784 @@
+{
+  "manifest": {
+    "/action/tests/import_map.json": {
+      "size": 68,
+      "checksum": "sha256-30db66529bc6a725c9a9a34b4f3e2d525b20c3a91f4fe47990592ce73c84d03f"
+    },
+    "/examples/fresh/routes/_app.tsx": {
+      "size": 368,
+      "checksum": "sha256-3420543e0f5a888f559fb47a7fef6ab92e609836db09e1e2a7d903dd8246d417"
+    },
+    "/action/tests/always_exclude_node_modules/main.ts": {
+      "size": 435,
+      "checksum": "sha256-6ea85cd24898362569a3dffc0c13fb6a15816fc5668afdbe30940b08344431e4"
+    },
+    "/vendor/wait-deprecated-warnings-pr-head/spinners.ts": {
+      "size": 20852,
+      "checksum": "sha256-289346d54f8d6152a5dcd67b67e47784cf9b7a8a8f6f0b6dc041ebc2ef6bb76c"
+    },
+    "/tests/deps.ts": {
+      "size": 39,
+      "checksum": "sha256-3034fb7215708abdaa6c13e10d8608053e46ec4e099c7243dc7c1e55adf19538"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/mod.ts": {
+      "size": 1157,
+      "checksum": "sha256-65f44c03d7c3daee2b87c6a2a20b0653dec9e3b4ece8183bb0a82233a0e05ff0"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/tty_sync.ts": {
+      "size": 2736,
+      "checksum": "sha256-ad5d986dbd561e5768c49bf48a54580521bdfe95aa41869e8c84d99dbae0ff08"
+    },
+    "/src/subcommands/top.ts": {
+      "size": 7112,
+      "checksum": "sha256-a37519d553b89fa8df548a962a78297951882058f5aff4bacdcc03ceac40e336"
+    },
+    "/examples/fresh/routes/greet/[name].tsx": {
+      "size": 148,
+      "checksum": "sha256-69571d5665e58b9fe788dceb468ab023564718a419fe581589f12b5286c8d413"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/strip_ansi.ts": {
+      "size": 133,
+      "checksum": "sha256-6671d8d44da192a713aac06fb9a0959a3c0b11a161438fdf540856e2208857d9"
+    },
+    "/src/utils/mod.ts": {
+      "size": 586,
+      "checksum": "sha256-27ad74b24d8934faae36475dfffad9e6ad3f79a27a005475753a5e1b8ad14d37"
+    },
+    "/examples/fresh/routes/index.tsx": {
+      "size": 771,
+      "checksum": "sha256-08894655bd81990878093c48ac132db3d295b19158fd019c55ce1af4bd0f2bdd"
+    },
+    "/src/utils/spinner.ts": {
+      "size": 707,
+      "checksum": "sha256-9c87ac8a9a08a4cab50ead8fce2bc8d67158da9ff40b416a8c78f485d05728d1"
+    },
+    "/action/README.md": {
+      "size": 4510,
+      "checksum": "sha256-d1b6597e5c9eabfd93a9a17d9df8b02db77758b9a5551e6d937821adc113d094"
+    },
+    "/examples/fresh/routes/_404.tsx": {
+      "size": 775,
+      "checksum": "sha256-a13f9391883f52269c459908926c320f1115b7d152a578b49800950418046844"
+    },
+    "/src/utils/token_storage/fs.ts": {
+      "size": 1370,
+      "checksum": "sha256-e87c7a01b30ab8294e04cc4b48d47470c1c5b3574d195960d4793e277a718d1a"
+    },
+    "/src/utils/organization.ts": {
+      "size": 943,
+      "checksum": "sha256-e1cff14984a0f3df3b137c27dd169448a84a6a80e448609a24f7cd0c9f6bf12e"
+    },
+    "/src/utils/api_types.ts": {
+      "size": 5330,
+      "checksum": "sha256-246103eedf32a0e1ab09e4eb9bdaa1f60c6e9bff378fb169f208956add2c51d5"
+    },
+    "/tests/config_file_test/config_file_test.ts": {
+      "size": 1991,
+      "checksum": "sha256-aaac23421ea23f75a32a106fdeba79298394bf54f4a0953bd3e8697bbec8244f"
+    },
+    "/examples/fresh/twind.config.ts": {
+      "size": 113,
+      "checksum": "sha256-29d7c29c572a0c3ffb4117c26a0dcd53ca68f6f27d73aa25d02a49cbd7e53aba"
+    },
+    "/src/subcommands/api.ts": {
+      "size": 3144,
+      "checksum": "sha256-6685ed3ebad7064120ba876492d2888e30861e5098c9a56e82c4cb1e66019726"
+    },
+    "/src/utils/info.ts": {
+      "size": 948,
+      "checksum": "sha256-149b5f4ac8259f8afb7002c3571747da0b496aa6206a718ab84ba0f11285896f"
+    },
+    "/examples/hello-world/deno.json": {
+      "size": 88,
+      "checksum": "sha256-73ab59c3b1e9e47041099610463bf7df93c2c99a2b7522a3fdf40df77d70cb08"
+    },
+    "/deployctl.ts": {
+      "size": 5624,
+      "checksum": "sha256-68255d56a1b01ffab3902cccf1b22b86030837763e51f2dc2074a1514f194601"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/util.ts": {
+      "size": 130,
+      "checksum": "sha256-fd50eb009b46f01461f3d38decaf4366c4970bbd818edc39b58a574efe67dbb7"
+    },
+    "/src/utils/token_storage/memory.ts": {
+      "size": 301,
+      "checksum": "sha256-78fc0f8aba1a1c8528c39a6f75fa0dc3110b179f32cf8a6d3c5d4aa93635d601"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/ansi_regex.ts": {
+      "size": 323,
+      "checksum": "sha256-1d3b0c7289164f93c9ebafe3bbd05a723568a250cc5c29c0cc922ff55af9a238"
+    },
+    "/src/utils/time.ts": {
+      "size": 1349,
+      "checksum": "sha256-00b12734996dd03e3c77319c7faad2468fc291efc54a36e4ae2b5d81e60a9ed9"
+    },
+    "/LICENSE": {
+      "size": 1066,
+      "checksum": "sha256-7990d5c140d721a34241976d333c77246676c7a378dacba03ae28228d0575020"
+    },
+    "/src/utils/time_test.ts": {
+      "size": 1762,
+      "checksum": "sha256-d6ed34c47b81cfb161b72553f530d1a777eda562ee5e14bd4806ba0604714561"
+    },
+    "/README.md": {
+      "size": 1171,
+      "checksum": "sha256-a90272eb6c2213cb1e5e091a2bafd12538172475a01386f65be97a88e1199527"
+    },
+    "/action/tests/README.md": {
+      "size": 132,
+      "checksum": "sha256-dc48e2a4f7011f4e160b8ff7cbf47054b28f9f048172ff186ea3f44e7625777f"
+    },
+    "/tests/help_test.ts": {
+      "size": 1661,
+      "checksum": "sha256-e222ec05700bc3be9837e443220478195ed71663995830ed941a9f40ac8c0115"
+    },
+    "/examples/link-shortener/deno.json": {
+      "size": 88,
+      "checksum": "sha256-73ab59c3b1e9e47041099610463bf7df93c2c99a2b7522a3fdf40df77d70cb08"
+    },
+    "/examples/fresh/routes/api/joke.ts": {
+      "size": 1176,
+      "checksum": "sha256-702de855abf052768af16a27937ef40b7229de8c6afb62fb98f054591807d219"
+    },
+    "/examples/hello-world/main.ts": {
+      "size": 51,
+      "checksum": "sha256-3f9ba16ad33ffb17a970e18c86493e30a1c906023e109382ef9357eb13791b9a"
+    },
+    "/action/index.js": {
+      "size": 5103,
+      "checksum": "sha256-b12c4533603e34cff80986227e2a4066c21d3ec085477cce347cb120b0ebbca8"
+    },
+    "/src/utils/crons.ts": {
+      "size": 1664,
+      "checksum": "sha256-74fd8a6e3965c3eec804c85d60bc5267434f29ba0dbac0f299aef71d115cc5bc"
+    },
+    "/examples/link-shortener/main.ts": {
+      "size": 658,
+      "checksum": "sha256-d063e8337b752160f2b0a37b0129e02b541eb4844145ab5290251acd2790dee0"
+    },
+    "/examples/fresh/fresh.gen.ts": {
+      "size": 756,
+      "checksum": "sha256-325cf3a11a96757b9045f7aed07d7523cd11499b163e57ace73e142da107d5bf"
+    },
+    "/src/utils/walk.ts": {
+      "size": 2447,
+      "checksum": "sha256-21947fb609e746a172c2611356b925a39eb13afd1411cc29c73cde5fff28265b"
+    },
+    "/deno.lock": {
+      "size": 3662,
+      "checksum": "sha256-3bdf98de781136f1d38561117cd5bc6f0ec33abbef59ab6ed4d559ce4f82d194"
+    },
+    "/src/utils/token_storage/darwin.ts": {
+      "size": 1131,
+      "checksum": "sha256-a432ee4fe921f99edbd4df8df682b0b1e872c98dac1a3f61af80992c4137b1d3"
+    },
+    "/examples/fresh/main.ts": {
+      "size": 368,
+      "checksum": "sha256-23b4d3b3949880830f085fc92e4880f325ca698c84ff81c1fd6a4bc0f8e0e101"
+    },
+    "/examples/fresh/static/favicon.ico": {
+      "size": 22382,
+      "checksum": "sha256-ceefc31bd51194e03c78f9d35f9ca4d8b474b01280f83cd1490fb96a87c0dd12"
+    },
+    "/examples/fresh/fresh.config.ts": {
+      "size": 223,
+      "checksum": "sha256-c0bf0d492c4f70410b947bd18bd0d767debfc00b29d697ed7d171adf064829a5"
+    },
+    "/examples/fresh/islands/Counter.tsx": {
+      "size": 448,
+      "checksum": "sha256-1705f3d845f7ea11b5a5083efdd98896ef01854f53a1834ae91ab5604533f144"
+    },
+    "/vendor/wait-deprecated-warnings-pr-head/deps.ts": {
+      "size": 126,
+      "checksum": "sha256-e7f9f0bb06e7e8b0d9ef5dce865cc1d376b4d9fd1707c6a3ec55b0f569bd3c91"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/tty_async.ts": {
+      "size": 3138,
+      "checksum": "sha256-cbcdc8132754084153680dd3fbc73acb58e0b9232aff09897a46edcf6f637967"
+    },
+    "/src/error.ts": {
+      "size": 235,
+      "checksum": "sha256-1575d06d5c3e7b559f6f3e175cbc17b08ddda837f4e6f6a22e58fd1fe0acc131"
+    },
+    "/examples/fresh/components/Button.tsx": {
+      "size": 357,
+      "checksum": "sha256-24f6c564317bdea27a872e5938ace4ae0f9d90f970709b83ca0d9ffc3e51498b"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/wcwidth.ts": {
+      "size": 3055,
+      "checksum": "sha256-ab712adbbe4a07c27cc0ab89b99c3a77d28fe911c0fd1c8cebd867efc1fb4416"
+    },
+    "/action/package-lock.json": {
+      "size": 25075,
+      "checksum": "sha256-886bc90237f4a1a7b77df8966fb461454b2618b90a27d8c22cfe9ca7a119a3a0"
+    },
+    "/action.yml": {
+      "size": 996,
+      "checksum": "sha256-99d99f6ee5ee664e2847f484aeac378e83624fcf057b1fe30b965c7760ed7572"
+    },
+    "/examples/README.md": {
+      "size": 281,
+      "checksum": "sha256-18f1b1b1d6fe81067617d6549b7d75e2de502acf0acaae9a5be962230b2f2bbb"
+    },
+    "/examples/fresh/README.md": {
+      "size": 363,
+      "checksum": "sha256-36ed55576c29574c9ca3136631abfaa8280d2641c5bc5c3ac243520ca1aefe1a"
+    },
+    "/src/subcommands/upgrade.ts": {
+      "size": 2689,
+      "checksum": "sha256-f0cbbc7fa33cead35a5e1277757141e72b4fd97d009e2670af84b34d6cb3a775"
+    },
+    "/deps.ts": {
+      "size": 1035,
+      "checksum": "sha256-601f6b5279311a4c2c7e16dd39969a6efa5691d67763b7bc86bcfb0b32fdae52"
+    },
+    "/src/config_file.ts": {
+      "size": 9905,
+      "checksum": "sha256-1487e5061653ef475706f056041f2bfcbad4f62e3d48c038cb632710af88fdb9"
+    },
+    "/src/utils/access_token.ts": {
+      "size": 3589,
+      "checksum": "sha256-3e75a3db37867d72327d83d1eeedd57aeac3b320c3225b12897af3d7959e3528"
+    },
+    "/src/subcommands/projects.ts": {
+      "size": 10879,
+      "checksum": "sha256-33dc3bf2b0679e8388ab595ad21dfe580ea7742168c615347a14a9a10434066c"
+    },
+    "/tools/version_match.ts": {
+      "size": 442,
+      "checksum": "sha256-c7eb76203e0018a206d4e78903a7e86fe9534baf9571ae48b6d068ef3f7bc191"
+    },
+    "/vendor/wait-deprecated-warnings-pr-head/log_symbols.ts": {
+      "size": 573,
+      "checksum": "sha256-cdf2d0aa44754d10fddd55999e933886a4d753f2acfc1219f629427ccc776ac7"
+    },
+    "/vendor/deno.land/std@0.170.0/fmt/colors.ts": {
+      "size": 12420,
+      "checksum": "sha256-03ad95e543d2808bc43c17a3dd29d25b43d0f16287fe562a0be89bf632454a12"
+    },
+    "/src/subcommands/logs_test.ts": {
+      "size": 2853,
+      "checksum": "sha256-11b05e0839c8a8ee4d77e6ababe447ea2ba16e41e83f408ef3e3b27b06e6502b"
+    },
+    "/action/tests/hello.ts": {
+      "size": 320,
+      "checksum": "sha256-fe7591fab91c3f806463814cfc020f7e166ebb3737c548e352084a5ee59da680"
+    },
+    "/deno.json": {
+      "size": 804,
+      "checksum": "sha256-02c3e2c0f8b69787e9df2006b52735368bae23dda73358c91978dcb39d409605"
+    },
+    "/action/shim.js": {
+      "size": 552,
+      "checksum": "sha256-33f7e6c769b38ef162bb11fa9bd21cc061cb9eb2af7ea3e1be36b8cde2f76cb9"
+    },
+    "/src/args.ts": {
+      "size": 1292,
+      "checksum": "sha256-b959824abd97b0b527e756348efc1765f71e31651045389a129f98745faf63c1"
+    },
+    "/tests/utils.ts": {
+      "size": 1744,
+      "checksum": "sha256-971ab1695731e18e419cbe5dd6822c304ea7d0225ee600022a79f2d82d0178d2"
+    },
+    "/src/subcommands/deployments.ts": {
+      "size": 34172,
+      "checksum": "sha256-a91bb17497b18675fc80dd43cbdab83bcbcf8bd09cf1624afbbfbb1957e1ea9b"
+    },
+    "/tests/env_vars_test/env_vars_test.ts": {
+      "size": 2001,
+      "checksum": "sha256-b63216613e32d1289d5cddfe77749b090bb602b73406938f747baff8a3024fac"
+    },
+    "/src/subcommands/logs.ts": {
+      "size": 11599,
+      "checksum": "sha256-d96d1966a80be3e9df46125290cebde31426a09d5a7ce06dacae32e369f876b0"
+    },
+    "/examples/fresh/static/logo.svg": {
+      "size": 1028,
+      "checksum": "sha256-88326af48312af7e16ebc06b03e8fec2750d09bf928bc90fa9280bf7cea07137"
+    },
+    "/src/utils/token_storage.ts": {
+      "size": 2634,
+      "checksum": "sha256-e82ab1e1240e6815133702186eb734984d2d853304a4022e7383d880c961016b"
+    },
+    "/src/utils/env_vars.ts": {
+      "size": 851,
+      "checksum": "sha256-d45b9ce70686969a7d2f7f276244395418aa4649f06372ccef08cc4438c49a01"
+    },
+    "/src/utils/hashing_encoding.ts": {
+      "size": 529,
+      "checksum": "sha256-6fea4745eb2572b42c203c24d3f8faf1f69836c862e65fef8df3fecbbf12854d"
+    },
+    "/src/version.ts": {
+      "size": 80,
+      "checksum": "sha256-8835e8245cefd3c886f061b223ba64e70daeaaffe72dd1b967ae1c4d35e98de0"
+    },
+    "/action/tests/include_exclude.ts": {
+      "size": 409,
+      "checksum": "sha256-137836923a951d88f27acffb775d96cf9b661e60e57485cdcdfa14db3275f626"
+    },
+    "/src/subcommands/deploy.ts": {
+      "size": 15292,
+      "checksum": "sha256-85c5345fcb683de7c1a14506a17b7df3f9c46fd8e420d70aef05d529dee39d37"
+    },
+    "/src/utils/entrypoint.ts": {
+      "size": 1064,
+      "checksum": "sha256-51304cac41e09be638d9484fb5204327dd61ee3016785bbd9f5926d6a3c289fe"
+    },
+    "/action/tests/import_bomb1": {
+      "size": 0,
+      "checksum": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/tests/config_file_test/config_with_include.json": {
+      "size": 44,
+      "checksum": "sha256-8bc952459c54823ac529122415e0caa4e831584753e5786e3b130b19d758b870"
+    },
+    "/tests/config_file_test/config.json": {
+      "size": 3,
+      "checksum": "sha256-ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/is_interactive.ts": {
+      "size": 404,
+      "checksum": "sha256-37080d92399827215e60a57d97013aefbdbc038e7a5d2346abd298a7010525e6"
+    },
+    "/vendor/wait-deprecated-warnings-pr-head/mod.ts": {
+      "size": 7452,
+      "checksum": "sha256-cfe3274f577013eb17199b9af74bb76cf2cbef225b91b5d2eee651c4906a1fcb"
+    },
+    "/examples/fresh/dev.ts": {
+      "size": 213,
+      "checksum": "sha256-877fb37f913d24de3d13100647baea9b69f2108f292c0c1c260ca03223789a74"
+    },
+    "/src/config_inference.ts": {
+      "size": 7207,
+      "checksum": "sha256-04e1454b9bb9f2bbc30dc89f70c738dc793f7325b4f1fab9a61bc57c29727280"
+    },
+    "/action/package.json": {
+      "size": 207,
+      "checksum": "sha256-535ae184695f0baa6d395bbc3c352da88eea61d04eba771f7fe314ea2fdaac02"
+    },
+    "/examples/fresh/deno.json": {
+      "size": 1161,
+      "checksum": "sha256-b0d2e1488380d54e0437c8d303cc7fb77b458ca14eaf33aef8f519e0667c1d8f"
+    },
+    "/action/tests/import_bomb2": {
+      "size": 0,
+      "checksum": "sha256-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "/action/deps.js": {
+      "size": 103284,
+      "checksum": "sha256-170b93e031780600d5e3dcdcdf7bc330d4a8da34d7bcb5e6f82f57b7f755da57"
+    },
+    "/vendor/deno.land/x/tty@0.1.4/combining.ts": {
+      "size": 2886,
+      "checksum": "sha256-a615e9479d8bc901e3a727e5cae83c0aa1d4ca1e75fa040861d9905d16b30ffc"
+    },
+    "/src/utils/api.ts": {
+      "size": 13288,
+      "checksum": "sha256-c1d494c4cbddfbbf25f8cf67d96f6f9266c237983fc00703b1ad5184f15764f5"
+    }
+  },
+  "moduleGraph1": {
+    "/deps.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/path@0.217",
+          "specifierRange": [
+            [
+              15,
+              7
+            ],
+            [
+              15,
+              28
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/fmt@0.217/colors",
+          "specifierRange": [
+            [
+              25,
+              7
+            ],
+            [
+              25,
+              34
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/flags@0.217",
+          "specifierRange": [
+            [
+              26,
+              22
+            ],
+            [
+              26,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/streams@0.217/text_line_stream",
+          "specifierRange": [
+            [
+              27,
+              31
+            ],
+            [
+              27,
+              72
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/jsonc@0.217",
+          "specifierRange": [
+            [
+              28,
+              23
+            ],
+            [
+              28,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/encoding@0.217/hex",
+          "specifierRange": [
+            [
+              29,
+              26
+            ],
+            [
+              29,
+              55
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/async@0.217",
+          "specifierRange": [
+            [
+              30,
+              22
+            ],
+            [
+              30,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/dotenv@0.217",
+          "specifierRange": [
+            [
+              31,
+              24
+            ],
+            [
+              31,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "jsr:@std/semver@0.217",
+          "specifierRange": [
+            [
+              38,
+              7
+            ],
+            [
+              38,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./vendor/wait-deprecated-warnings-pr-head/mod.ts",
+          "specifierRange": [
+            [
+              45,
+              7
+            ],
+            [
+              45,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./vendor/deno.land/x/tty@0.1.4/mod.ts",
+          "specifierRange": [
+            [
+              47,
+              21
+            ],
+            [
+              47,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/time.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              23
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/spinner.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              59
+            ],
+            [
+              0,
+              76
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/deno.land/x/tty@0.1.4/strip_ansi.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./mod.ts",
+          "specifierRange": [
+            [
+              0,
+              26
+            ],
+            [
+              0,
+              36
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/error.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              26
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/deno.land/x/tty@0.1.4/ansi_regex.ts": {},
+    "/src/subcommands/logs.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "specifier": "./../args.ts",
+          "specifierRange": [
+            [
+              2,
+              26
+            ],
+            [
+              2,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/spinner.ts",
+          "specifierRange": [
+            [
+              3,
+              21
+            ],
+            [
+              3,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              4,
+              22
+            ],
+            [
+              4,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api.ts",
+          "specifierRange": [
+            [
+              5,
+              30
+            ],
+            [
+              5,
+              49
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "specifier": "./../utils/api_types.ts",
+          "specifierRange": [
+            [
+              6,
+              29
+            ],
+            [
+              6,
+              54
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/access_token.ts",
+          "specifierRange": [
+            [
+              7,
+              29
+            ],
+            [
+              7,
+              57
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/mod.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              55
+            ],
+            [
+              0,
+              72
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./entrypoint.ts",
+          "specifierRange": [
+            [
+              2,
+              32
+            ],
+            [
+              2,
+              49
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./api.ts",
+          "specifierRange": [
+            [
+              3,
+              30
+            ],
+            [
+              3,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./walk.ts",
+          "specifierRange": [
+            [
+              4,
+              21
+            ],
+            [
+              4,
+              32
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              5,
+              37
+            ],
+            [
+              5,
+              54
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/deno.land/x/tty@0.1.4/combining.ts": {},
+    "/vendor/wait-deprecated-warnings-pr-head/spinners.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "specifier": "./mod.ts",
+          "specifierRange": [
+            [
+              0,
+              38
+            ],
+            [
+              0,
+              48
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/wait-deprecated-warnings-pr-head/mod.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./deps.ts",
+          "specifierRange": [
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              39
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./spinners.ts",
+          "specifierRange": [
+            [
+              2,
+              21
+            ],
+            [
+              2,
+              36
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./log_symbols.ts",
+          "specifierRange": [
+            [
+              4,
+              24
+            ],
+            [
+              4,
+              42
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/subcommands/api.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../args.ts",
+          "specifierRange": [
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/mod.ts",
+          "specifierRange": [
+            [
+              1,
+              32
+            ],
+            [
+              1,
+              51
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/access_token.ts",
+          "specifierRange": [
+            [
+              2,
+              29
+            ],
+            [
+              2,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              3,
+              22
+            ],
+            [
+              3,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/spinner.ts",
+          "specifierRange": [
+            [
+              4,
+              21
+            ],
+            [
+              4,
+              44
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/subcommands/upgrade.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              2,
+              22
+            ],
+            [
+              2,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              7,
+              7
+            ],
+            [
+              7,
+              24
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../version.ts",
+          "specifierRange": [
+            [
+              8,
+              24
+            ],
+            [
+              8,
+              41
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/deno.land/x/tty@0.1.4/tty_async.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./util.ts",
+          "specifierRange": [
+            [
+              0,
+              23
+            ],
+            [
+              0,
+              34
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./mod.ts",
+          "specifierRange": [
+            [
+              24,
+              7
+            ],
+            [
+              24,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/subcommands/projects.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../args.ts",
+          "specifierRange": [
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api.ts",
+          "specifierRange": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              59
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/access_token.ts",
+          "specifierRange": [
+            [
+              2,
+              29
+            ],
+            [
+              2,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/spinner.ts",
+          "specifierRange": [
+            [
+              3,
+              21
+            ],
+            [
+              3,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api_types.ts",
+          "specifierRange": [
+            [
+              4,
+              38
+            ],
+            [
+              4,
+              63
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              5,
+              42
+            ],
+            [
+              5,
+              59
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              6,
+              22
+            ],
+            [
+              6,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/organization.ts",
+          "specifierRange": [
+            [
+              7,
+              25
+            ],
+            [
+              7,
+              53
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/crons.ts",
+          "specifierRange": [
+            [
+              8,
+              27
+            ],
+            [
+              8,
+              48
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/token_storage/fs.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../info.ts",
+          "specifierRange": [
+            [
+              0,
+              31
+            ],
+            [
+              0,
+              45
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/env_vars.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              23
+            ],
+            [
+              0,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../args.ts",
+          "specifierRange": [
+            [
+              1,
+              21
+            ],
+            [
+              1,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/entrypoint.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              35
+            ],
+            [
+              0,
+              52
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/config_inference.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../deps.ts",
+          "specifierRange": [
+            [
+              2,
+              34
+            ],
+            [
+              2,
+              48
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./utils/api.ts",
+          "specifierRange": [
+            [
+              3,
+              40
+            ],
+            [
+              3,
+              56
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./utils/access_token.ts",
+          "specifierRange": [
+            [
+              4,
+              29
+            ],
+            [
+              4,
+              54
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./utils/spinner.ts",
+          "specifierRange": [
+            [
+              5,
+              21
+            ],
+            [
+              5,
+              41
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./error.ts",
+          "specifierRange": [
+            [
+              6,
+              22
+            ],
+            [
+              6,
+              34
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./utils/organization.ts",
+          "specifierRange": [
+            [
+              7,
+              25
+            ],
+            [
+              7,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    "/deployctl.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./deps.ts",
+          "specifierRange": [
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              18
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/args.ts",
+          "specifierRange": [
+            [
+              9,
+              32
+            ],
+            [
+              9,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/error.ts",
+          "specifierRange": [
+            [
+              10,
+              22
+            ],
+            [
+              10,
+              38
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/subcommands/deploy.ts",
+          "specifierRange": [
+            [
+              11,
+              29
+            ],
+            [
+              11,
+              58
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/subcommands/upgrade.ts",
+          "specifierRange": [
+            [
+              12,
+              30
+            ],
+            [
+              12,
+              60
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/subcommands/logs.ts",
+          "specifierRange": [
+            [
+              13,
+              27
+            ],
+            [
+              13,
+              54
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/subcommands/top.ts",
+          "specifierRange": [
+            [
+              14,
+              26
+            ],
+            [
+              14,
+              52
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/subcommands/projects.ts",
+          "specifierRange": [
+            [
+              15,
+              31
+            ],
+            [
+              15,
+              62
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/subcommands/deployments.ts",
+          "specifierRange": [
+            [
+              16,
+              34
+            ],
+            [
+              16,
+              68
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/subcommands/api.ts",
+          "specifierRange": [
+            [
+              17,
+              26
+            ],
+            [
+              17,
+              52
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/version.ts",
+          "specifierRange": [
+            [
+              18,
+              46
+            ],
+            [
+              18,
+              64
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/utils/info.ts",
+          "specifierRange": [
+            [
+              19,
+              46
+            ],
+            [
+              19,
+              67
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/config_file.ts",
+          "specifierRange": [
+            [
+              20,
+              23
+            ],
+            [
+              20,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/config_inference.ts",
+          "specifierRange": [
+            [
+              21,
+              24
+            ],
+            [
+              21,
+              51
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/utils/spinner.ts",
+          "specifierRange": [
+            [
+              22,
+              21
+            ],
+            [
+              22,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./src/utils/mod.ts",
+          "specifierRange": [
+            [
+              23,
+              27
+            ],
+            [
+              23,
+              47
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/api.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              38
+            ],
+            [
+              0,
+              55
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../version.ts",
+          "specifierRange": [
+            [
+              1,
+              24
+            ],
+            [
+              1,
+              41
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./api_types.ts",
+          "specifierRange": [
+            [
+              22,
+              7
+            ],
+            [
+              22,
+              23
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./spinner.ts",
+          "specifierRange": [
+            [
+              23,
+              39
+            ],
+            [
+              23,
+              53
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/info.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              38
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../subcommands/upgrade.ts",
+          "specifierRange": [
+            [
+              1,
+              28
+            ],
+            [
+              1,
+              57
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/version.ts": {},
+    "/src/utils/crons.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              42
+            ],
+            [
+              0,
+              59
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./api_types.ts",
+          "specifierRange": [
+            [
+              1,
+              41
+            ],
+            [
+              1,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./time.ts",
+          "specifierRange": [
+            [
+              2,
+              32
+            ],
+            [
+              2,
+              43
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/organization.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./api.ts",
+          "specifierRange": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./api_types.ts",
+          "specifierRange": [
+            [
+              2,
+              29
+            ],
+            [
+              2,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./spinner.ts",
+          "specifierRange": [
+            [
+              3,
+              39
+            ],
+            [
+              3,
+              53
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/deno.land/x/tty@0.1.4/tty_sync.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./util.ts",
+          "specifierRange": [
+            [
+              0,
+              23
+            ],
+            [
+              0,
+              34
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./mod.ts",
+          "specifierRange": [
+            [
+              24,
+              7
+            ],
+            [
+              24,
+              17
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/token_storage.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./spinner.ts",
+          "specifierRange": [
+            [
+              0,
+              39
+            ],
+            [
+              0,
+              53
+            ]
+          ]
+        },
+        {
+          "type": "dynamic",
+          "argument": "./token_storage/darwin.ts",
+          "argumentRange": [
+            [
+              12,
+              30
+            ],
+            [
+              12,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "dynamic",
+          "argument": "./token_storage/memory.ts",
+          "argumentRange": [
+            [
+              13,
+              30
+            ],
+            [
+              13,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "dynamic",
+          "argument": "./token_storage/fs.ts",
+          "argumentRange": [
+            [
+              32,
+              26
+            ],
+            [
+              32,
+              49
+            ]
+          ]
+        },
+        {
+          "type": "dynamic",
+          "argument": "./token_storage/memory.ts",
+          "argumentRange": [
+            [
+              33,
+              30
+            ],
+            [
+              33,
+              57
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/access_token.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./spinner.ts",
+          "specifierRange": [
+            [
+              0,
+              39
+            ],
+            [
+              0,
+              53
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              1,
+              22
+            ],
+            [
+              1,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./api.ts",
+          "specifierRange": [
+            [
+              2,
+              37
+            ],
+            [
+              2,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./token_storage.ts",
+          "specifierRange": [
+            [
+              3,
+              25
+            ],
+            [
+              3,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./hashing_encoding.ts",
+          "specifierRange": [
+            [
+              4,
+              34
+            ],
+            [
+              4,
+              57
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/wait-deprecated-warnings-pr-head/deps.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./../deno.land/std@0.170.0/fmt/colors.ts",
+          "specifierRange": [
+            [
+              0,
+              24
+            ],
+            [
+              0,
+              66
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./../deno.land/x/tty@0.1.4/mod.ts",
+          "specifierRange": [
+            [
+              1,
+              21
+            ],
+            [
+              1,
+              56
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/api_types.ts": {},
+    "/vendor/deno.land/x/tty@0.1.4/wcwidth.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./combining.ts",
+          "specifierRange": [
+            [
+              0,
+              22
+            ],
+            [
+              0,
+              38
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/config_file.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../deps.ts",
+          "specifierRange": [
+            [
+              13,
+              7
+            ],
+            [
+              13,
+              21
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./error.ts",
+          "specifierRange": [
+            [
+              14,
+              22
+            ],
+            [
+              14,
+              34
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./utils/entrypoint.ts",
+          "specifierRange": [
+            [
+              15,
+              22
+            ],
+            [
+              15,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./utils/spinner.ts",
+          "specifierRange": [
+            [
+              16,
+              21
+            ],
+            [
+              16,
+              41
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/deno.land/x/tty@0.1.4/is_interactive.ts": {},
+    "/src/utils/walk.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              0,
+              32
+            ],
+            [
+              0,
+              49
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./api_types.ts",
+          "specifierRange": [
+            [
+              1,
+              30
+            ],
+            [
+              1,
+              46
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/subcommands/deployments.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../args.ts",
+          "specifierRange": [
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api.ts",
+          "specifierRange": [
+            [
+              1,
+              30
+            ],
+            [
+              1,
+              49
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/access_token.ts",
+          "specifierRange": [
+            [
+              2,
+              29
+            ],
+            [
+              2,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/env_vars.ts",
+          "specifierRange": [
+            [
+              3,
+              32
+            ],
+            [
+              3,
+              56
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/spinner.ts",
+          "specifierRange": [
+            [
+              4,
+              21
+            ],
+            [
+              4,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api_types.ts",
+          "specifierRange": [
+            [
+              13,
+              7
+            ],
+            [
+              13,
+              32
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              25,
+              7
+            ],
+            [
+              25,
+              24
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              26,
+              22
+            ],
+            [
+              26,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/mod.ts",
+          "specifierRange": [
+            [
+              27,
+              27
+            ],
+            [
+              27,
+              46
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/crons.ts",
+          "specifierRange": [
+            [
+              28,
+              27
+            ],
+            [
+              28,
+              48
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/time.ts",
+          "specifierRange": [
+            [
+              29,
+              32
+            ],
+            [
+              29,
+              52
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/deno.land/x/tty@0.1.4/mod.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./tty_async.ts",
+          "specifierRange": [
+            [
+              36,
+              14
+            ],
+            [
+              36,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./tty_sync.ts",
+          "specifierRange": [
+            [
+              37,
+              14
+            ],
+            [
+              37,
+              29
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./wcwidth.ts",
+          "specifierRange": [
+            [
+              38,
+              14
+            ],
+            [
+              38,
+              28
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./ansi_regex.ts",
+          "specifierRange": [
+            [
+              39,
+              14
+            ],
+            [
+              39,
+              31
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./strip_ansi.ts",
+          "specifierRange": [
+            [
+              40,
+              14
+            ],
+            [
+              40,
+              31
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "specifier": "./is_interactive.ts",
+          "specifierRange": [
+            [
+              41,
+              14
+            ],
+            [
+              41,
+              35
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/subcommands/top.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../args.ts",
+          "specifierRange": [
+            [
+              2,
+              21
+            ],
+            [
+              2,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api.ts",
+          "specifierRange": [
+            [
+              3,
+              20
+            ],
+            [
+              3,
+              39
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/access_token.ts",
+          "specifierRange": [
+            [
+              4,
+              29
+            ],
+            [
+              4,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/spinner.ts",
+          "specifierRange": [
+            [
+              5,
+              21
+            ],
+            [
+              5,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              6,
+              38
+            ],
+            [
+              6,
+              55
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              7,
+              22
+            ],
+            [
+              7,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api_types.ts",
+          "specifierRange": [
+            [
+              8,
+              29
+            ],
+            [
+              8,
+              54
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/hashing_encoding.ts",
+          "specifierRange": [
+            [
+              9,
+              23
+            ],
+            [
+              9,
+              55
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/mod.ts",
+          "specifierRange": [
+            [
+              10,
+              27
+            ],
+            [
+              10,
+              46
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/subcommands/deploy.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../../deps.ts",
+          "specifierRange": [
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              24
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/env_vars.ts",
+          "specifierRange": [
+            [
+              9,
+              32
+            ],
+            [
+              9,
+              56
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/spinner.ts",
+          "specifierRange": [
+            [
+              10,
+              21
+            ],
+            [
+              10,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../config_file.ts",
+          "specifierRange": [
+            [
+              11,
+              23
+            ],
+            [
+              11,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../error.ts",
+          "specifierRange": [
+            [
+              12,
+              22
+            ],
+            [
+              12,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api.ts",
+          "specifierRange": [
+            [
+              13,
+              40
+            ],
+            [
+              13,
+              59
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/api_types.ts",
+          "specifierRange": [
+            [
+              14,
+              30
+            ],
+            [
+              14,
+              55
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/entrypoint.ts",
+          "specifierRange": [
+            [
+              15,
+              32
+            ],
+            [
+              15,
+              58
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/walk.ts",
+          "specifierRange": [
+            [
+              16,
+              21
+            ],
+            [
+              16,
+              41
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/access_token.ts",
+          "specifierRange": [
+            [
+              17,
+              29
+            ],
+            [
+              17,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../args.ts",
+          "specifierRange": [
+            [
+              18,
+              32
+            ],
+            [
+              18,
+              46
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../utils/organization.ts",
+          "specifierRange": [
+            [
+              19,
+              25
+            ],
+            [
+              19,
+              53
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/wait-deprecated-warnings-pr-head/log_symbols.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./deps.ts",
+          "specifierRange": [
+            [
+              0,
+              23
+            ],
+            [
+              0,
+              34
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/args.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "./../deps.ts",
+          "specifierRange": [
+            [
+              2,
+              22
+            ],
+            [
+              2,
+              36
+            ]
+          ]
+        }
+      ]
+    },
+    "/src/utils/token_storage/darwin.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "specifier": "npm:keychain@1.5.0",
+          "specifierRange": [
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              41
+            ]
+          ]
+        }
+      ]
+    },
+    "/vendor/deno.land/std@0.170.0/fmt/colors.ts": {},
+    "/src/utils/hashing_encoding.ts": {},
+    "/src/utils/token_storage/memory.ts": {},
+    "/vendor/deno.land/x/tty@0.1.4/util.ts": {}
+  },
+  "exports": {
+    ".": "./deployctl.ts"
+  }
+}

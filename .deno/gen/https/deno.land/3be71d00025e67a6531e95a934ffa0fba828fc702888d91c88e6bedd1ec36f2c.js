@@ -1,0 +1,7 @@
+export const poweredBy = ()=>{
+  return async function poweredBy(c, next) {
+    await next();
+    c.res.headers.set('X-Powered-By', 'Hono');
+  };
+};
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4xLjYvbWlkZGxld2FyZS9wb3dlcmVkLWJ5L2luZGV4LnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB0eXBlIHsgTWlkZGxld2FyZUhhbmRsZXIgfSBmcm9tICcuLi8uLi90eXBlcy50cydcblxuZXhwb3J0IGNvbnN0IHBvd2VyZWRCeSA9ICgpOiBNaWRkbGV3YXJlSGFuZGxlciA9PiB7XG4gIHJldHVybiBhc3luYyBmdW5jdGlvbiBwb3dlcmVkQnkoYywgbmV4dCkge1xuICAgIGF3YWl0IG5leHQoKVxuICAgIGMucmVzLmhlYWRlcnMuc2V0KCdYLVBvd2VyZWQtQnknLCAnSG9ubycpXG4gIH1cbn1cbiJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFFQSxPQUFPLE1BQU0sWUFBWTtFQUN2QixPQUFPLGVBQWUsVUFBVSxDQUFDLEVBQUUsSUFBSTtJQUNyQyxNQUFNO0lBQ04sRUFBRSxHQUFHLENBQUMsT0FBTyxDQUFDLEdBQUcsQ0FBQyxnQkFBZ0I7RUFDcEM7QUFDRixFQUFDIn0=

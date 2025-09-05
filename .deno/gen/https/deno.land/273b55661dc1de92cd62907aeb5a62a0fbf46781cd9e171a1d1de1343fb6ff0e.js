@@ -1,0 +1,16 @@
+import { HonoBase } from './hono-base.ts';
+import { RegExpRouter } from './router/reg-exp-router/index.ts';
+import { SmartRouter } from './router/smart-router/index.ts';
+import { TrieRouter } from './router/trie-router/index.ts';
+export class Hono extends HonoBase {
+  constructor(options = {}){
+    super(options);
+    this.router = options.router ?? new SmartRouter({
+      routers: [
+        new RegExpRouter(),
+        new TrieRouter()
+      ]
+    });
+  }
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4zLjExL2hvbm8udHMiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHsgSG9ub0Jhc2UgfSBmcm9tICcuL2hvbm8tYmFzZS50cydcbmltcG9ydCB0eXBlIHsgSG9ub09wdGlvbnMgfSBmcm9tICcuL2hvbm8tYmFzZS50cydcbmltcG9ydCB7IFJlZ0V4cFJvdXRlciB9IGZyb20gJy4vcm91dGVyL3JlZy1leHAtcm91dGVyL2luZGV4LnRzJ1xuaW1wb3J0IHsgU21hcnRSb3V0ZXIgfSBmcm9tICcuL3JvdXRlci9zbWFydC1yb3V0ZXIvaW5kZXgudHMnXG5pbXBvcnQgeyBUcmllUm91dGVyIH0gZnJvbSAnLi9yb3V0ZXIvdHJpZS1yb3V0ZXIvaW5kZXgudHMnXG5pbXBvcnQgdHlwZSB7IEJsYW5rU2NoZW1hLCBFbnYsIFNjaGVtYSB9IGZyb20gJy4vdHlwZXMudHMnXG5cbmV4cG9ydCBjbGFzcyBIb25vPFxuICBFIGV4dGVuZHMgRW52ID0gRW52LFxuICBTIGV4dGVuZHMgU2NoZW1hID0gQmxhbmtTY2hlbWEsXG4gIEJhc2VQYXRoIGV4dGVuZHMgc3RyaW5nID0gJy8nXG4+IGV4dGVuZHMgSG9ub0Jhc2U8RSwgUywgQmFzZVBhdGg+IHtcbiAgY29uc3RydWN0b3Iob3B0aW9uczogSG9ub09wdGlvbnM8RT4gPSB7fSkge1xuICAgIHN1cGVyKG9wdGlvbnMpXG4gICAgdGhpcy5yb3V0ZXIgPVxuICAgICAgb3B0aW9ucy5yb3V0ZXIgPz9cbiAgICAgIG5ldyBTbWFydFJvdXRlcih7XG4gICAgICAgIHJvdXRlcnM6IFtuZXcgUmVnRXhwUm91dGVyKCksIG5ldyBUcmllUm91dGVyKCldLFxuICAgICAgfSlcbiAgfVxufVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLFNBQVMsUUFBUSxRQUFRLGlCQUFnQjtBQUV6QyxTQUFTLFlBQVksUUFBUSxtQ0FBa0M7QUFDL0QsU0FBUyxXQUFXLFFBQVEsaUNBQWdDO0FBQzVELFNBQVMsVUFBVSxRQUFRLGdDQUErQjtBQUcxRCxPQUFPLE1BQU0sYUFJSDtFQUNSLFlBQVksVUFBMEIsQ0FBQyxDQUFDLENBQUU7SUFDeEMsS0FBSyxDQUFDO0lBQ04sSUFBSSxDQUFDLE1BQU0sR0FDVCxRQUFRLE1BQU0sSUFDZCxJQUFJLFlBQVk7TUFDZCxTQUFTO1FBQUMsSUFBSTtRQUFnQixJQUFJO09BQWE7SUFDakQ7RUFDSjtBQUNGIn0=

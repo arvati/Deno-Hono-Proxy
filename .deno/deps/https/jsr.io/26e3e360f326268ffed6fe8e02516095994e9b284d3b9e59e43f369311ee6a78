@@ -1,0 +1,4045 @@
+{
+  "manifest": {
+    "/_comparator_max.ts": {
+      "size": 1572,
+      "checksum": "sha256-6ed301b4ad8a488d8e094d6fa921882107b040320ef22112d51afabe78741f46"
+    },
+    "/_constants.ts": {
+      "size": 346,
+      "checksum": "sha256-d91fcc6344deda4f548c048b7e413735ff8d42ddbe5a4756f304d4383d9c410e"
+    },
+    "/_shared.ts": {
+      "size": 5797,
+      "checksum": "sha256-76b0f421a5ce9147b63348fcffda1b230604472573281e58331817b9217e1c66"
+    },
+    "/types.ts": {
+      "size": 1415,
+      "checksum": "sha256-b9178eb3f955516ec1d2606283b4ac9c2d8dd1eb4ff609956acaef322b2808c6"
+    },
+    "/greater_than_test.ts": {
+      "size": 1346,
+      "checksum": "sha256-a495b1f0d7f2a6a71330a6820ba9992c2ea359b8c05cad246a056a04ed468afe"
+    },
+    "/not_equals.ts": {
+      "size": 333,
+      "checksum": "sha256-17147a6f68b9d14f4643c1e2150378ccf6954710309f9618f75b411752a8e13d"
+    },
+    "/less_or_equal.ts": {
+      "size": 345,
+      "checksum": "sha256-7dbf8190f37f3281048c30cf11e072a7af18685534ae88d295baa170b485bd90"
+    },
+    "/range_min.ts": {
+      "size": 807,
+      "checksum": "sha256-269ace0521e055fe10ef8c3d342ddf2cf3eb9c53a8efb2eecac198085cc789c3"
+    },
+    "/increment_test.ts": {
+      "size": 17615,
+      "checksum": "sha256-b3e520e055ba3b35178ac9ccff0ab4d39fac9dd5cbfed28cc7794fb9748f3ed0"
+    },
+    "/test_range_test.ts": {
+      "size": 6229,
+      "checksum": "sha256-35e513ae8ccb1356c51b26f0a807dc1b43f7a7c2c1500b330a9a67740b427bcf"
+    },
+    "/ltr_test.ts": {
+      "size": 4485,
+      "checksum": "sha256-c89e7201532627d2300c7ac0d91ce790cb4786531f70031b790183a46a4e433a"
+    },
+    "/parse_test.ts": {
+      "size": 3279,
+      "checksum": "sha256-6234c97d611fd42fe28651e268c087354851c74e7138a36ab953974eb9c2e962"
+    },
+    "/gtr_test.ts": {
+      "size": 4277,
+      "checksum": "sha256-06414c65ef8c494c405c7a7b7f674f1de1ebe7f3cb3d6f7772da47ff705b91c5"
+    },
+    "/range_intersects_test.ts": {
+      "size": 3312,
+      "checksum": "sha256-08fcbda09cf0515ca5d6f47c7d462608d6ca7a9dd76a92ba70e3f5f8f075df74"
+    },
+    "/reverse_sort.ts": {
+      "size": 441,
+      "checksum": "sha256-408244571e572e7f2f95e995547a47fc34fabdfddab8495be96fc79556defa1a"
+    },
+    "/gtr.ts": {
+      "size": 571,
+      "checksum": "sha256-1101ecf6f427de9ba6348860f312c15b55f9301f97d2e34bd9e57957184574e9"
+    },
+    "/mod.ts": {
+      "size": 11669,
+      "checksum": "sha256-f7f1348de068de678dec214304ebd403f95f8aae54926fedfd65488e4cb9cc96"
+    },
+    "/compare_test.ts": {
+      "size": 1770,
+      "checksum": "sha256-b5775531005215258cb0ae311a55484d5514d1bb9cbf1b77bc9b7834111a31aa"
+    },
+    "/greater_than.ts": {
+      "size": 335,
+      "checksum": "sha256-d8c4a227cd28ea80a1de9c80215d7f3f95786fe1b196f0cb5ec91d6567adad27"
+    },
+    "/test_range.ts": {
+      "size": 2335,
+      "checksum": "sha256-3092ba5162d3866e76a8d1ec2dc35d5ea5385aa0049561c7b46db15c3b399b94"
+    },
+    "/_is_comparator.ts": {
+      "size": 1003,
+      "checksum": "sha256-8999409290d3abfe3e54099a99df9ea9b2cf114e3601b1d78faa5c9bd169c0f8"
+    },
+    "/less_than.ts": {
+      "size": 328,
+      "checksum": "sha256-b0c7902c54cecadcc7c1c80afc2f6a0f1bf0b3f53c8d2bfd11f01a3a414cccfe"
+    },
+    "/deno.json": {
+      "size": 1203,
+      "checksum": "sha256-971bf00bd1d1182fa7b937a075a4b475e8f45355077cbda248ba7dd81da87b9a"
+    },
+    "/parse_range.ts": {
+      "size": 9493,
+      "checksum": "sha256-d7046b22591dcca8aa978778f7ff73fdb6a1c1cc3b2cba1709e5bf6bd56386a6"
+    },
+    "/_comparator_format.ts": {
+      "size": 508,
+      "checksum": "sha256-822f4c09a54ed292fd35c6fb84eb4f8272a4306576c93a9730cd79bee1f4aa8a"
+    },
+    "/_parse_comparator.ts": {
+      "size": 1292,
+      "checksum": "sha256-b12f2bba09cfb4ae2c443d79fc5187440c3d9f03343d8f8eb6da3415b68e82a5"
+    },
+    "/range_max_test.ts": {
+      "size": 6958,
+      "checksum": "sha256-1721bf2715b1624a230a38051b94c184f73adc8e3cc6533b77b33a5044bfa286"
+    },
+    "/can_parse.ts": {
+      "size": 314,
+      "checksum": "sha256-d4a26f74be078f3ab10293b07bf022021a2f362b3e21b58422c214e7268110b2"
+    },
+    "/less_than_test.ts": {
+      "size": 1335,
+      "checksum": "sha256-01cf5f84d5a95f453e70d158aaa8249f120db4c5ded032737c9c079ce18e3f51"
+    },
+    "/greater_or_equal.ts": {
+      "size": 351,
+      "checksum": "sha256-89c26f68070896944676eb9704cbb617febc6ed693720282741d6859c3d1fe80"
+    },
+    "/comparator_test.ts": {
+      "size": 5971,
+      "checksum": "sha256-e71b5676908c14dd493cad1432b202d8291c8da0dbbc713c5f1c3222fc2cc8b6"
+    },
+    "/try_parse_range.ts": {
+      "size": 574,
+      "checksum": "sha256-239e0d711c5745da8c4dcda3c0797b4b5a83bfe494a51d3a0f005472cdc7b016"
+    },
+    "/_comparator_intersects_test.ts": {
+      "size": 2308,
+      "checksum": "sha256-2ee547473cf72f76b8ddba5d182d9f836e75ad5f49cc438f8fb8d6e7db3d2cf2"
+    },
+    "/try_parse.ts": {
+      "size": 505,
+      "checksum": "sha256-a2639ec588c374331d5f655bfbdf8d5a2f2cc704c8b56ac94cd077944de150c7"
+    },
+    "/format_range.ts": {
+      "size": 477,
+      "checksum": "sha256-ee96cc1f3002cfb62b821477f1a90374e6c021ec13045c34a0620021b1d862af"
+    },
+    "/difference_test.ts": {
+      "size": 1167,
+      "checksum": "sha256-0ba0de3c533dc78f6e7df611e8aa524c08ffe830786c96023331a00f7c5b7385"
+    },
+    "/parse.ts": {
+      "size": 1329,
+      "checksum": "sha256-6e3433551ca384a92c25514ff2c4f40d97f519f2a59bf69d9cc7be12fe9d664b"
+    },
+    "/is_semver.ts": {
+      "size": 1510,
+      "checksum": "sha256-57914027d6141e593eb04418aaabbfd6f4562a1c53c6c33a1743fa50ada8d849"
+    },
+    "/equals.ts": {
+      "size": 427,
+      "checksum": "sha256-8b9b18260c9a55feee9d3f9250fba345be922380f2e8f8009e455c394ce5e81d"
+    },
+    "/is_range_test.ts": {
+      "size": 510,
+      "checksum": "sha256-ee54442e44c49461ce254822b249bc621fc0a1ee174f846ccfc3a33f87573b5e"
+    },
+    "/increment.ts": {
+      "size": 5634,
+      "checksum": "sha256-427a043be71d6481e45c1a3939b955e800924d70779cb297b872d9cbf9f0e46d"
+    },
+    "/difference.ts": {
+      "size": 766,
+      "checksum": "sha256-be4f01b7745406408a16b708185a48c1c652cc87e0244b12a5ca75c5585db668"
+    },
+    "/ltr.ts": {
+      "size": 509,
+      "checksum": "sha256-4c147830444c9020eccc17cd8d4d9aced5b0f6cfb3c8b99fb9cdcca8fe90356f"
+    },
+    "/reverse_sort_test.ts": {
+      "size": 581,
+      "checksum": "sha256-762defb39973165ef10a84a8ed292c6edbb16e89f2973429ac2b50cdab9bee25"
+    },
+    "/_is_comparator_test.ts": {
+      "size": 956,
+      "checksum": "sha256-2e3219c41f173e314d880e6db94d9d4979085fbb46e1282958c7a5696519e73f"
+    },
+    "/is_range.ts": {
+      "size": 669,
+      "checksum": "sha256-4cea4096436ea02555d38cc758effd978ca77d8ae63d8db15f2910b1ff04aec2"
+    },
+    "/not_equals_test.ts": {
+      "size": 1932,
+      "checksum": "sha256-48c73a75c803d29237423a2f8aa0ae547e2e8d46b778b889a4055defb1b5cdf3"
+    },
+    "/compare.ts": {
+      "size": 750,
+      "checksum": "sha256-e8871844a35cc8fe16e883c16e5237e06a93aa4830ae10d06501abe63586fc57"
+    },
+    "/_comparator_intersects.ts": {
+      "size": 1810,
+      "checksum": "sha256-14b448970f0998ebb20a584e8895c538a477efa203cc9edf422e2c5519c70b01"
+    },
+    "/equals_test.ts": {
+      "size": 1923,
+      "checksum": "sha256-4ab21196e287188157c56baa4021f6a131ef224c4f4932c15dcc13bf5f857029"
+    },
+    "/max_satisfying.ts": {
+      "size": 774,
+      "checksum": "sha256-03e5182a7424c308ddbb410e4b927da0dabc4e07d4b5a72f7e9b26fb18a02152"
+    },
+    "/format_test.ts": {
+      "size": 1292,
+      "checksum": "sha256-046074a6ab446a01d697ec94d74b88ceea8ebf5231271eac2a4ae75698d519be"
+    },
+    "/_comparator_min.ts": {
+      "size": 1253,
+      "checksum": "sha256-2ba6962cabe514a16de67b29bb43fdcbf9544cf3ff14b1106f890f01680f68ed"
+    },
+    "/min_satisfying_test.ts": {
+      "size": 1109,
+      "checksum": "sha256-d0f22e5050175058e1977da4ace245e7e4f6192a34a59c2e151e031a4134fbfd"
+    },
+    "/format.ts": {
+      "size": 1174,
+      "checksum": "sha256-26d3a357ac5abd73dee0fe7dbbac6107fbdce0a844370c7b1bcb673c92e46bf6"
+    },
+    "/constants.ts": {
+      "size": 1860,
+      "checksum": "sha256-2aee5ab3f9233a3feb34b05fb15d18c1ee36f3bee356272447d623c248ec97ab"
+    },
+    "/is_semver_test.ts": {
+      "size": 2713,
+      "checksum": "sha256-1a01348f341620e2dfa4405a696b89901f5d2c4d7446ba111d54f87b29535bb3"
+    },
+    "/min_satisfying.ts": {
+      "size": 763,
+      "checksum": "sha256-b6fadc9af17278289481c416e1eb135614f88063f4fc2b7b72b43eb3baa2f08f"
+    },
+    "/max_satisfying_test.ts": {
+      "size": 1168,
+      "checksum": "sha256-c9029d0a154a90cb95fea54f181a9ea6e4d05ff0c54aca48178540dbde9ac66c"
+    },
+    "/format_range_test.ts": {
+      "size": 2385,
+      "checksum": "sha256-ba52fb1d08952ea8051924cface5c4afa3b594d030e988c24f57895a64799691"
+    },
+    "/range_intersects.ts": {
+      "size": 1282,
+      "checksum": "sha256-a78b12ce377b18cf7bfbcb10ab6bfe03fee4718e4d440d5638eaade4c5eff96d"
+    },
+    "/less_or_equal_test.ts": {
+      "size": 1371,
+      "checksum": "sha256-666fd64b05b3fe3f54a2880a8b694496bd2a9f8bf4701e88f56b59546d1fe5a3"
+    },
+    "/range_min_test.ts": {
+      "size": 2443,
+      "checksum": "sha256-23bbad1d5c4b989b4518293cd01420ec92624e2f0da2639a6d068f22efff6e6a"
+    },
+    "/can_parse_test.ts": {
+      "size": 1084,
+      "checksum": "sha256-1eb3638065ab7635d30a7994c22f87aa0caa10174407ae409623e301cf7b8f04"
+    },
+    "/range_max.ts": {
+      "size": 816,
+      "checksum": "sha256-b994695e885045518e1655a2c519d726003c7381b3e64be2090663378a6bfe20"
+    },
+    "/greater_or_equal_test.ts": {
+      "size": 1386,
+      "checksum": "sha256-cbdddbee68661a1bb23fe0ba46a6aadcec3ea814cb9f6507ac29d4c04dcd63e7"
+    }
+  },
+  "moduleGraph1": {
+    "/_shared.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              45
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              32
+            ],
+            [
+              2,
+              44
+            ]
+          ]
+        }
+      ]
+    },
+    "/min_satisfying.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              35
+            ],
+            [
+              1,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              44
+            ]
+          ],
+          "specifier": "./test_range.ts",
+          "specifierRange": [
+            [
+              2,
+              26
+            ],
+            [
+              2,
+              43
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              42
+            ]
+          ],
+          "specifier": "./less_than.ts",
+          "specifierRange": [
+            [
+              3,
+              25
+            ],
+            [
+              3,
+              41
+            ]
+          ]
+        }
+      ]
+    },
+    "/try_parse.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              36
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              23
+            ],
+            [
+              1,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              35
+            ]
+          ],
+          "specifier": "./parse.ts",
+          "specifierRange": [
+            [
+              2,
+              22
+            ],
+            [
+              2,
+              34
+            ]
+          ]
+        }
+      ]
+    },
+    "/equals.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              1,
+              24
+            ],
+            [
+              1,
+              38
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              28
+            ],
+            [
+              2,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    "/constants.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              52
+            ]
+          ]
+        }
+      ]
+    },
+    "/reverse_sort.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              28
+            ],
+            [
+              1,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              2,
+              24
+            ],
+            [
+              2,
+              38
+            ]
+          ]
+        }
+      ]
+    },
+    "/gtr.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              35
+            ],
+            [
+              1,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              42
+            ]
+          ],
+          "specifier": "./range_max.ts",
+          "specifierRange": [
+            [
+              2,
+              25
+            ],
+            [
+              2,
+              41
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "specifier": "./greater_than.ts",
+          "specifierRange": [
+            [
+              3,
+              28
+            ],
+            [
+              3,
+              47
+            ]
+          ]
+        }
+      ]
+    },
+    "/compare.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              28
+            ],
+            [
+              1,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              6,
+              22
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              21
+            ]
+          ]
+        }
+      ]
+    },
+    "/less_or_equal.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              28
+            ],
+            [
+              1,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              2,
+              24
+            ],
+            [
+              2,
+              38
+            ]
+          ]
+        }
+      ]
+    },
+    "/test_range.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              60
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              47
+            ],
+            [
+              1,
+              59
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              2,
+              24
+            ],
+            [
+              2,
+              38
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              52
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              3,
+              37
+            ],
+            [
+              3,
+              51
+            ]
+          ]
+        }
+      ]
+    },
+    "/_comparator_intersects.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              45
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              32
+            ],
+            [
+              1,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              2,
+              24
+            ],
+            [
+              2,
+              38
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              44
+            ]
+          ],
+          "specifier": "./test_range.ts",
+          "specifierRange": [
+            [
+              3,
+              26
+            ],
+            [
+              3,
+              43
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              52
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              4,
+              37
+            ],
+            [
+              4,
+              51
+            ]
+          ]
+        }
+      ]
+    },
+    "/range_intersects.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              67
+            ]
+          ],
+          "specifier": "./_comparator_intersects.ts",
+          "specifierRange": [
+            [
+              1,
+              37
+            ],
+            [
+              1,
+              66
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              52
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              39
+            ],
+            [
+              2,
+              51
+            ]
+          ]
+        }
+      ]
+    },
+    "/types.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              44
+            ]
+          ],
+          "specifier": "./_constants.ts",
+          "specifierRange": [
+            [
+              2,
+              26
+            ],
+            [
+              2,
+              43
+            ]
+          ]
+        }
+      ]
+    },
+    "/_is_comparator.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              42
+            ]
+          ],
+          "specifier": "./is_semver.ts",
+          "specifierRange": [
+            [
+              1,
+              25
+            ],
+            [
+              1,
+              41
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              44
+            ]
+          ],
+          "specifier": "./_constants.ts",
+          "specifierRange": [
+            [
+              2,
+              26
+            ],
+            [
+              2,
+              43
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              45
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              3,
+              32
+            ],
+            [
+              3,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              43
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              4,
+              26
+            ],
+            [
+              4,
+              42
+            ]
+          ]
+        }
+      ]
+    },
+    "/_comparator_format.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              45
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              32
+            ],
+            [
+              1,
+              44
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              37
+            ]
+          ],
+          "specifier": "./format.ts",
+          "specifierRange": [
+            [
+              2,
+              23
+            ],
+            [
+              2,
+              36
+            ]
+          ]
+        }
+      ]
+    },
+    "/_parse_comparator.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              55
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              42
+            ],
+            [
+              1,
+              54
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              7,
+              22
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              7,
+              7
+            ],
+            [
+              7,
+              21
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              43
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              8,
+              26
+            ],
+            [
+              8,
+              42
+            ]
+          ]
+        }
+      ]
+    },
+    "/_comparator_min.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              52
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              47
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              2,
+              30
+            ],
+            [
+              2,
+              46
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "specifier": "./greater_than.ts",
+          "specifierRange": [
+            [
+              3,
+              28
+            ],
+            [
+              3,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              43
+            ]
+          ],
+          "specifier": "./increment.ts",
+          "specifierRange": [
+            [
+              4,
+              26
+            ],
+            [
+              4,
+              42
+            ]
+          ]
+        }
+      ]
+    },
+    "/increment.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              42
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              1,
+              27
+            ],
+            [
+              1,
+              41
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              54
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              41
+            ],
+            [
+              2,
+              53
+            ]
+          ]
+        }
+      ]
+    },
+    "/parse.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              36
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              23
+            ],
+            [
+              1,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              72
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              2,
+              57
+            ],
+            [
+              2,
+              71
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              55
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              3,
+              40
+            ],
+            [
+              3,
+              54
+            ]
+          ]
+        }
+      ]
+    },
+    "/less_than.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              28
+            ],
+            [
+              1,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              2,
+              24
+            ],
+            [
+              2,
+              38
+            ]
+          ]
+        }
+      ]
+    },
+    "/difference.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              54
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              41
+            ],
+            [
+              1,
+              53
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              49
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              2,
+              34
+            ],
+            [
+              2,
+              48
+            ]
+          ]
+        }
+      ]
+    },
+    "/ltr.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              35
+            ],
+            [
+              1,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              42
+            ]
+          ],
+          "specifier": "./less_than.ts",
+          "specifierRange": [
+            [
+              2,
+              25
+            ],
+            [
+              2,
+              41
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              42
+            ]
+          ],
+          "specifier": "./range_min.ts",
+          "specifierRange": [
+            [
+              3,
+              25
+            ],
+            [
+              3,
+              41
+            ]
+          ]
+        }
+      ]
+    },
+    "/greater_or_equal.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              28
+            ],
+            [
+              1,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              2,
+              24
+            ],
+            [
+              2,
+              38
+            ]
+          ]
+        }
+      ]
+    },
+    "/try_parse_range.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              35
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              22
+            ],
+            [
+              2,
+              34
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              46
+            ]
+          ],
+          "specifier": "./parse_range.ts",
+          "specifierRange": [
+            [
+              3,
+              27
+            ],
+            [
+              3,
+              45
+            ]
+          ]
+        }
+      ]
+    },
+    "/range_min.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              41
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              1,
+              24
+            ],
+            [
+              1,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              48
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              35
+            ],
+            [
+              2,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              44
+            ]
+          ],
+          "specifier": "./test_range.ts",
+          "specifierRange": [
+            [
+              3,
+              26
+            ],
+            [
+              3,
+              43
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              53
+            ]
+          ],
+          "specifier": "./_comparator_min.ts",
+          "specifierRange": [
+            [
+              4,
+              30
+            ],
+            [
+              4,
+              52
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              42
+            ]
+          ],
+          "specifier": "./less_than.ts",
+          "specifierRange": [
+            [
+              5,
+              25
+            ],
+            [
+              5,
+              41
+            ]
+          ]
+        }
+      ]
+    },
+    "/greater_than.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              28
+            ],
+            [
+              2,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              3,
+              24
+            ],
+            [
+              3,
+              38
+            ]
+          ]
+        }
+      ]
+    },
+    "/is_semver.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              46
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              1,
+              29
+            ],
+            [
+              1,
+              45
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              28
+            ],
+            [
+              2,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              60
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              3,
+              45
+            ],
+            [
+              3,
+              59
+            ]
+          ]
+        }
+      ]
+    },
+    "/_comparator_max.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              53
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              40
+            ],
+            [
+              1,
+              52
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              51
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              2,
+              34
+            ],
+            [
+              2,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    "/format.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              37
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              36
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              28
+            ],
+            [
+              2,
+              40
+            ]
+          ]
+        }
+      ]
+    },
+    "/mod.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "export",
+          "leadingComments": [
+            {
+              "text": " Copyright Isaac Z. Schlueter and Contributors. All rights reserved. ISC license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  83
+                ]
+              ]
+            },
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  2,
+                  37
+                ]
+              ]
+            },
+            {
+              "text": "*\n * The semantic version parser.\n *\n * Adapted directly from {@link https://github.com/npm/node-semver | semver}.\n *\n * ## Versions\n *\n * A \"version\" is described by the `v2.0.0` specification found at\n * <https://semver.org>.\n *\n * A leading `\"=\"` or `\"v\"` character is stripped off and ignored.\n *\n * ## Format\n *\n * Semantic versions can be formatted as strings, by default they\n * are formatted as `full`. Below is a diagram showing the various\n * formatting options.\n *\n * ```\n *           ┌───── full\n *       ┌───┴───┐\n *       ├───────── release\n *   ┌───┴───┐   │\n *   ├───────────── primary\n * ┌─┴─┐     │   │\n * 1.2.3-pre.1+b.1\n * │ │ │ └─┬─┘ └┬┘\n * │ │ │   │    └── build\n * │ │ │   └─────── pre\n * │ │ └─────────── patch\n * │ └───────────── minor\n * └─────────────── major\n * ```\n *\n * ## Ranges\n *\n * A `version range` is a set of `comparators` which specify versions that satisfy\n * the range.\n *\n * A `comparator` is composed of an `operator` and a `version`. The set of\n * primitive `operators` is:\n *\n * - `<` Less than\n * - `<=` Less than or equal to\n * - `>` Greater than\n * - `>=` Greater than or equal to\n * - `=` Equal. If no operator is specified, then equality is assumed, so this\n *   operator is optional, but MAY be included.\n *\n * For example, the comparator `>=1.2.7` would match the versions `1.2.7`, `1.2.8`,\n * `2.5.3`, and `1.3.9`, but not the versions `1.2.6` or `1.1.0`.\n *\n * Comparators can be joined by whitespace to form a `comparator set`, which is\n * satisfied by the **intersection** of all of the comparators it includes.\n *\n * A range is composed of one or more comparator sets, joined by `||`. A version\n * matches a range if and only if every comparator in at least one of the\n * `||`-separated comparator sets is satisfied by the version.\n *\n * For example, the range `>=1.2.7 <1.3.0` would match the versions `1.2.7`,\n * `1.2.8`, and `1.2.99`, but not the versions `1.2.6`, `1.3.0`, or `1.1.0`.\n *\n * The range `1.2.7 || >=1.2.9 <2.0.0` would match the versions `1.2.7`, `1.2.9`,\n * and `1.4.6`, but not the versions `1.2.8` or `2.0.0`.\n *\n * ### Prerelease Tags\n *\n * If a version has a prerelease tag (for example, `1.2.3-alpha.3`) then it will\n * only be allowed to satisfy comparator sets if at least one comparator with the\n * same `[major, minor, patch]` tuple also has a prerelease tag.\n *\n * For example, the range `>1.2.3-alpha.3` would be allowed to match the version\n * `1.2.3-alpha.7`, but it would _not_ be satisfied by `3.4.5-alpha.9`, even though\n * `3.4.5-alpha.9` is technically \"greater than\" `1.2.3-alpha.3` according to the\n * SemVer sort rules. The version range only accepts prerelease tags on the `1.2.3`\n * version. The version `3.4.5` _would_ satisfy the range, because it does not have\n * a prerelease flag, and `3.4.5` is greater than `1.2.3-alpha.7`.\n *\n * The purpose for this behavior is twofold. First, prerelease versions frequently\n * are updated very quickly, and contain many breaking changes that are (by the\n * author\"s design) not yet fit for public consumption. Therefore, by default, they\n * are excluded from range matching semantics.\n *\n * Second, a user who has opted into using a prerelease version has clearly\n * indicated the intent to use _that specific_ set of alpha/beta/rc versions. By\n * including a prerelease tag in the range, the user is indicating that they are\n * aware of the risk. However, it is still not appropriate to assume that they have\n * opted into taking a similar risk on the _next_ set of prerelease versions.\n *\n * #### Prerelease Identifiers\n *\n * The method `.increment` takes an additional `identifier` string argument that\n * will append the value of the string as a prerelease identifier:\n *\n * ```javascript\n * semver.increment(parse(\"1.2.3\"), \"prerelease\", \"beta\");\n * // \"1.2.4-beta.0\"\n * ```\n *\n * ### Build Metadata\n *\n * Build metadata is `.` delimited alpha-numeric string.\n * When parsing a version it is retained on the `build: string[]` field\n * of the semver instance. When incrementing there is an additional parameter that\n * can set the build metadata on the semver instance.\n *\n * ### Advanced Range Syntax\n *\n * Advanced range syntax desugars to primitive comparators in deterministic ways.\n *\n * Advanced ranges may be combined in the same way as primitive comparators using\n * white space or `||`.\n *\n * #### Hyphen Ranges `X.Y.Z - A.B.C`\n *\n * Specifies an inclusive set.\n *\n * - `1.2.3 - 2.3.4` := `>=1.2.3 <=2.3.4`\n *\n * If a partial version is provided as the first version in the inclusive range,\n * then the missing pieces are replaced with zeroes.\n *\n * - `1.2 - 2.3.4` := `>=1.2.0 <=2.3.4`\n *\n * If a partial version is provided as the second version in the inclusive range,\n * then all versions that start with the supplied parts of the tuple are accepted,\n * but nothing that would be greater than the provided tuple parts.\n *\n * - `1.2.3 - 2.3` := `>=1.2.3 <2.4.0`\n * - `1.2.3 - 2` := `>=1.2.3 <3.0.0`\n *\n * #### X-Ranges `1.2.x` `1.X` `1.2.*` `*`\n *\n * Any of `X`, `x`, or `*` may be used to \"stand in\" for one of the numeric values\n * in the `[major, minor, patch]` tuple.\n *\n * - `*` := `>=0.0.0` (Any version satisfies)\n * - `1.x` := `>=1.0.0 <2.0.0` (Matching major version)\n * - `1.2.x` := `>=1.2.0 <1.3.0` (Matching major and minor versions)\n *\n * A partial version range is treated as an X-Range, so the special character is in\n * fact optional.\n *\n * - `\"\"` (empty string) := `*` := `>=0.0.0`\n * - `1` := `1.x.x` := `>=1.0.0 <2.0.0`\n * - `1.2` := `1.2.x` := `>=1.2.0 <1.3.0`\n *\n * #### Tilde Ranges `~1.2.3` `~1.2` `~1`\n *\n * Allows patch-level changes if a minor version is specified on the comparator.\n * Allows minor-level changes if not.\n *\n * - `~1.2.3` := `>=1.2.3 <1.(2+1).0` := `>=1.2.3 <1.3.0`\n * - `~1.2` := `>=1.2.0 <1.(2+1).0` := `>=1.2.0 <1.3.0` (Same as `1.2.x`)\n * - `~1` := `>=1.0.0 <(1+1).0.0` := `>=1.0.0 <2.0.0` (Same as `1.x`)\n * - `~0.2.3` := `>=0.2.3 <0.(2+1).0` := `>=0.2.3 <0.3.0`\n * - `~0.2` := `>=0.2.0 <0.(2+1).0` := `>=0.2.0 <0.3.0` (Same as `0.2.x`)\n * - `~0` := `>=0.0.0 <(0+1).0.0` := `>=0.0.0 <1.0.0` (Same as `0.x`)\n * - `~1.2.3-beta.2` := `>=1.2.3-beta.2 <1.3.0` Note that prereleases in the\n *   `1.2.3` version will be allowed, if they are greater than or equal to\n *   `beta.2`. So, `1.2.3-beta.4` would be allowed, but `1.2.4-beta.2` would not,\n *   because it is a prerelease of a different `[major, minor, patch]` tuple.\n *\n * #### Caret Ranges `^1.2.3` `^0.2.5` `^0.0.4`\n *\n * Allows changes that do not modify the left-most non-zero element in the\n * `[major, minor, patch]` tuple. In other words, this allows patch and minor\n * updates for versions `1.0.0` and above, patch updates for versions\n * `0.X >=0.1.0`, and _no_ updates for versions `0.0.X`.\n *\n * Many authors treat a `0.x` version as if the `x` were the major\n * \"breaking-change\" indicator.\n *\n * Caret ranges are ideal when an author may make breaking changes between `0.2.4`\n * and `0.3.0` releases, which is a common practice. However, it presumes that\n * there will _not_ be breaking changes between `0.2.4` and `0.2.5`. It allows for\n * changes that are presumed to be additive (but non-breaking), according to\n * commonly observed practices.\n *\n * - `^1.2.3` := `>=1.2.3 <2.0.0`\n * - `^0.2.3` := `>=0.2.3 <0.3.0`\n * - `^0.0.3` := `>=0.0.3 <0.0.4`\n * - `^1.2.3-beta.2` := `>=1.2.3-beta.2 <2.0.0` Note that prereleases in the\n *   `1.2.3` version will be allowed, if they are greater than or equal to\n *   `beta.2`. So, `1.2.3-beta.4` would be allowed, but `1.2.4-beta.2` would not,\n *   because it is a prerelease of a different `[major, minor, patch]` tuple.\n * - `^0.0.3-beta` := `>=0.0.3-beta <0.0.4` Note that prereleases in the `0.0.3`\n *   version _only_ will be allowed, if they are greater than or equal to `beta`.\n *   So, `0.0.3-pr.2` would be allowed.\n *\n * When parsing caret ranges, a missing `patch` value desugars to the number `0`,\n * but will allow flexibility within that value, even if the major and minor\n * versions are both `0`.\n *\n * - `^1.2.x` := `>=1.2.0 <2.0.0`\n * - `^0.0.x` := `>=0.0.0 <0.1.0`\n * - `^0.0` := `>=0.0.0 <0.1.0`\n *\n * A missing `minor` and `patch` values will desugar to zero, but also allow\n * flexibility within those values, even if the major version is zero.\n *\n * - `^1.x` := `>=1.0.0 <2.0.0`\n * - `^0.x` := `>=0.0.0 <1.0.0`\n *\n * ### Range Grammar\n *\n * Putting all this together, here is a Backus-Naur grammar for ranges, for the\n * benefit of parser authors:\n *\n * ```bnf\n * range-set  ::= range ( logical-or range ) *\n * logical-or ::= ( \" \" ) * \"||\" ( \" \" ) *\n * range      ::= hyphen | simple ( \" \" simple ) * | \"\"\n * hyphen     ::= partial \" - \" partial\n * simple     ::= primitive | partial | tilde | caret\n * primitive  ::= ( \"<\" | \">\" | \">=\" | \"<=\" | \"=\" ) partial\n * partial    ::= xr ( \".\" xr ( \".\" xr qualifier ? )? )?\n * xr         ::= \"x\" | \"X\" | \"*\" | nr\n * nr         ::= \"0\" | [\"1\"-\"9\"] ( [\"0\"-\"9\"] ) *\n * tilde      ::= \"~\" partial\n * caret      ::= \"^\" partial\n * qualifier  ::= ( \"-\" pre )? ( \"+\" build )?\n * pre        ::= parts\n * build      ::= parts\n * parts      ::= part ( \".\" part ) *\n * part       ::= nr | [-0-9A-Za-z]+\n * ```\n *\n * Note that, since ranges may be non-contiguous, a version might not be greater\n * than a range, less than a range, _or_ satisfy a range! For example, the range\n * `1.2 <1.2.9 || >2.0.0` would have a hole from `1.2.9` until `2.0.0`, so the\n * version `1.2.10` would not be greater than the range (because `2.0.1` satisfies,\n * which is higher), nor less than the range (since `1.2.8` satisfies, which is\n * lower), and it also does not satisfy the range.\n *\n * If you want to know if a version satisfies or does not satisfy a range, use the\n * {@linkcode satisfies} function.\n *\n * This module is browser compatible.\n *\n * @example\n * ```ts\n * import {\n *   parse,\n *   parseRange,\n *   greaterThan,\n *   lessThan,\n *   format\n * } from \"@std/semver\";\n *\n * const semver = parse(\"1.2.3\");\n * const range = parseRange(\"1.x || >=2.5.0 || 5.0.0 - 7.2.3\");\n *\n * const s0 = parse(\"1.2.3\");\n * const s1 = parse(\"9.8.7\");\n * greaterThan(s0, s1); // false\n * lessThan(s0, s1); // true\n *\n * format(semver) // \"1.2.3\"\n * ```\n *\n * @module\n ",
+              "range": [
+                [
+                  4,
+                  0
+                ],
+                [
+                  266,
+                  3
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              267,
+              0
+            ],
+            [
+              267,
+              29
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              267,
+              14
+            ],
+            [
+              267,
+              28
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              268,
+              0
+            ],
+            [
+              268,
+              31
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              268,
+              14
+            ],
+            [
+              268,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              269,
+              0
+            ],
+            [
+              269,
+              32
+            ]
+          ],
+          "specifier": "./difference.ts",
+          "specifierRange": [
+            [
+              269,
+              14
+            ],
+            [
+              269,
+              31
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              270,
+              0
+            ],
+            [
+              270,
+              28
+            ]
+          ],
+          "specifier": "./format.ts",
+          "specifierRange": [
+            [
+              270,
+              14
+            ],
+            [
+              270,
+              27
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              271,
+              0
+            ],
+            [
+              271,
+              25
+            ]
+          ],
+          "specifier": "./gtr.ts",
+          "specifierRange": [
+            [
+              271,
+              14
+            ],
+            [
+              271,
+              24
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              272,
+              0
+            ],
+            [
+              272,
+              32
+            ]
+          ],
+          "specifier": "./test_range.ts",
+          "specifierRange": [
+            [
+              272,
+              14
+            ],
+            [
+              272,
+              31
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              273,
+              0
+            ],
+            [
+              273,
+              31
+            ]
+          ],
+          "specifier": "./increment.ts",
+          "specifierRange": [
+            [
+              273,
+              14
+            ],
+            [
+              273,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              274,
+              0
+            ],
+            [
+              274,
+              31
+            ]
+          ],
+          "specifier": "./is_semver.ts",
+          "specifierRange": [
+            [
+              274,
+              14
+            ],
+            [
+              274,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              275,
+              0
+            ],
+            [
+              275,
+              25
+            ]
+          ],
+          "specifier": "./ltr.ts",
+          "specifierRange": [
+            [
+              275,
+              14
+            ],
+            [
+              275,
+              24
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              276,
+              0
+            ],
+            [
+              276,
+              36
+            ]
+          ],
+          "specifier": "./max_satisfying.ts",
+          "specifierRange": [
+            [
+              276,
+              14
+            ],
+            [
+              276,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              277,
+              0
+            ],
+            [
+              277,
+              36
+            ]
+          ],
+          "specifier": "./min_satisfying.ts",
+          "specifierRange": [
+            [
+              277,
+              14
+            ],
+            [
+              277,
+              35
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              278,
+              0
+            ],
+            [
+              278,
+              33
+            ]
+          ],
+          "specifier": "./parse_range.ts",
+          "specifierRange": [
+            [
+              278,
+              14
+            ],
+            [
+              278,
+              32
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              279,
+              0
+            ],
+            [
+              279,
+              27
+            ]
+          ],
+          "specifier": "./parse.ts",
+          "specifierRange": [
+            [
+              279,
+              14
+            ],
+            [
+              279,
+              26
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              280,
+              0
+            ],
+            [
+              280,
+              38
+            ]
+          ],
+          "specifier": "./range_intersects.ts",
+          "specifierRange": [
+            [
+              280,
+              14
+            ],
+            [
+              280,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              281,
+              0
+            ],
+            [
+              281,
+              31
+            ]
+          ],
+          "specifier": "./range_max.ts",
+          "specifierRange": [
+            [
+              281,
+              14
+            ],
+            [
+              281,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              282,
+              0
+            ],
+            [
+              282,
+              31
+            ]
+          ],
+          "specifier": "./range_min.ts",
+          "specifierRange": [
+            [
+              282,
+              14
+            ],
+            [
+              282,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              283,
+              0
+            ],
+            [
+              283,
+              27
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              283,
+              14
+            ],
+            [
+              283,
+              26
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              284,
+              0
+            ],
+            [
+              284,
+              37
+            ]
+          ],
+          "specifier": "./try_parse_range.ts",
+          "specifierRange": [
+            [
+              284,
+              14
+            ],
+            [
+              284,
+              36
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              285,
+              0
+            ],
+            [
+              285,
+              30
+            ]
+          ],
+          "specifier": "./is_range.ts",
+          "specifierRange": [
+            [
+              285,
+              14
+            ],
+            [
+              285,
+              29
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              286,
+              0
+            ],
+            [
+              286,
+              31
+            ]
+          ],
+          "specifier": "./can_parse.ts",
+          "specifierRange": [
+            [
+              286,
+              14
+            ],
+            [
+              286,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              287,
+              0
+            ],
+            [
+              287,
+              34
+            ]
+          ],
+          "specifier": "./reverse_sort.ts",
+          "specifierRange": [
+            [
+              287,
+              14
+            ],
+            [
+              287,
+              33
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              288,
+              0
+            ],
+            [
+              288,
+              31
+            ]
+          ],
+          "specifier": "./try_parse.ts",
+          "specifierRange": [
+            [
+              288,
+              14
+            ],
+            [
+              288,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              289,
+              0
+            ],
+            [
+              289,
+              34
+            ]
+          ],
+          "specifier": "./format_range.ts",
+          "specifierRange": [
+            [
+              289,
+              14
+            ],
+            [
+              289,
+              33
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              290,
+              0
+            ],
+            [
+              290,
+              28
+            ]
+          ],
+          "specifier": "./equals.ts",
+          "specifierRange": [
+            [
+              290,
+              14
+            ],
+            [
+              290,
+              27
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              291,
+              0
+            ],
+            [
+              291,
+              32
+            ]
+          ],
+          "specifier": "./not_equals.ts",
+          "specifierRange": [
+            [
+              291,
+              14
+            ],
+            [
+              291,
+              31
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              292,
+              0
+            ],
+            [
+              292,
+              34
+            ]
+          ],
+          "specifier": "./greater_than.ts",
+          "specifierRange": [
+            [
+              292,
+              14
+            ],
+            [
+              292,
+              33
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              293,
+              0
+            ],
+            [
+              293,
+              38
+            ]
+          ],
+          "specifier": "./greater_or_equal.ts",
+          "specifierRange": [
+            [
+              293,
+              14
+            ],
+            [
+              293,
+              37
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              294,
+              0
+            ],
+            [
+              294,
+              31
+            ]
+          ],
+          "specifier": "./less_than.ts",
+          "specifierRange": [
+            [
+              294,
+              14
+            ],
+            [
+              294,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              295,
+              0
+            ],
+            [
+              295,
+              35
+            ]
+          ],
+          "specifier": "./less_or_equal.ts",
+          "specifierRange": [
+            [
+              295,
+              14
+            ],
+            [
+              295,
+              34
+            ]
+          ]
+        }
+      ]
+    },
+    "/_constants.ts": {},
+    "/not_equals.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              41
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              28
+            ],
+            [
+              1,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              39
+            ]
+          ],
+          "specifier": "./compare.ts",
+          "specifierRange": [
+            [
+              2,
+              24
+            ],
+            [
+              2,
+              38
+            ]
+          ]
+        }
+      ]
+    },
+    "/is_range.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              27
+            ],
+            [
+              1,
+              39
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              51
+            ]
+          ],
+          "specifier": "./_is_comparator.ts",
+          "specifierRange": [
+            [
+              2,
+              29
+            ],
+            [
+              2,
+              50
+            ]
+          ]
+        }
+      ]
+    },
+    "/range_max.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              41
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              1,
+              24
+            ],
+            [
+              1,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              48
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              35
+            ],
+            [
+              2,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              44
+            ]
+          ],
+          "specifier": "./test_range.ts",
+          "specifierRange": [
+            [
+              3,
+              26
+            ],
+            [
+              3,
+              43
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              53
+            ]
+          ],
+          "specifier": "./_comparator_max.ts",
+          "specifierRange": [
+            [
+              4,
+              30
+            ],
+            [
+              4,
+              52
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              48
+            ]
+          ],
+          "specifier": "./greater_than.ts",
+          "specifierRange": [
+            [
+              5,
+              28
+            ],
+            [
+              5,
+              47
+            ]
+          ]
+        }
+      ]
+    },
+    "/parse_range.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              37
+            ]
+          ],
+          "specifier": "./constants.ts",
+          "specifierRange": [
+            [
+              1,
+              20
+            ],
+            [
+              1,
+              36
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "importType",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              52
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              2,
+              39
+            ],
+            [
+              2,
+              51
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              62
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              3,
+              47
+            ],
+            [
+              3,
+              61
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              57
+            ]
+          ],
+          "specifier": "./_parse_comparator.ts",
+          "specifierRange": [
+            [
+              4,
+              32
+            ],
+            [
+              4,
+              56
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              59
+            ]
+          ],
+          "specifier": "./_shared.ts",
+          "specifierRange": [
+            [
+              5,
+              44
+            ],
+            [
+              5,
+              58
+            ]
+          ]
+        }
+      ]
+    },
+    "/can_parse.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              35
+            ]
+          ],
+          "specifier": "./parse.ts",
+          "specifierRange": [
+            [
+              1,
+              22
+            ],
+            [
+              1,
+              34
+            ]
+          ]
+        }
+      ]
+    },
+    "/format_range.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              40
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              27
+            ],
+            [
+              1,
+              39
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              59
+            ]
+          ],
+          "specifier": "./_comparator_format.ts",
+          "specifierRange": [
+            [
+              2,
+              33
+            ],
+            [
+              2,
+              58
+            ]
+          ]
+        }
+      ]
+    },
+    "/max_satisfying.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "importType",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              48
+            ]
+          ],
+          "specifier": "./types.ts",
+          "specifierRange": [
+            [
+              1,
+              35
+            ],
+            [
+              1,
+              47
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              44
+            ]
+          ],
+          "specifier": "./test_range.ts",
+          "specifierRange": [
+            [
+              2,
+              26
+            ],
+            [
+              2,
+              43
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              48
+            ]
+          ],
+          "specifier": "./greater_than.ts",
+          "specifierRange": [
+            [
+              3,
+              28
+            ],
+            [
+              3,
+              47
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exports": {
+    ".": "./mod.ts",
+    "./can_parse": "./can_parse.ts",
+    "./compare": "./compare.ts",
+    "./constants": "./constants.ts",
+    "./difference": "./difference.ts",
+    "./equals": "./equals.ts",
+    "./format": "./format.ts",
+    "./format_range": "./format_range.ts",
+    "./greater_or_equal": "./greater_or_equal.ts",
+    "./greater_than": "./greater_than.ts",
+    "./gtr": "./gtr.ts",
+    "./increment": "./increment.ts",
+    "./is_range": "./is_range.ts",
+    "./is_semver": "./is_semver.ts",
+    "./less_or_equal": "./less_or_equal.ts",
+    "./less_than": "./less_than.ts",
+    "./ltr": "./ltr.ts",
+    "./max_satisfying": "./max_satisfying.ts",
+    "./min_satisfying": "./min_satisfying.ts",
+    "./not_equals": "./not_equals.ts",
+    "./parse": "./parse.ts",
+    "./parse_range": "./parse_range.ts",
+    "./range_intersects": "./range_intersects.ts",
+    "./range_max": "./range_max.ts",
+    "./range_min": "./range_min.ts",
+    "./reverse_sort": "./reverse_sort.ts",
+    "./test_range": "./test_range.ts",
+    "./try_parse": "./try_parse.ts",
+    "./try_parse_range": "./try_parse_range.ts",
+    "./types": "./types.ts"
+  }
+}

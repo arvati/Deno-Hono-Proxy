@@ -1,0 +1,17 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { parse } from "./parse.ts";
+/**
+ * Returns the parsed version, or undefined if it's not valid.
+ * @param version The version string to parse
+ * @returns A valid SemVer or `undefined`
+ */ export function tryParse(version) {
+  if (version === undefined) {
+    return undefined;
+  }
+  try {
+    return parse(version);
+  } catch  {
+    return undefined;
+  }
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvdHJ5X3BhcnNlLnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIENvcHlyaWdodCAyMDE4LTIwMjQgdGhlIERlbm8gYXV0aG9ycy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4gTUlUIGxpY2Vuc2UuXG5pbXBvcnQgeyBTZW1WZXIgfSBmcm9tIFwiLi90eXBlcy50c1wiO1xuaW1wb3J0IHsgcGFyc2UgfSBmcm9tIFwiLi9wYXJzZS50c1wiO1xuXG4vKipcbiAqIFJldHVybnMgdGhlIHBhcnNlZCB2ZXJzaW9uLCBvciB1bmRlZmluZWQgaWYgaXQncyBub3QgdmFsaWQuXG4gKiBAcGFyYW0gdmVyc2lvbiBUaGUgdmVyc2lvbiBzdHJpbmcgdG8gcGFyc2VcbiAqIEByZXR1cm5zIEEgdmFsaWQgU2VtVmVyIG9yIGB1bmRlZmluZWRgXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiB0cnlQYXJzZSh2ZXJzaW9uPzogc3RyaW5nKTogU2VtVmVyIHwgdW5kZWZpbmVkIHtcbiAgaWYgKHZlcnNpb24gPT09IHVuZGVmaW5lZCkge1xuICAgIHJldHVybiB1bmRlZmluZWQ7XG4gIH1cbiAgdHJ5IHtcbiAgICByZXR1cm4gcGFyc2UodmVyc2lvbik7XG4gIH0gY2F0Y2gge1xuICAgIHJldHVybiB1bmRlZmluZWQ7XG4gIH1cbn1cbiJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSwwRUFBMEU7QUFFMUUsU0FBUyxLQUFLLFFBQVEsYUFBYTtBQUVuQzs7OztDQUlDLEdBQ0QsT0FBTyxTQUFTLFNBQVMsT0FBZ0I7RUFDdkMsSUFBSSxZQUFZLFdBQVc7SUFDekIsT0FBTztFQUNUO0VBQ0EsSUFBSTtJQUNGLE9BQU8sTUFBTTtFQUNmLEVBQUUsT0FBTTtJQUNOLE9BQU87RUFDVDtBQUNGIn0=

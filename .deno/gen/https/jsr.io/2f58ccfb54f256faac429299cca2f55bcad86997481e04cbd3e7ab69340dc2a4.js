@@ -1,0 +1,12 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { lessThan } from "./less_than.ts";
+import { rangeMin } from "./range_min.ts";
+/**
+ *  Less than range comparison
+ * @deprecated (will be removed after 0.217.0) See
+ * {@link https://github.com/denoland/deno_std/issues/4273 | deno_std#4273}
+ * for details.
+ */ export function ltr(version, range) {
+  return lessThan(version, rangeMin(range));
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvbHRyLnRzIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIENvcHlyaWdodCAyMDE4LTIwMjQgdGhlIERlbm8gYXV0aG9ycy4gQWxsIHJpZ2h0cyByZXNlcnZlZC4gTUlUIGxpY2Vuc2UuXG5pbXBvcnQgdHlwZSB7IFJhbmdlLCBTZW1WZXIgfSBmcm9tIFwiLi90eXBlcy50c1wiO1xuaW1wb3J0IHsgbGVzc1RoYW4gfSBmcm9tIFwiLi9sZXNzX3RoYW4udHNcIjtcbmltcG9ydCB7IHJhbmdlTWluIH0gZnJvbSBcIi4vcmFuZ2VfbWluLnRzXCI7XG5cbi8qKlxuICogIExlc3MgdGhhbiByYW5nZSBjb21wYXJpc29uXG4gKiBAZGVwcmVjYXRlZCAod2lsbCBiZSByZW1vdmVkIGFmdGVyIDAuMjE3LjApIFNlZVxuICoge0BsaW5rIGh0dHBzOi8vZ2l0aHViLmNvbS9kZW5vbGFuZC9kZW5vX3N0ZC9pc3N1ZXMvNDI3MyB8IGRlbm9fc3RkIzQyNzN9XG4gKiBmb3IgZGV0YWlscy5cbiAqL1xuZXhwb3J0IGZ1bmN0aW9uIGx0cihcbiAgdmVyc2lvbjogU2VtVmVyLFxuICByYW5nZTogUmFuZ2UsXG4pOiBib29sZWFuIHtcbiAgcmV0dXJuIGxlc3NUaGFuKHZlcnNpb24sIHJhbmdlTWluKHJhbmdlKSk7XG59XG4iXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUEsMEVBQTBFO0FBRTFFLFNBQVMsUUFBUSxRQUFRLGlCQUFpQjtBQUMxQyxTQUFTLFFBQVEsUUFBUSxpQkFBaUI7QUFFMUM7Ozs7O0NBS0MsR0FDRCxPQUFPLFNBQVMsSUFDZCxPQUFlLEVBQ2YsS0FBWTtFQUVaLE9BQU8sU0FBUyxTQUFTLFNBQVM7QUFDcEMifQ==

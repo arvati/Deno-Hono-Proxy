@@ -1,0 +1,43 @@
+export class JwtAlgorithmNotImplemented extends Error {
+  constructor(alg){
+    super(`${alg} is not an implemented algorithm`);
+    this.name = 'JwtAlgorithmNotImplemented';
+  }
+}
+export class JwtTokenInvalid extends Error {
+  constructor(token){
+    super(`invalid JWT token: ${token}`);
+    this.name = 'JwtTokenInvalid';
+  }
+}
+export class JwtTokenNotBefore extends Error {
+  constructor(token){
+    super(`token (${token}) is being used before it's valid`);
+    this.name = 'JwtTokenNotBefore';
+  }
+}
+export class JwtTokenExpired extends Error {
+  constructor(token){
+    super(`token (${token}) expired`);
+    this.name = 'JwtTokenExpired';
+  }
+}
+export class JwtTokenIssuedAt extends Error {
+  constructor(currentTimestamp, iat){
+    super(`Incorrect "iat" claim must be a older than "${currentTimestamp}" (iat: "${iat}")`);
+    this.name = 'JwtTokenIssuedAt';
+  }
+}
+export class JwtTokenSignatureMismatched extends Error {
+  constructor(token){
+    super(`token(${token}) signature mismatched`);
+    this.name = 'JwtTokenSignatureMismatched';
+  }
+}
+export var AlgorithmTypes;
+(function(AlgorithmTypes) {
+  AlgorithmTypes["HS256"] = "HS256";
+  AlgorithmTypes["HS384"] = "HS384";
+  AlgorithmTypes["HS512"] = "HS512";
+})(AlgorithmTypes || (AlgorithmTypes = {}));
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4xLjYvdXRpbHMvand0L3R5cGVzLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImV4cG9ydCBjbGFzcyBKd3RBbGdvcml0aG1Ob3RJbXBsZW1lbnRlZCBleHRlbmRzIEVycm9yIHtcbiAgY29uc3RydWN0b3IoYWxnOiBzdHJpbmcpIHtcbiAgICBzdXBlcihgJHthbGd9IGlzIG5vdCBhbiBpbXBsZW1lbnRlZCBhbGdvcml0aG1gKVxuICAgIHRoaXMubmFtZSA9ICdKd3RBbGdvcml0aG1Ob3RJbXBsZW1lbnRlZCdcbiAgfVxufVxuXG5leHBvcnQgY2xhc3MgSnd0VG9rZW5JbnZhbGlkIGV4dGVuZHMgRXJyb3Ige1xuICBjb25zdHJ1Y3Rvcih0b2tlbjogc3RyaW5nKSB7XG4gICAgc3VwZXIoYGludmFsaWQgSldUIHRva2VuOiAke3Rva2VufWApXG4gICAgdGhpcy5uYW1lID0gJ0p3dFRva2VuSW52YWxpZCdcbiAgfVxufVxuXG5leHBvcnQgY2xhc3MgSnd0VG9rZW5Ob3RCZWZvcmUgZXh0ZW5kcyBFcnJvciB7XG4gIGNvbnN0cnVjdG9yKHRva2VuOiBzdHJpbmcpIHtcbiAgICBzdXBlcihgdG9rZW4gKCR7dG9rZW59KSBpcyBiZWluZyB1c2VkIGJlZm9yZSBpdCdzIHZhbGlkYClcbiAgICB0aGlzLm5hbWUgPSAnSnd0VG9rZW5Ob3RCZWZvcmUnXG4gIH1cbn1cblxuZXhwb3J0IGNsYXNzIEp3dFRva2VuRXhwaXJlZCBleHRlbmRzIEVycm9yIHtcbiAgY29uc3RydWN0b3IodG9rZW46IHN0cmluZykge1xuICAgIHN1cGVyKGB0b2tlbiAoJHt0b2tlbn0pIGV4cGlyZWRgKVxuICAgIHRoaXMubmFtZSA9ICdKd3RUb2tlbkV4cGlyZWQnXG4gIH1cbn1cblxuZXhwb3J0IGNsYXNzIEp3dFRva2VuSXNzdWVkQXQgZXh0ZW5kcyBFcnJvciB7XG4gIGNvbnN0cnVjdG9yKGN1cnJlbnRUaW1lc3RhbXA6IG51bWJlciwgaWF0OiBudW1iZXIpIHtcbiAgICBzdXBlcihgSW5jb3JyZWN0IFwiaWF0XCIgY2xhaW0gbXVzdCBiZSBhIG9sZGVyIHRoYW4gXCIke2N1cnJlbnRUaW1lc3RhbXB9XCIgKGlhdDogXCIke2lhdH1cIilgKVxuICAgIHRoaXMubmFtZSA9ICdKd3RUb2tlbklzc3VlZEF0J1xuICB9XG59XG5cbmV4cG9ydCBjbGFzcyBKd3RUb2tlblNpZ25hdHVyZU1pc21hdGNoZWQgZXh0ZW5kcyBFcnJvciB7XG4gIGNvbnN0cnVjdG9yKHRva2VuOiBzdHJpbmcpIHtcbiAgICBzdXBlcihgdG9rZW4oJHt0b2tlbn0pIHNpZ25hdHVyZSBtaXNtYXRjaGVkYClcbiAgICB0aGlzLm5hbWUgPSAnSnd0VG9rZW5TaWduYXR1cmVNaXNtYXRjaGVkJ1xuICB9XG59XG5cbmV4cG9ydCBlbnVtIEFsZ29yaXRobVR5cGVzIHtcbiAgSFMyNTYgPSAnSFMyNTYnLFxuICBIUzM4NCA9ICdIUzM4NCcsXG4gIEhTNTEyID0gJ0hTNTEyJyxcbn1cbiJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSxPQUFPLE1BQU0sbUNBQW1DO0VBQzlDLFlBQVksR0FBVyxDQUFFO0lBQ3ZCLEtBQUssQ0FBQyxDQUFDLEVBQUUsSUFBSSxnQ0FBZ0MsQ0FBQztJQUM5QyxJQUFJLENBQUMsSUFBSSxHQUFHO0VBQ2Q7QUFDRjtBQUVBLE9BQU8sTUFBTSx3QkFBd0I7RUFDbkMsWUFBWSxLQUFhLENBQUU7SUFDekIsS0FBSyxDQUFDLENBQUMsbUJBQW1CLEVBQUUsTUFBTSxDQUFDO0lBQ25DLElBQUksQ0FBQyxJQUFJLEdBQUc7RUFDZDtBQUNGO0FBRUEsT0FBTyxNQUFNLDBCQUEwQjtFQUNyQyxZQUFZLEtBQWEsQ0FBRTtJQUN6QixLQUFLLENBQUMsQ0FBQyxPQUFPLEVBQUUsTUFBTSxpQ0FBaUMsQ0FBQztJQUN4RCxJQUFJLENBQUMsSUFBSSxHQUFHO0VBQ2Q7QUFDRjtBQUVBLE9BQU8sTUFBTSx3QkFBd0I7RUFDbkMsWUFBWSxLQUFhLENBQUU7SUFDekIsS0FBSyxDQUFDLENBQUMsT0FBTyxFQUFFLE1BQU0sU0FBUyxDQUFDO0lBQ2hDLElBQUksQ0FBQyxJQUFJLEdBQUc7RUFDZDtBQUNGO0FBRUEsT0FBTyxNQUFNLHlCQUF5QjtFQUNwQyxZQUFZLGdCQUF3QixFQUFFLEdBQVcsQ0FBRTtJQUNqRCxLQUFLLENBQUMsQ0FBQyw0Q0FBNEMsRUFBRSxpQkFBaUIsU0FBUyxFQUFFLElBQUksRUFBRSxDQUFDO0lBQ3hGLElBQUksQ0FBQyxJQUFJLEdBQUc7RUFDZDtBQUNGO0FBRUEsT0FBTyxNQUFNLG9DQUFvQztFQUMvQyxZQUFZLEtBQWEsQ0FBRTtJQUN6QixLQUFLLENBQUMsQ0FBQyxNQUFNLEVBQUUsTUFBTSxzQkFBc0IsQ0FBQztJQUM1QyxJQUFJLENBQUMsSUFBSSxHQUFHO0VBQ2Q7QUFDRjs7VUFFWTs7OztHQUFBLG1CQUFBIn0=

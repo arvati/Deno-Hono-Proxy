@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "date": "Sat, 27 Jul 2024 17:31:06 GMT",
+    "strict-transport-security": "max-age=31536000",
+    "etag": "W/\"8a9d3d9a91507b62430de81850a7b4f3952e2caa82cf462b93cec4afc87a946d\"",
+    "source-age": "0",
+    "x-served-by": "cache-chi-kigq8000124-CHI",
+    "x-timer": "S1722101466.022559,VS0,VE98",
+    "x-cache": "MISS",
+    "expires": "Sat, 27 Jul 2024 17:36:06 GMT",
+    "content-type": "text/plain; charset=utf-8",
+    "x-xss-protection": "1; mode=block",
+    "vary": "Authorization,Accept-Encoding,Origin",
+    "x-github-request-id": "1153:15E182:23ED68:289934:66A52ED7",
+    "accept-ranges": "bytes",
+    "x-cache-hits": "0",
+    "x-frame-options": "deny",
+    "access-control-allow-origin": "*",
+    "via": "1.1 varnish",
+    "cache-control": "max-age=300",
+    "cross-origin-resource-policy": "cross-origin",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+    "x-fastly-request-id": "7b553ac3f21437c52b105a64571b73fe9da187d3",
+    "x-content-type-options": "nosniff"
+  },
+  "url": "https://raw.githubusercontent.com/NMathar/deno-express/master/src/Request.ts",
+  "now": {
+    "secs_since_epoch": 1722101466,
+    "nanos_since_epoch": 125994418
+  }
+}

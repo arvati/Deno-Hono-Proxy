@@ -1,0 +1,21 @@
+import { colors } from "./deps.ts";
+let supported = true;
+if ((await Deno.permissions.query({
+  name: "env"
+})).state === "granted") {
+  supported = supported && (!!Deno.env.get("CI") || Deno.env.get("TERM") === "xterm-256color");
+}
+const main = {
+  info: colors.blue("ℹ"),
+  success: colors.green("✔"),
+  warning: colors.yellow("⚠"),
+  error: colors.red("✖")
+};
+const fallbacks = {
+  info: colors.blue("i"),
+  success: colors.green("√"),
+  warning: colors.yellow("‼"),
+  error: colors.red("×")
+};
+export const symbols = supported ? main : fallbacks;
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BkZW5vL2RlcGxveWN0bC8xLjEyLjAvdmVuZG9yL3dhaXQtZGVwcmVjYXRlZC13YXJuaW5ncy1wci1oZWFkL2xvZ19zeW1ib2xzLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7IGNvbG9ycyB9IGZyb20gXCIuL2RlcHMudHNcIjtcblxubGV0IHN1cHBvcnRlZCA9IHRydWU7XG5cbmlmICgoYXdhaXQgRGVuby5wZXJtaXNzaW9ucy5xdWVyeSh7IG5hbWU6IFwiZW52XCIgfSkpLnN0YXRlID09PSBcImdyYW50ZWRcIikge1xuICBzdXBwb3J0ZWQgPSBzdXBwb3J0ZWQgJiZcbiAgICAoISFEZW5vLmVudi5nZXQoXCJDSVwiKSB8fCBEZW5vLmVudi5nZXQoXCJURVJNXCIpID09PSBcInh0ZXJtLTI1NmNvbG9yXCIpO1xufVxuXG5jb25zdCBtYWluID0ge1xuICBpbmZvOiBjb2xvcnMuYmx1ZShcIuKEuVwiKSxcbiAgc3VjY2VzczogY29sb3JzLmdyZWVuKFwi4pyUXCIpLFxuICB3YXJuaW5nOiBjb2xvcnMueWVsbG93KFwi4pqgXCIpLFxuICBlcnJvcjogY29sb3JzLnJlZChcIuKcllwiKSxcbn07XG5cbmNvbnN0IGZhbGxiYWNrcyA9IHtcbiAgaW5mbzogY29sb3JzLmJsdWUoXCJpXCIpLFxuICBzdWNjZXNzOiBjb2xvcnMuZ3JlZW4oXCLiiJpcIiksXG4gIHdhcm5pbmc6IGNvbG9ycy55ZWxsb3coXCLigLxcIiksXG4gIGVycm9yOiBjb2xvcnMucmVkKFwiw5dcIiksXG59O1xuXG5leHBvcnQgY29uc3Qgc3ltYm9scyA9IHN1cHBvcnRlZCA/IG1haW4gOiBmYWxsYmFja3M7XG4iXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUEsU0FBUyxNQUFNLFFBQVEsWUFBWTtBQUVuQyxJQUFJLFlBQVk7QUFFaEIsSUFBSSxDQUFDLE1BQU0sS0FBSyxXQUFXLENBQUMsS0FBSyxDQUFDO0VBQUUsTUFBTTtBQUFNLEVBQUUsRUFBRSxLQUFLLEtBQUssV0FBVztFQUN2RSxZQUFZLGFBQ1YsQ0FBQyxDQUFDLENBQUMsS0FBSyxHQUFHLENBQUMsR0FBRyxDQUFDLFNBQVMsS0FBSyxHQUFHLENBQUMsR0FBRyxDQUFDLFlBQVksZ0JBQWdCO0FBQ3RFO0FBRUEsTUFBTSxPQUFPO0VBQ1gsTUFBTSxPQUFPLElBQUksQ0FBQztFQUNsQixTQUFTLE9BQU8sS0FBSyxDQUFDO0VBQ3RCLFNBQVMsT0FBTyxNQUFNLENBQUM7RUFDdkIsT0FBTyxPQUFPLEdBQUcsQ0FBQztBQUNwQjtBQUVBLE1BQU0sWUFBWTtFQUNoQixNQUFNLE9BQU8sSUFBSSxDQUFDO0VBQ2xCLFNBQVMsT0FBTyxLQUFLLENBQUM7RUFDdEIsU0FBUyxPQUFPLE1BQU0sQ0FBQztFQUN2QixPQUFPLE9BQU8sR0FBRyxDQUFDO0FBQ3BCO0FBRUEsT0FBTyxNQUFNLFVBQVUsWUFBWSxPQUFPLFVBQVUifQ==

@@ -1,0 +1,31 @@
+{
+  "headers": {
+    "etag": "W/\"08a57a196e5946cf797009b185b0147a2eeedfeac43f084a7adb7239f99ef691\"",
+    "accept-ranges": "bytes",
+    "x-served-by": "cache-chi-kigq8000124-CHI",
+    "x-cache": "MISS",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+    "cache-control": "max-age=300",
+    "strict-transport-security": "max-age=31536000",
+    "content-type": "text/plain; charset=utf-8",
+    "x-cache-hits": "0",
+    "x-frame-options": "deny",
+    "cross-origin-resource-policy": "cross-origin",
+    "vary": "Authorization,Accept-Encoding,Origin",
+    "x-github-request-id": "19F8:3C455:25502C:2A0089:66A52EDA",
+    "source-age": "0",
+    "x-timer": "S1722101466.154679,VS0,VE83",
+    "access-control-allow-origin": "*",
+    "expires": "Sat, 27 Jul 2024 17:36:06 GMT",
+    "date": "Sat, 27 Jul 2024 17:31:06 GMT",
+    "x-xss-protection": "1; mode=block",
+    "via": "1.1 varnish",
+    "x-fastly-request-id": "3ba75d2de01809ba8fd1c48076e6d512dc5bc18f",
+    "x-content-type-options": "nosniff"
+  },
+  "url": "https://raw.githubusercontent.com/NMathar/deno-express/master/types/interfaces/PathHandler.ts",
+  "now": {
+    "secs_since_epoch": 1722101466,
+    "nanos_since_epoch": 243691877
+  }
+}

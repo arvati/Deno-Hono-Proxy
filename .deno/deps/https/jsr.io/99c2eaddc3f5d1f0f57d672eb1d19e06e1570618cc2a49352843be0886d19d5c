@@ -1,0 +1,87 @@
+{
+  "manifest": {
+    "/deno.json": {
+      "size": 76,
+      "checksum": "sha256-9c7f44a128c6cba319314603a519a90a66db927720776a53ac711a5fee09e7ae"
+    },
+    "/mod.ts": {
+      "size": 22836,
+      "checksum": "sha256-ddc5426d6ba87caecec1a544e216edfff1f0040cf27e5f6bcf837b1175670caa"
+    }
+  },
+  "moduleGraph1": {
+    "/mod.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            },
+            {
+              "text": "*\n * Command line arguments parser based on\n * {@link https://github.com/minimistjs/minimist | minimist}.\n *\n * This module is browser compatible.\n *\n * @example\n * ```ts\n * import { parse } from \"@std/flags\";\n *\n * console.dir(parse(Deno.args));\n * ```\n *\n * @deprecated (will be removed in 1.0.0) Import from\n * {@link https://deno.land/std/cli/parse_args.ts} instead.\n *\n * @module\n ",
+              "range": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  20,
+                  3
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              21,
+              0
+            ],
+            [
+              21,
+              71
+            ]
+          ],
+          "specifier": "jsr:/@std/assert@^0.217.0/assert_exists",
+          "specifierRange": [
+            [
+              21,
+              29
+            ],
+            [
+              21,
+              70
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "exports": {
+    ".": "./mod.ts"
+  }
+}

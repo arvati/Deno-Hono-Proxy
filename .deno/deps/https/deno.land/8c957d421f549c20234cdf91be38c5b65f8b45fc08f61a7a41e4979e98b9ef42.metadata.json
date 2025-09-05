@@ -1,0 +1,23 @@
+{
+  "headers": {
+    "cross-origin-embedder-policy": "same-origin",
+    "cross-origin-opener-policy": "same-origin",
+    "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "x-frame-options": "DENY",
+    "cross-origin-resource-policy": "same-origin",
+    "access-control-allow-origin": "*",
+    "x-deno-warning": "Implicitly using latest version (v0.4.1) for https://deno.land/x/bcrypt/mod.ts",
+    "date": "Sun, 28 Jul 2024 23:46:31 GMT",
+    "x-content-type-options": "nosniff",
+    "vary": "accept",
+    "via": "http/2 edgeproxy-h",
+    "location": "/x/bcrypt@v0.4.1/mod.ts",
+    "server": "deno/gcp-us-south1"
+  },
+  "url": "https://deno.land/x/bcrypt/mod.ts",
+  "now": {
+    "secs_since_epoch": 1722210391,
+    "nanos_since_epoch": 321710533
+  }
+}

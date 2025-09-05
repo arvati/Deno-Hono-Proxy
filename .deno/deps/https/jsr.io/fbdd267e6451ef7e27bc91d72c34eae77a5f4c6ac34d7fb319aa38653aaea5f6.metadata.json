@@ -1,0 +1,35 @@
+{
+  "headers": {
+    "last-modified": "Thu, 22 Feb 2024 05:47:42 GMT",
+    "etag": "\"f785676d529c07ea2cf05991996ec609\"",
+    "content-security-policy": "default-src 'none'; script-src 'none'; style-src 'none'; img-src 'none'; font-src 'none'; connect-src 'none'; frame-src 'none'; object-src 'none'; frame-ancestors 'none'; sandbox; form-action 'none';",
+    "content-length": "1060",
+    "expires": "Sun, 27 Jul 2025 18:23:55 GMT",
+    "accept-ranges": "bytes",
+    "x-goog-storage-class": "STANDARD",
+    "x-jsr-cache-status": "miss",
+    "x-guploader-uploadid": "AHxI1nMttbJyS9POs7Rgc_F96W1-Z8wp7YbNcKH5lgjPGshq2MAVmoJaxGGuvCK43mKojYMECrU",
+    "x-robots-tag": "noindex",
+    "x-goog-stored-content-length": "1060",
+    "date": "Sat, 27 Jul 2024 18:23:55 GMT",
+    "cache-control": "public, max-age=31536000, immutable",
+    "server": "UploadServer",
+    "access-control-allow-origin": "*",
+    "x-goog-stored-content-encoding": "identity",
+    "x-jsr-cache-id": "CBF-8172d91d",
+    "content-type": "text/typescript",
+    "access-control-expose-headers": "*",
+    "x-goog-generation": "1708580862582144",
+    "x-goog-hash": "crc32c=0KMqQQ==,md5=94VnbVKcB+os8FmRmW7GCQ==",
+    "x-goog-metageneration": "1",
+    "cross-origin-resource-policy": "cross-origin",
+    "x-content-type-options": "nosniff",
+    "via": "1.1 google",
+    "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+  },
+  "url": "https://jsr.io/@std/path/0.217.0/windows/from_file_url.ts",
+  "now": {
+    "secs_since_epoch": 1722104635,
+    "nanos_since_epoch": 687816274
+  }
+}

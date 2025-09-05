@@ -1,0 +1,475 @@
+{
+  "manifest": {
+    "/_util_test.ts": {
+      "size": 1888,
+      "checksum": "sha256-5d93978ee7a14f8db5c81904338b7ac744ece53aed177e34dd9fb04559bff69e"
+    },
+    "/tee.ts": {
+      "size": 2208,
+      "checksum": "sha256-4c503cebf5516adf2e6a4a567e7c78a7d2d37ac68cb343741e6667cd6a33daf2"
+    },
+    "/abortable.ts": {
+      "size": 3860,
+      "checksum": "sha256-e7bc75363a5156fcf3354a82a580011d2faf8d7058f397288c7b4401c93a3bc6"
+    },
+    "/retry_test.ts": {
+      "size": 3342,
+      "checksum": "sha256-ee82aeb5c8dbb0cdd39c3796dcdaa4258b71b5d6c43e5cb34056feec2c554d85"
+    },
+    "/deadline_test.ts": {
+      "size": 2553,
+      "checksum": "sha256-c9d0425a7fafef4f373ed52824c59d5232cd2961c8f87d2bc9d9d4f3d2675a11"
+    },
+    "/abortable_test.ts": {
+      "size": 3019,
+      "checksum": "sha256-4b53c0e43d467f9355315c0825eb6dc0b203020cb9dd9a75011e74ac1b40de1c"
+    },
+    "/pool.ts": {
+      "size": 3705,
+      "checksum": "sha256-acae7f4782d518d855f40003ae7bd525a2a0c998a1c16a360d92fadf7ef97812"
+    },
+    "/debounce.ts": {
+      "size": 2146,
+      "checksum": "sha256-6633a08480a74e1fe7ee0302435106e525d9c7e95723a4621976019bb56e3080"
+    },
+    "/tee_test.ts": {
+      "size": 1629,
+      "checksum": "sha256-38446bf698d8a545e92c054cb3a0488044f9781c3d1308a109413bee9f61607b"
+    },
+    "/mod.ts": {
+      "size": 434,
+      "checksum": "sha256-02ba6a7d065481b6318d0783ad7243426e4f1bc4cdee0d1b6460bf73e9eab3e3"
+    },
+    "/mux_async_iterator_test.ts": {
+      "size": 1505,
+      "checksum": "sha256-0d374b64596736c0f977d7f459b826efdd5e917644f68fbf7ef84a2a44734f16"
+    },
+    "/debounce_test.ts": {
+      "size": 2298,
+      "checksum": "sha256-0f9aa3a63a7c07570ba98a75bfcf49f2edea9ca7f1b8bccce1fee7da5e18c70a"
+    },
+    "/mux_async_iterator.ts": {
+      "size": 2533,
+      "checksum": "sha256-61fceacd290678cb05dc7af2a883bf1eec9d91e4162e51438989c2ce8ff7f437"
+    },
+    "/pool_test.ts": {
+      "size": 2619,
+      "checksum": "sha256-b8620601f0b662d82ab208b5406970f486ec7577c6a89f55fe4c9fae19ff90a6"
+    },
+    "/delay.ts": {
+      "size": 1689,
+      "checksum": "sha256-1492f2f9e2b03862e5f4b3aab78160c75b1e0023404d200d7151ae837d218723"
+    },
+    "/_util.ts": {
+      "size": 360,
+      "checksum": "sha256-64f8d0da48f908c651736317a36e97890ea9ea22a5e281c8acf9ee6cafbb6de9"
+    },
+    "/deno.json": {
+      "size": 363,
+      "checksum": "sha256-00c1f5a9301e8deba9ae71d57085004ddf5acb277848640ce8a9aa57ede0abb0"
+    },
+    "/delay_test.ts": {
+      "size": 3499,
+      "checksum": "sha256-6abdbdf05bf78d798ab780fa41cb0ab9d9f912265dce1163386dc2c410ffb821"
+    },
+    "/deadline.ts": {
+      "size": 1748,
+      "checksum": "sha256-d35dd3a3416e9af5f253bd66153e315de5cfe4ec83b17cdd7626a927a40c2b1e"
+    },
+    "/retry.ts": {
+      "size": 4102,
+      "checksum": "sha256-3e19e82de98dea6cd3b22b848aa52ae2e08410000ec4ed7694807ad28ad28b4b"
+    }
+  },
+  "moduleGraph1": {
+    "/retry.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              58
+            ]
+          ],
+          "specifier": "jsr:/@std/assert@^0.217.0/assert",
+          "specifierRange": [
+            [
+              3,
+              23
+            ],
+            [
+              3,
+              57
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "import",
+          "range": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              58
+            ]
+          ],
+          "specifier": "./_util.ts",
+          "specifierRange": [
+            [
+              4,
+              45
+            ],
+            [
+              4,
+              57
+            ]
+          ]
+        }
+      ]
+    },
+    "/delay.ts": {},
+    "/pool.ts": {},
+    "/mod.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "export",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": "*\n * Provide help with asynchronous tasks like delays, debouncing, deferring, or\n * pooling.\n *\n * @module\n ",
+              "range": [
+                [
+                  2,
+                  0
+                ],
+                [
+                  7,
+                  3
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              31
+            ]
+          ],
+          "specifier": "./abortable.ts",
+          "specifierRange": [
+            [
+              9,
+              14
+            ],
+            [
+              9,
+              30
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              30
+            ]
+          ],
+          "specifier": "./deadline.ts",
+          "specifierRange": [
+            [
+              10,
+              14
+            ],
+            [
+              10,
+              29
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              30
+            ]
+          ],
+          "specifier": "./debounce.ts",
+          "specifierRange": [
+            [
+              11,
+              14
+            ],
+            [
+              11,
+              29
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              27
+            ]
+          ],
+          "specifier": "./delay.ts",
+          "specifierRange": [
+            [
+              12,
+              14
+            ],
+            [
+              12,
+              26
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              40
+            ]
+          ],
+          "specifier": "./mux_async_iterator.ts",
+          "specifierRange": [
+            [
+              13,
+              14
+            ],
+            [
+              13,
+              39
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              14,
+              0
+            ],
+            [
+              14,
+              26
+            ]
+          ],
+          "specifier": "./pool.ts",
+          "specifierRange": [
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              25
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              15,
+              0
+            ],
+            [
+              15,
+              25
+            ]
+          ],
+          "specifier": "./tee.ts",
+          "specifierRange": [
+            [
+              15,
+              14
+            ],
+            [
+              15,
+              24
+            ]
+          ]
+        },
+        {
+          "type": "static",
+          "kind": "export",
+          "range": [
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              27
+            ]
+          ],
+          "specifier": "./retry.ts",
+          "specifierRange": [
+            [
+              16,
+              14
+            ],
+            [
+              16,
+              26
+            ]
+          ]
+        }
+      ]
+    },
+    "/abortable.ts": {},
+    "/mux_async_iterator.ts": {},
+    "/debounce.ts": {},
+    "/deadline.ts": {
+      "dependencies": [
+        {
+          "type": "static",
+          "kind": "import",
+          "leadingComments": [
+            {
+              "text": " Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.",
+              "range": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  74
+                ]
+              ]
+            },
+            {
+              "text": " This module is browser compatible.",
+              "range": [
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  37
+                ]
+              ]
+            }
+          ],
+          "range": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              35
+            ]
+          ],
+          "specifier": "./delay.ts",
+          "specifierRange": [
+            [
+              3,
+              22
+            ],
+            [
+              3,
+              34
+            ]
+          ]
+        }
+      ]
+    },
+    "/_util.ts": {},
+    "/tee.ts": {}
+  },
+  "exports": {
+    ".": "./mod.ts",
+    "./abortable": "./abortable.ts",
+    "./deadline": "./deadline.ts",
+    "./debounce": "./debounce.ts",
+    "./delay": "./delay.ts",
+    "./mux_async_iterator": "./mux_async_iterator.ts",
+    "./pool": "./pool.ts",
+    "./retry": "./retry.ts",
+    "./tee": "./tee.ts"
+  }
+}

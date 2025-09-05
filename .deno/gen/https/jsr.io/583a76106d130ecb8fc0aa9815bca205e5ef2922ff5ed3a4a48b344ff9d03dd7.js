@@ -1,0 +1,15 @@
+// Copyright 2018-2024 the Deno authors. All rights reserved. MIT license.
+import { isComparator } from "./_is_comparator.ts";
+/**
+ * Does a deep check on the object to determine if its a valid range.
+ *
+ * Objects with extra fields are still considered valid if they have at
+ * least the correct fields.
+ *
+ * Adds a type assertion if true.
+ * @param value The value to check if its a valid Range
+ * @returns True if its a valid Range otherwise false.
+ */ export function isRange(value) {
+  return Array.isArray(value) && value.every((r)=>Array.isArray(r) && r.every((c)=>isComparator(c)));
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vanNyLmlvL0BzdGQvc2VtdmVyLzAuMjE3LjAvaXNfcmFuZ2UudHMiXSwic291cmNlc0NvbnRlbnQiOlsiLy8gQ29weXJpZ2h0IDIwMTgtMjAyNCB0aGUgRGVubyBhdXRob3JzLiBBbGwgcmlnaHRzIHJlc2VydmVkLiBNSVQgbGljZW5zZS5cbmltcG9ydCB0eXBlIHsgUmFuZ2UgfSBmcm9tIFwiLi90eXBlcy50c1wiO1xuaW1wb3J0IHsgaXNDb21wYXJhdG9yIH0gZnJvbSBcIi4vX2lzX2NvbXBhcmF0b3IudHNcIjtcblxuLyoqXG4gKiBEb2VzIGEgZGVlcCBjaGVjayBvbiB0aGUgb2JqZWN0IHRvIGRldGVybWluZSBpZiBpdHMgYSB2YWxpZCByYW5nZS5cbiAqXG4gKiBPYmplY3RzIHdpdGggZXh0cmEgZmllbGRzIGFyZSBzdGlsbCBjb25zaWRlcmVkIHZhbGlkIGlmIHRoZXkgaGF2ZSBhdFxuICogbGVhc3QgdGhlIGNvcnJlY3QgZmllbGRzLlxuICpcbiAqIEFkZHMgYSB0eXBlIGFzc2VydGlvbiBpZiB0cnVlLlxuICogQHBhcmFtIHZhbHVlIFRoZSB2YWx1ZSB0byBjaGVjayBpZiBpdHMgYSB2YWxpZCBSYW5nZVxuICogQHJldHVybnMgVHJ1ZSBpZiBpdHMgYSB2YWxpZCBSYW5nZSBvdGhlcndpc2UgZmFsc2UuXG4gKi9cbmV4cG9ydCBmdW5jdGlvbiBpc1JhbmdlKHZhbHVlOiB1bmtub3duKTogdmFsdWUgaXMgUmFuZ2Uge1xuICByZXR1cm4gQXJyYXkuaXNBcnJheSh2YWx1ZSkgJiZcbiAgICB2YWx1ZS5ldmVyeSgocikgPT4gQXJyYXkuaXNBcnJheShyKSAmJiByLmV2ZXJ5KChjKSA9PiBpc0NvbXBhcmF0b3IoYykpKTtcbn1cbiJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSwwRUFBMEU7QUFFMUUsU0FBUyxZQUFZLFFBQVEsc0JBQXNCO0FBRW5EOzs7Ozs7Ozs7Q0FTQyxHQUNELE9BQU8sU0FBUyxRQUFRLEtBQWM7RUFDcEMsT0FBTyxNQUFNLE9BQU8sQ0FBQyxVQUNuQixNQUFNLEtBQUssQ0FBQyxDQUFDLElBQU0sTUFBTSxPQUFPLENBQUMsTUFBTSxFQUFFLEtBQUssQ0FBQyxDQUFDLElBQU0sYUFBYTtBQUN2RSJ9

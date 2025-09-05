@@ -1,0 +1,7 @@
+import { sign, verify, decode } from './jwt.ts';
+export const Jwt = {
+  sign,
+  verify,
+  decode
+};
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImh0dHBzOi8vZGVuby5sYW5kL3gvaG9ub0B2NC4zLjExL3V0aWxzL2p3dC9pbmRleC50cyJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBzaWduLCB2ZXJpZnksIGRlY29kZSB9IGZyb20gJy4vand0LnRzJ1xuZXhwb3J0IGNvbnN0IEp3dCA9IHsgc2lnbiwgdmVyaWZ5LCBkZWNvZGUgfVxuIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLFNBQVMsSUFBSSxFQUFFLE1BQU0sRUFBRSxNQUFNLFFBQVEsV0FBVTtBQUMvQyxPQUFPLE1BQU0sTUFBTTtFQUFFO0VBQU07RUFBUTtBQUFPLEVBQUMifQ==

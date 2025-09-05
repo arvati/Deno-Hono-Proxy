@@ -1,0 +1,47 @@
+import { hash as hashPromise, hashSync, compare as comparePromise, compareSync, genSaltSync } from "bcrypt";
+const isRunningInDenoDeploy = globalThis.Worker === undefined;
+const hash = isRunningInDenoDeploy ? (plaintext, salt = undefined)=>new Promise((res)=>res(hashSync(plaintext, salt))) : hashPromise;
+const compare = isRunningInDenoDeploy ? (plaintext, hash)=>new Promise((res)=>res(compareSync(plaintext, hash))) : comparePromise;
+// https://coda.deno.dev/
+const kv_coda = await Deno.openKv("https://api.deno.com/databases/bbfca219-8f52-419c-8475-7e306f6053f9/connect");
+// https://vanaware.deno.dev/
+const kv_vanaware = await Deno.openKv("https://api.deno.com/databases/379f3ee6-7efa-4068-93b8-1398dfc6f29d/connect");
+// Arguments
+// 0 => username
+// 1 => senha
+// 2 => email
+// 3 => nome
+// usage: deno task kv "username" "password" "email" "nome"
+if (Deno.args[0]) {
+  const salt = await genSaltSync(8);
+  const hashedPassword = await hash(Deno.args[1], salt);
+  const usuario = {
+    username: Deno.args[0],
+    hash: hashedPassword,
+    email: Deno.args[2],
+    nome: Deno.args[3]
+  };
+  console.log("usuario", usuario);
+  console.log("kv_vanaware", await kv_vanaware.set([
+    "usuario",
+    usuario.username
+  ], usuario));
+  console.log("kv_coda", await kv_coda.set([
+    "usuario",
+    usuario.username
+  ], usuario));
+} else {
+  const tabelas = JSON.parse(await Deno.readTextFile('./tabelas.json'));
+  tabelas.forEach(async (tabela)=>{
+    console.log("tabela", tabela);
+    console.log("kv_vanaware", await kv_vanaware.set([
+      "tabela",
+      tabela.name
+    ], tabela));
+    console.log("kv_coda", await kv_coda.set([
+      "tabela",
+      tabela.name
+    ], tabela));
+  });
+}
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImZpbGU6Ly8vaG9tZS9ydW5uZXIvRGVuby1Ib25vLVByb3h5L2t2LnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7XG4gIGhhc2ggYXMgaGFzaFByb21pc2UsXG4gIGhhc2hTeW5jLFxuICBjb21wYXJlIGFzIGNvbXBhcmVQcm9taXNlLFxuICBjb21wYXJlU3luYyxcbiAgZ2VuU2FsdFN5bmMsXG59IGZyb20gXCJiY3J5cHRcIjtcblxuY29uc3QgaXNSdW5uaW5nSW5EZW5vRGVwbG95ID0gKGdsb2JhbFRoaXMgYXMgYW55KS5Xb3JrZXIgPT09IHVuZGVmaW5lZDtcblxuY29uc3QgaGFzaDogdHlwZW9mIGhhc2hQcm9taXNlID0gaXNSdW5uaW5nSW5EZW5vRGVwbG95ID8gKHBsYWludGV4dDogc3RyaW5nLCBzYWx0OiBzdHJpbmcgfCB1bmRlZmluZWQgPSB1bmRlZmluZWQpID0+IG5ldyBQcm9taXNlKChyZXMpID0+IHJlcyhoYXNoU3luYyhwbGFpbnRleHQsIHNhbHQpKSkgOiBoYXNoUHJvbWlzZTtcblxuY29uc3QgY29tcGFyZTogdHlwZW9mIGNvbXBhcmVQcm9taXNlID0gaXNSdW5uaW5nSW5EZW5vRGVwbG95ID8gKHBsYWludGV4dDogc3RyaW5nLCBoYXNoOiBzdHJpbmcpID0+IG5ldyBQcm9taXNlKChyZXMpID0+IHJlcyhjb21wYXJlU3luYyhwbGFpbnRleHQsIGhhc2gpKSkgOiBjb21wYXJlUHJvbWlzZTtcblxuLy8gaHR0cHM6Ly9jb2RhLmRlbm8uZGV2L1xuY29uc3Qga3ZfY29kYSA9IGF3YWl0IERlbm8ub3Blbkt2KFwiaHR0cHM6Ly9hcGkuZGVuby5jb20vZGF0YWJhc2VzL2JiZmNhMjE5LThmNTItNDE5Yy04NDc1LTdlMzA2ZjYwNTNmOS9jb25uZWN0XCIpO1xuXG4vLyBodHRwczovL3ZhbmF3YXJlLmRlbm8uZGV2L1xuY29uc3Qga3ZfdmFuYXdhcmUgPSBhd2FpdCBEZW5vLm9wZW5LdihcImh0dHBzOi8vYXBpLmRlbm8uY29tL2RhdGFiYXNlcy8zNzlmM2VlNi03ZWZhLTQwNjgtOTNiOC0xMzk4ZGZjNmYyOWQvY29ubmVjdFwiKTtcblxuLy8gQXJndW1lbnRzXG4vLyAwID0+IHVzZXJuYW1lXG4vLyAxID0+IHNlbmhhXG4vLyAyID0+IGVtYWlsXG4vLyAzID0+IG5vbWVcbi8vIHVzYWdlOiBkZW5vIHRhc2sga3YgXCJ1c2VybmFtZVwiIFwicGFzc3dvcmRcIiBcImVtYWlsXCIgXCJub21lXCJcbmlmIChEZW5vLmFyZ3NbMF0pIHtcbiAgY29uc3Qgc2FsdCA9IGF3YWl0IGdlblNhbHRTeW5jKDgpO1xuICBjb25zdCBoYXNoZWRQYXNzd29yZCA9IGF3YWl0IGhhc2goRGVuby5hcmdzWzFdLCBzYWx0KVxuICBjb25zdCB1c3VhcmlvID0ge1xuICAgIHVzZXJuYW1lOiBEZW5vLmFyZ3NbMF0sXG4gICAgaGFzaDogaGFzaGVkUGFzc3dvcmQsXG4gICAgZW1haWw6IERlbm8uYXJnc1syXSxcbiAgICBub21lOiBEZW5vLmFyZ3NbM10sXG4gIH07XG4gIGNvbnNvbGUubG9nKFwidXN1YXJpb1wiLCB1c3VhcmlvKTtcbiAgY29uc29sZS5sb2coXCJrdl92YW5hd2FyZVwiLCBhd2FpdCBrdl92YW5hd2FyZS5zZXQoW1widXN1YXJpb1wiLCB1c3VhcmlvLnVzZXJuYW1lXSwgdXN1YXJpbykgKTtcbiAgY29uc29sZS5sb2coXCJrdl9jb2RhXCIsIGF3YWl0IGt2X2NvZGEuc2V0KFtcInVzdWFyaW9cIiwgdXN1YXJpby51c2VybmFtZV0sIHVzdWFyaW8pICk7XG59IGVsc2Uge1xuICBjb25zdCB0YWJlbGFzID0gSlNPTi5wYXJzZShhd2FpdCBEZW5vLnJlYWRUZXh0RmlsZSgnLi90YWJlbGFzLmpzb24nKSk7XG4gIHRhYmVsYXMuZm9yRWFjaCAoIGFzeW5jICh0YWJlbGEpID0+IHtcbiAgICAgIGNvbnNvbGUubG9nKFwidGFiZWxhXCIsIHRhYmVsYSk7XG4gICAgICBjb25zb2xlLmxvZyhcImt2X3ZhbmF3YXJlXCIsIGF3YWl0IGt2X3ZhbmF3YXJlLnNldChbXCJ0YWJlbGFcIiwgdGFiZWxhLm5hbWVdLCB0YWJlbGEpICk7XG4gICAgICBjb25zb2xlLmxvZyhcImt2X2NvZGFcIiwgYXdhaXQga3ZfY29kYS5zZXQoW1widGFiZWxhXCIsIHRhYmVsYS5uYW1lXSwgdGFiZWxhKSApO1xuICAgIH1cbiAgKVxufSJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQSxTQUNFLFFBQVEsV0FBVyxFQUNuQixRQUFRLEVBQ1IsV0FBVyxjQUFjLEVBQ3pCLFdBQVcsRUFDWCxXQUFXLFFBQ04sU0FBUztBQUVoQixNQUFNLHdCQUF3QixBQUFDLFdBQW1CLE1BQU0sS0FBSztBQUU3RCxNQUFNLE9BQTJCLHdCQUF3QixDQUFDLFdBQW1CLE9BQTJCLFNBQVMsR0FBSyxJQUFJLFFBQVEsQ0FBQyxNQUFRLElBQUksU0FBUyxXQUFXLFVBQVU7QUFFN0ssTUFBTSxVQUFpQyx3QkFBd0IsQ0FBQyxXQUFtQixPQUFpQixJQUFJLFFBQVEsQ0FBQyxNQUFRLElBQUksWUFBWSxXQUFXLFVBQVU7QUFFOUoseUJBQXlCO0FBQ3pCLE1BQU0sVUFBVSxNQUFNLEtBQUssTUFBTSxDQUFDO0FBRWxDLDZCQUE2QjtBQUM3QixNQUFNLGNBQWMsTUFBTSxLQUFLLE1BQU0sQ0FBQztBQUV0QyxZQUFZO0FBQ1osZ0JBQWdCO0FBQ2hCLGFBQWE7QUFDYixhQUFhO0FBQ2IsWUFBWTtBQUNaLDJEQUEyRDtBQUMzRCxJQUFJLEtBQUssSUFBSSxDQUFDLEVBQUUsRUFBRTtFQUNoQixNQUFNLE9BQU8sTUFBTSxZQUFZO0VBQy9CLE1BQU0saUJBQWlCLE1BQU0sS0FBSyxLQUFLLElBQUksQ0FBQyxFQUFFLEVBQUU7RUFDaEQsTUFBTSxVQUFVO0lBQ2QsVUFBVSxLQUFLLElBQUksQ0FBQyxFQUFFO0lBQ3RCLE1BQU07SUFDTixPQUFPLEtBQUssSUFBSSxDQUFDLEVBQUU7SUFDbkIsTUFBTSxLQUFLLElBQUksQ0FBQyxFQUFFO0VBQ3BCO0VBQ0EsUUFBUSxHQUFHLENBQUMsV0FBVztFQUN2QixRQUFRLEdBQUcsQ0FBQyxlQUFlLE1BQU0sWUFBWSxHQUFHLENBQUM7SUFBQztJQUFXLFFBQVEsUUFBUTtHQUFDLEVBQUU7RUFDaEYsUUFBUSxHQUFHLENBQUMsV0FBVyxNQUFNLFFBQVEsR0FBRyxDQUFDO0lBQUM7SUFBVyxRQUFRLFFBQVE7R0FBQyxFQUFFO0FBQzFFLE9BQU87RUFDTCxNQUFNLFVBQVUsS0FBSyxLQUFLLENBQUMsTUFBTSxLQUFLLFlBQVksQ0FBQztFQUNuRCxRQUFRLE9BQU8sQ0FBRyxPQUFPO0lBQ3JCLFFBQVEsR0FBRyxDQUFDLFVBQVU7SUFDdEIsUUFBUSxHQUFHLENBQUMsZUFBZSxNQUFNLFlBQVksR0FBRyxDQUFDO01BQUM7TUFBVSxPQUFPLElBQUk7S0FBQyxFQUFFO0lBQzFFLFFBQVEsR0FBRyxDQUFDLFdBQVcsTUFBTSxRQUFRLEdBQUcsQ0FBQztNQUFDO01BQVUsT0FBTyxJQUFJO0tBQUMsRUFBRTtFQUNwRTtBQUVKIn0=
